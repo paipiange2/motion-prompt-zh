@@ -1,0 +1,12 @@
+请参考 Motion Prompt #009，为我的项目制作「缓动」（Easing）。
+效果：动作通过加减速变化而非匀速移动
+参考示例的实现步骤：
+- 两个方块同时出发
+- 上方匀速，下方先加速后减速
+- 在同一时刻到达相同终点
+适用场景：自然的位移和滑动。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#009
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/009.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

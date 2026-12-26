@@ -1,0 +1,45 @@
+// Motion Prompt #069 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#069
+//
+// 스켈레톤 스크린 / Skeleton screen
+// 팩: ui (UI 컴포넌트 이름) · element 21 · 카테고리: 탐색 및 상태 피드백
+// 효과: 콘텐츠가 로딩되는 동안 실제 레이아웃을 닮은 회색 박스를 먼저 보여 주는 기법
+// 효과 단계:
+//   - 새로고침 버튼을 클릭해 로딩 상태 진입
+//   - 콘텐츠 형태의 회색 블록을 띄우고 광택 띠를 반복 통과
+//   - 데이터 로딩이 완료되면 실제 콘텐츠로 교체
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. A two-row list (a 96×56 picture and three text lines each). The cursor clicks the reload icon at top right at 1.0 s.
+//   - Over 1.05–1.2 s (linear) the content switches to grey #e9e7e5 rounded blocks of the same size and position.
+//   - Shine: a white band 160 wide (transparent at the edges, opacity 0.75 in the middle) sweeps from x −200 to x 742 every 0.9 s, drawn only over the blocks.
+//   - The content returns over 3.0–3.3 s (linear).
+// 활용 장면: 목록이나 카드 로딩에 잠시 시간이 걸릴 때 레이아웃 구조를 미리 보여 주어 체감 대기 시간을 줄일 때
+// 태그: skeleton, skeleton-screen, placeholder, shimmer, loading, ghost-content
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#069
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 21
+// 21 スケルトン（Skeleton screen）
+CELLS[20] = ui((w, h, t) => {
+  const sk = seg(t, 1.05, 1.2) * (1 - seg(t, 3.0, 3.3));
+  ring(w - 40, 26, 14, C.line2, 1.8); X.beginPath(); X.arc(w - 40, 26, 7, -Math.PI * .1, Math.PI * 1.4); X.strokeStyle = '#666'; X.lineWidth = 2.2; X.stroke();
+  bar(24, 20, 160, C.line2, 12);
+  for (let k = 0; k < 2; k++) {
+    const y = 56 + k * 66;
+    X.save(); X.globalAlpha = 1 - sk; mountains(24, y, 96, 56, k); bar(136, y + 6, 200, C.ink, 11); bar(136, y + 26, 340); bar(136, y + 42, 260); X.restore();
+    if (sk > 0) {
+      X.save(); X.globalAlpha = sk; const g = '#e9e7e5';
+      fillRR(24, y, 96, 56, 8, g); fillRR(136, y + 4, 200, 14, 7, g); fillRR(136, y + 26, 340, 10, 5, g); fillRR(136, y + 42, 260, 10, 5, g);
+      // 光が横に流れる
+      const sx = -200 + ((t - 1.1) % 0.9) / 0.9 * (w + 400);
+      X.globalCompositeOperation = 'source-atop';
+      const gr = X.createLinearGradient(sx - 80, 0, sx + 80, 0); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(.5, 'rgba(255,255,255,.75)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+      X.fillStyle = gr; X.fillRect(0, y - 2, w, 64);
+      X.restore();
+    }
+  }
+  pointer([[.3, w + 30, h + 30], [.95, w - 38, 30], [1.4, w - 38, 30], [2.1, w + 30, h + 30]], [1.0], t);
+});

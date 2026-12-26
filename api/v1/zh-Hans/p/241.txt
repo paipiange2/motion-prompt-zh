@@ -1,0 +1,12 @@
+请参考 Motion Prompt #241，为我的项目制作「滚动叙事」（Scrollytelling）。
+效果：往下阅读时，固定在旁边的图随之切换
+参考示例的实现步骤：
+- 左侧滚动分段文字
+- 右侧固定天空插图
+- 跟随章节从清晨切换到正午和夜晚
+适用场景：图文同步的长页故事。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#241
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/241.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

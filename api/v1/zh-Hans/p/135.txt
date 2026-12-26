@@ -1,0 +1,12 @@
+请参考 Motion Prompt #135，为我的项目制作「万花筒」（Kaleidoscope）。
+效果：像万花筒一样对称展开
+参考示例的实现步骤：
+- 以中心划分八个扇区
+- 将图案旋转镜像复制
+- 整体向外扩散
+适用场景：对称花纹、抽象背景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#135
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/135.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #046，为我的项目制作「突切」（Smash cut）。
+效果：突然切到反差强烈的场景
+参考示例的实现步骤：
+- 先保持安静的睡眠场景
+- 直接硬切到激烈画面
+- 音量表同时跃升
+适用场景：反差突切、喜剧节奏。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#046
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/046.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

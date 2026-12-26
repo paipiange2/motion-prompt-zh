@@ -1,0 +1,12 @@
+Motion Prompt #017의 「마스크 트랜지션」(Mask transition) 효과를 내 프로젝트에 적용해 주세요.
+효과: 커지는 도형 안쪽에서 다음 장면이 드러나는 화면 전환
+구현 단계:
+- 현재 화면 위에 도형 마스크 창을 생성
+- 마스크 창 내부에 다음 장면을 배치
+- 원형 또는 별 모양을 화면이 가득 찰 때까지 확대
+활용 장면: 태양, 로고, 버튼 등 화면 속 특정 오브젝트를 기점으로 장면을 전환할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#017
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/017.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

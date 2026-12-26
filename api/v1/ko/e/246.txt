@@ -1,0 +1,52 @@
+// Motion Prompt #246 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#246
+//
+// 리빌 푸터 / Reveal footer
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 06 · 카테고리: 스크롤·드래그 효과
+// 효과: 본문이 위로 올라가면서 아래 고정된 푸터가 드러나는 효과
+// 효과 단계:
+//   - 파란색 푸터를 본문 레이어 뒤쪽 뷰포트 하단에 고정한다
+//   - 페이지 끝에 도달하면 본문 영역이 그림자와 함께 위로 올라가게 한다
+//   - 드러나는 푸터 내부 텍스트와 버튼도 살짝 위로 슬라이드해 안착시킨다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport; the footer (130 px high, blue #2F6BEB) is fixed to the bottom. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Scroll: 0→130 px over 0.35–2.0 s, 130→0 over 3.0–4.35 s (cubic ease-in-out). The white content sits above the footer and moves up by the scroll amount.
+//   - Bottom edge of the content: radius 0 → 14 (reaching full at q × 3), shadow blur 18, offset 6 down, opacity 0 → 0.35 (q × 4), with q = scroll / 130.
+//   - Footer content slides from 26 × (1 − q) px below to its place: a two-line heading (28 px, the second line light blue #C9D8FB), four links and a white round button with a blue arrow.
+//   - In CSS: make the footer position: sticky; bottom: 0 (or fixed) and give the main content a background and a higher z-index.
+// 활용 장면: 문의, 채용, 뉴스레터 같은 마지막 CTA를 인상적인 엔딩 화면으로 연출할 때.
+// 태그: footer, reveal, sticky-footer, curtain, scroll, parallax
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#246
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 06
+// 06 下から現れるフッター（フッターは画面の下に固定され、本文の下に隠れている。最後までスクロールすると本文がめくれるように上がり、フッターが現れる）
+CELLS[5] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 0);
+  const y = steps([[0.35, 0], [2.0, 130], [3.0, 130], [4.35, 0]], u);   // スクロール量。130px でフッターが全部見える
+  const q = y / 130;
+  view(k, () => {
+    // フッター（固定。中身は少し下から上がってくる）
+    const FY = VH - 130;
+    k.fillStyle = C.blue; k.fillRect(0, FY, VW, 130);
+    const fy = FY + 26 * (1 - q);
+    txt(k, "Let's make", 28, fy + 48, `900 28px ${EN}`, '#fff');
+    txt(k, 'something.', 28, fy + 80, `900 28px ${EN}`, C.blueL);
+    [['Work', 'About'], ['Blog', 'Contact']].forEach((col, i) => col.forEach((s, j) => txt(k, s, 290 + i * 80, fy + 44 + j * 22, `600 12px ${EN}`, 'rgba(255,255,255,.85)')));
+    k.fillStyle = '#FFFFFF'; k.beginPath(); k.arc(462, fy + 66, 16, 0, 7); k.fill();
+    k.strokeStyle = C.blue; k.lineWidth = 2.2; k.beginPath(); k.moveTo(456, fy + 66); k.lineTo(468, fy + 66); k.moveTo(463, fy + 61); k.lineTo(468, fy + 66); k.lineTo(463, fy + 71); k.stroke();
+    // 本文（フッターの上に重なり、スクロールで上がる）
+    k.save(); k.translate(0, -y);
+    k.shadowColor = `rgba(30,30,33,${0.35 * Math.min(1, q * 4)})`; k.shadowBlur = 18; k.shadowOffsetY = 6;
+    k.fillStyle = '#fff'; rr(k, 0, -10, VW, VH + 10, [0, 0, 14 * Math.min(1, q * 3), 14 * Math.min(1, q * 3)]); k.fill();
+    k.shadowColor = 'transparent';
+    txt(k, 'WORKS', 28, 40, `800 11px ${EN}`, C.blue, 'left', 'alphabetic', '2px');
+    for (let i = 0; i < 3; i++) { art(k, 28 + i * 156, 54, 142, 78, i + 1, 8); bars(k, 28 + i * 156, 142, 110, 2); }
+    k.restore();
+    sbar(k, q, 0.55);
+  });
+};

@@ -1,0 +1,55 @@
+// Motion Prompt #239 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#239
+//
+// 쉐브론 프로세스 / Chevron process
+// 팩: diagram (프레젠테이션 도표와 차트) · element 23 · 카테고리: 흐름과 전체를 보여주는 도표
+// 효과: 화살표 모양 블록을 가로로 이어 단계 순서를 보여주는 도표
+// 효과 단계:
+//   - 맞물리는 화살표 모양 블록 5개를 왼쪽에서 차례로 슬라이드시킨다
+//   - 단계가 진행될수록 연파랑에서 진파랑으로 색을 깊게 변화시킨다
+//   - 각 단계 블록 아래에 짧은 요약 설명 줄을 덧붙인다
+// 원본 기술 파라미터 (영어):
+//   - Shape: five chevrons 104 px wide and 74 px tall (point depth 24 px, 6 px gaps); from the second on, the left side is notched to fit the one before
+//   - Colors: light blue, light blue, mid blue, mid blue, dark blue, with the numbers 1–5 (24 px) in the middle
+//   - Motion: from 0.4 s, 0.3 s apart, each slides in from 34 px to the left over 0.42 s while fading in (ease-out)
+//   - Notes: two gray bars (62 px and 44 px long) under each step, fading in over 0.3 s from 0.25 s after the step starts
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 교육 일정이나 도입 절차처럼 일렬로 이어지는 단계를 깔끔하게 보여 줄 때.
+// 태그: chevron, chevron process, process arrows, steps, phases, smartart, roadmap
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#239
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 23
+// 23 矢羽根図（シェブロン）: arrow-shaped steps line up from left to right, each with short notes below
+function chevron(k, w, h, u) {
+  bg(k, w, h);
+  const f = fade(u), n = 5, cw = 104, dp = 24, gp = 6, step = cw - dp + gp;
+  const tot = n * step - gp + dp, x0 = (w - tot) / 2, y0 = 40, ch = 74, ym = y0 + ch / 2;
+  const COL = [C.blueL, C.blueL, C.blueM, C.blueM, C.blue];
+  for (let i = 0; i < n; i++) {
+    const t0 = 0.4 + i * 0.3, p = appear(u, t0, 0.42);
+    if (p <= 0) continue;
+    const x = x0 + i * step - (1 - p) * 34;
+    k.globalAlpha = f * Math.min(1, p * 1.6);
+    k.fillStyle = COL[i];
+    k.beginPath();
+    k.moveTo(x, y0); k.lineTo(x + cw - dp, y0); k.lineTo(x + cw, ym); k.lineTo(x + cw - dp, y0 + ch); k.lineTo(x, y0 + ch);
+    if (i > 0) k.lineTo(x + dp, ym);
+    k.closePath(); k.fill();
+    const tx = x + (i > 0 ? dp : 0) / 2 + (cw - dp) / 2 + (i > 0 ? 0 : -2);
+    txt(k, String(i + 1), tx + 4, ym + 1, `700 24px ${FONT}`, i === n - 1 ? '#FFFFFF' : C.mark, 'center', 'middle');
+    // short notes under each step
+    const pn = P(u, t0 + 0.25, t0 + 0.55);
+    if (pn > 0) {
+      k.globalAlpha = f * pn; k.fillStyle = C.g3;
+      const bx = x0 + i * step + (i > 0 ? dp : 0) + 4;
+      rr(k, bx, y0 + ch + 20, 62, 8, 4); k.fill();
+      rr(k, bx, y0 + ch + 36, 44, 8, 4); k.fill();
+    }
+  }
+  k.globalAlpha = 1;
+}
+CELLS[22] = chevron;

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #186，为我的项目制作「变形剪切」（Morph cut）。
+效果：平滑衔接相同构图的两段画面
+参考示例的实现步骤：
+- 对齐同一人物的两次拍摄
+- 平滑插值位置与姿态
+- 让剪辑点看不到突跳
+适用场景：访谈、口播无痕衔接。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#186
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/186.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

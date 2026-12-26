@@ -1,0 +1,28 @@
+// Motion Prompt #036 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#036
+//
+// 더치 앵글 / Dutch angle
+// 팩: camera (카메라 워크와 전환) · element 12 · 카테고리: 촬영 기법 및 시간 연출
+// 효과: 카메라를 옆으로 기울여 수평선이 대각선이 되게 만드는 구도
+// 효과 단계:
+//   - 수평 구도에서 촬영을 시작
+//   - 렌즈 광축을 중심으로 카메라를 회전
+//   - 수평선이 대각선으로 기운 상태에 고정
+// 원본 기술 파라미터 (영어):
+//   - Camera: position fixed (height 1.5 m); roll only, 0 → 0.36 rad (about 21°); the whole picture turns around the frame centre
+//   - Timing: 0.6 s to 2.2 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person stands still 7 m ahead; horizon, buildings and person all tilt by the same angle
+//   - Hold: stays tilted from 2.2 s to 4.2 s (time to read the tilted composition itself)
+//   - Return: cross-fade back to the level start over the last 0.5 s (one pass = 4.7 s)
+//   - Top-right readout shows the angle (∠ 0° → ∠ 21°)
+// 활용 장면: 불안감, 긴장감, 균형이 무너진 위화감을 시각적으로 전달할 때
+// 태그: dutch angle, dutch tilt, canted angle, oblique, roll, tension, tilted horizon
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#036
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 12
+// 12 ダッチアングル
+CELLS[11] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ roll: lerp(0, 0.36, p) }), { person: { z: 7 } }), p => `∠ ${Math.round(lerp(0, 0.36, p) * 57.3)}°`, 0.6, 2.2));

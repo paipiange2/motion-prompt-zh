@@ -1,0 +1,12 @@
+请参考 Motion Prompt #092，为我的项目制作「页面转场」（Page transition）。
+效果：连接两个页面的过渡动画
+参考示例的实现步骤：
+- 点击作品卡片
+- 橙色面板从左侧完全覆盖后换页
+- 向右退出露出详情，返回时重复
+适用场景：列表和详情之间切换。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#092
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/092.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

@@ -1,0 +1,12 @@
+Motion Prompt #089의 「프리로더」(Preloader) 효과를 내 프로젝트에 적용해 주세요.
+효과: 페이지 리소스가 불러와지는 동안 먼저 보여 주는 전환 화면
+구현 단계:
+- 어두운 배경 중앙에 브랜드 로고를 표시
+- 로딩 수치를 0%에서 100%까지 증가
+- 100% 도달 시 오버레이가 위로 걷히고 본 페이지가 페이드인
+활용 장면: 이미지나 영상 비중이 높은 사이트에서 대기 시간을 브랜드 인트로로 활용할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#089
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/089.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

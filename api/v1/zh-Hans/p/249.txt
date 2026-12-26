@@ -1,0 +1,12 @@
+请参考 Motion Prompt #249，为我的项目制作「Dock 放大效果」（Dock magnification）。
+效果：离光标越近的图标越大
+参考示例的实现步骤：
+- 横排七个图标
+- 离指针越近，图标越大且越高
+- 底座随之伸展并显示当前名称
+适用场景：桌面式快捷启动栏。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#249
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/249.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

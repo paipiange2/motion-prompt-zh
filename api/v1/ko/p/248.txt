@@ -1,0 +1,12 @@
+Motion Prompt #248의 「무한 캔버스」(Infinite canvas) 효과를 내 프로젝트에 적용해 주세요.
+효과: 어느 방향으로 드래그해도 끝없이 펼쳐지는 2D 탐색 공간
+구현 단계:
+- 프로젝트 카드 타일을 2차원 격자 벽 형태로 배치한다
+- 드래그 입력에 맞춰 캔버스 전체와 배경 그리드를 자유롭게 이동시킨다
+- 타일 패턴을 주기적으로 래핑해 경계 없이 끝없이 이어지게 한다
+활용 장면: 작품 수가 많은 포트폴리오나 온라인 전시를 탐험하듯 둘러보게 할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#248
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/248.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

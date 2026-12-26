@@ -1,0 +1,12 @@
+Motion Prompt #025의 「팬」(Pan) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라 위치는 고정한 채 좌우로 회전하는 움직임
+구현 단계:
+- 카메라 위치와 초점 거리를 고정
+- 렌즈를 왼쪽에서 오른쪽으로 수평 회전
+- 가까운 풍경과 먼 풍경이 함께 옆으로 이동
+활용 장면: 넓은 공간을 훑어 보여 주거나 시선을 한쪽에서 다른 쪽으로 옮길 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#025
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/025.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

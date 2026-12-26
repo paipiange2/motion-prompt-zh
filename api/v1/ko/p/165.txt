@@ -1,0 +1,12 @@
+Motion Prompt #165의 「셰이프 디바이더」(Animated shape divider) 효과를 내 프로젝트에 적용해 주세요.
+효과: 섹션 경계의 물결 모양이 부드럽게 계속 흔들리는 구분선
+구현 단계:
+- 두 섹션 경계에 투명도가 다른 두 겹의 물결 도형 배치
+- 각 물결을 서로 다른 파장과 진폭의 사인파 조합으로 구성
+- 두 겹의 위상 방향을 엇갈리게 움직여 자연스러운 무한 루프 연출
+활용 장면: 직선 경계 대신 부드럽고 유연한 섹션 전환을 주고 싶은 브랜드·여행·키즈 사이트에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#165
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/165.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #142，为我的项目制作「玻璃碎裂」（Shatter）。
+效果：像玻璃一样碎裂，碎片飞散
+参考示例的实现步骤：
+- 先出现玻璃裂纹
+- 沿裂缝拆成碎片
+- 碎片飞散露出下一幕
+适用场景：冲击感揭示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#142
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/142.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

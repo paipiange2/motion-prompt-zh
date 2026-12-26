@@ -1,0 +1,12 @@
+请参考 Motion Prompt #156，为我的项目制作「悬停文字翻滚」（Text roll on hover）。
+效果：文字向上翻转并替换
+参考示例的实现步骤：
+- 菜单文字逐字向上滚出
+- 橙色副本从下方补入
+- 指针离开时反向滚回
+适用场景：菜单链接反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#156
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/156.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

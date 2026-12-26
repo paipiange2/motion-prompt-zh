@@ -1,0 +1,12 @@
+Motion Prompt #078의 「스크롤 스냅」(Scroll snap) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤을 멈추면 다음 섹션 시작 지점에 딱 맞게 자동으로 정렬되는 효과
+구현 단계:
+- 사용자가 가볍게 스크롤 동작을 입력
+- 페이지가 남은 거리를 자동으로 보정해 이동
+- 다음 섹션의 상단 경계를 뷰포트 상단에 정확히 정렬
+활용 장면: 프레젠테이션 슬라이드처럼 한 화면씩 끊어 읽는 풀스크린 페이지를 만들 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#078
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/078.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

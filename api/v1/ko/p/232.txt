@@ -1,0 +1,12 @@
+Motion Prompt #232의 「100% 누적 막대 차트」(100% stacked bar chart) 효과를 내 프로젝트에 적용해 주세요.
+효과: 같은 길이의 막대를 비율대로 나눠 구성비를 비교하는 차트
+구현 단계:
+- 동일한 길이의 가로 막대 4개를 왼쪽에서 오른쪽으로 비율대로 채운다
+- 위아래 막대의 같은 구간 경계를 회색 점선으로 연결한다
+- 각 막대 첫 번째 구간의 퍼센트 수치를 표시한다
+활용 장면: 총량보다 그룹별 구성 비율(점유율) 자체를 비교할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#232
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/232.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

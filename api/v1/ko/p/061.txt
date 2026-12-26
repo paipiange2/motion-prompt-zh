@@ -1,0 +1,12 @@
+Motion Prompt #061의 「필터 칩」(Filter chips) 효과를 내 프로젝트에 적용해 주세요.
+효과: 클릭해 필터 조건을 켜고 끄며 조합하는 알약 모양 버튼
+구현 단계:
+- 최신과 무료 칩을 차례로 선택
+- 선택된 칩이 파란색으로 변하고 체크 아이콘을 표시
+- 조건에 맞지 않는 목록 카드를 페이드아웃 처리
+활용 장면: 목록이나 검색 결과에서 여러 조건을 빠르고 가볍게 조합해 걸러낼 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#061
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/061.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

@@ -1,0 +1,12 @@
+Motion Prompt #037의 「슬로 모션」(Slow motion) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직임을 실제보다 느린 속도로 재생하는 기법
+구현 단계:
+- 카메라 위치를 고정
+- 인물의 점프와 낙엽의 움직임을 함께 감속
+- 동작의 궤적이 끊기지 않도록 매끄럽게 유지
+활용 장면: 찰나의 동작이나 표정을 자세히 보여 주거나 감정의 절정을 강조할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#037
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/037.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

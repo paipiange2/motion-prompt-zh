@@ -1,0 +1,12 @@
+Motion Prompt #069의 「스켈레톤 스크린」(Skeleton screen) 효과를 내 프로젝트에 적용해 주세요.
+효과: 콘텐츠가 로딩되는 동안 실제 레이아웃을 닮은 회색 박스를 먼저 보여 주는 기법
+구현 단계:
+- 새로고침 버튼을 클릭해 로딩 상태 진입
+- 콘텐츠 형태의 회색 블록을 띄우고 광택 띠를 반복 통과
+- 데이터 로딩이 완료되면 실제 콘텐츠로 교체
+활용 장면: 목록이나 카드 로딩에 잠시 시간이 걸릴 때 레이아웃 구조를 미리 보여 주어 체감 대기 시간을 줄일 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#069
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/069.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

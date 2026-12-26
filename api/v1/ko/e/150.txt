@@ -1,0 +1,50 @@
+// Motion Prompt #150 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#150
+//
+// 스크롤스파이 / Scrollspy
+// 팩: lp2 (랜딩 페이지 · 웹 인터랙션 2) · element 06 · 카테고리: 스크롤 연출
+// 효과: 현재 읽고 있는 섹션이 목차에 자동으로 강조 표시되는 기능
+// 효과 단계:
+//   - 스크롤 위치 기준으로 현재 뷰포트 상단에 걸린 섹션 판별
+//   - 고정된 목차에서 해당 항목에 배경과 강조선, 진한 텍스트 적용
+//   - 다음 섹션으로 넘어가면 기존 강조를 해제하고 새 항목으로 부드럽게 이동
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 168 viewport: a table of contents on the left (150 px wide, 4 items) and the article on the right, with headings 100 px apart. Scroll: 0→100 over 0.3–0.9 s, →200 over 1.35–1.95 s, →300 over 2.4–3.0 s, 300→0 over 3.5–4.4 s (cubic ease-in-out). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Current item = the last heading whose top is above scroll + 40 px (a trigger line 40 px below the top of the viewport).
+//   - When it changes, over 0.25 s (cubic ease-out) the item gets a pale orange background (126 × 26, radius 6) and an orange bar on its left (width 4), and its text turns from gray to bold orange; the previous item reverts over the same 0.25 s.
+//   - The table of contents stays put; only the article scrolls. The scrollbar thumb follows the scroll.
+// 활용 장면: 긴 아티클, 기술 문서, FAQ에서 현재 읽는 위치를 전체 구조 속에서 보여 줄 때.
+// 태그: scrollspy, table-of-contents, toc, navigation, active-state, scroll
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#150
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 06
+// 06 スクロールスパイ（左の目次のうち、いま読んでいる見出しの項目が光る）
+CELLS[5] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k);
+  const y = steps([[0.3, 0], [0.9, 100], [1.35, 100], [1.95, 200], [2.4, 200], [3.0, 300], [3.5, 300], [4.4, 0]], u);
+  const NAMES = ['简介', '使用方法', '价格', '常见问题'], TX = 160;
+  const act = t => { const yy = steps([[0.3, 0], [0.9, 100], [1.35, 100], [1.95, 200], [2.4, 200], [3.0, 300], [3.5, 300], [4.4, 0]], t); let a = 0; for (let i = 0; i < 4; i++) if (i * 100 <= yy + 40) a = i; return a; };
+  view(k, () => {
+    k.save(); k.beginPath(); k.rect(TX - 10, 0, VW, VH); k.clip(); k.translate(0, -y);
+    NAMES.forEach((s, i) => {
+      const y0 = i * 100 + 14;
+      txt(k, `${i + 1}. ${s}`, TX + 14, y0 + 22, `800 16px ${JP}`, C.ink);
+      bars(k, TX + 14, y0 + 38, 300, 3, C.faint, 6, 12, 0.6);
+    });
+    k.restore();
+    k.fillStyle = C.soft; k.fillRect(0, 0, TX - 10, VH);
+    txt(k, '目录', 20, 30, `800 12px ${JP}`, C.sub);
+    const a = act(u);
+    NAMES.forEach((s, i) => {
+      const q = trans(t => act(t) === i, u, 0.25), iy = 54 + i * 30;
+      if (q > 0) { k.fillStyle = `rgba(255,229,219,${q})`; rr(k, 12, iy - 13, TX - 34, 26, 6); k.fill(); k.fillStyle = C.acc; k.globalAlpha = q; rr(k, 12, iy - 13, 4, 26, 2); k.fill(); k.globalAlpha = 1; }
+      txt(k, s, 26, iy + 1, `${a === i ? 800 : 600} 13px ${JP}`, mix('#7D879B', C.acc, q), 'left', 'middle');
+    });
+    sbar(k, y / 300, 0.36);
+  });
+};

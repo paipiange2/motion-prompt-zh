@@ -1,0 +1,25 @@
+// Motion Prompt #211 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#211
+//
+// 低多边形（Low poly） / Low poly
+// 专题: artstyle (绘画风格) · element 19 · 分类: 数字、立体与材质
+// 效果: 用三角面拼成的3D
+// 效果拆解:
+//   - 将曲面简化成三角面
+//   - 每个面单独着色
+//   - 用明暗差形成清晰折面
+// 原版技术参数（英文）：
+//   - Build: 3D made only of triangular faces with no gaps
+//   - Look: each face has its own shade of color; faceted forms
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: 几何化三维场景。
+// 关键词: low poly, polygon, faceted, triangles, 3d, geometric
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#211
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 19
+// ローポリ: 三角形の面で組んだ3D
+CELLS[18] = (k, w, h, u) => gafu(k, w, h, u, '19');

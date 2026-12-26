@@ -1,0 +1,12 @@
+请参考 Motion Prompt #201，为我的项目制作「波普艺术」（Pop art）。
+效果：原色色块、粗黑轮廓加少量网点
+参考示例的实现步骤：
+- 用鲜艳原色平涂
+- 加粗黑色外轮廓
+- 局部覆盖半色调网点
+适用场景：漫画感海报、广告。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#201
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/201.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

@@ -1,0 +1,12 @@
+Motion Prompt #186의 「모프 컷」(Morph cut) 효과를 내 프로젝트에 적용해 주세요.
+효과: 같은 구도의 두 테이크 사이를 부드럽게 보간해 컷 티를 없애는 편집
+구현 단계:
+- 같은 구도로 촬영된 두 테이크의 인물 위치 정렬
+- 전환 구간 동안 위치와 자세를 부드럽게 보간하며 크로스페이드
+- 짧은 미세 블러를 더해 편집 이음매가 눈에 띄지 않게 연결
+활용 장면: 인터뷰나 토킹헤드 영상에서 말실수나 공백을 자연스럽게 정리할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#186
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/186.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #035，为我的项目制作「FPV 穿越机镜头」（FPV drone shot）。
+效果：以第一人称快速穿越场景
+参考示例的实现步骤：
+- 贴近地面快速向前飞行
+- 穿过两排树木
+- 左右转向时同步侧倾
+适用场景：竞速、沉浸式航拍。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#035
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/035.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #263，为我的项目制作「半色调」（Halftone）。
+效果：用网点的大小呈现画面
+参考示例的实现步骤：
+- 用蓝色网点铺出太阳和海浪
+- 通过圆点大小表现明暗
+- 动态改变点径模拟波浪运动
+适用场景：印刷质感动效。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#263
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/263.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

@@ -1,0 +1,56 @@
+// Motion Prompt #245 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#245
+//
+// 축소형 헤더 / Shrinking header
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 05 · 카테고리: 스크롤·드래그 효과
+// 효과: 스크롤하면 상단 바가 슬림한 플로팅 알약 모양으로 줄어드는 효과
+// 효과 단계:
+//   - 초기 스크롤 구간(70px)에서 흰색 전체 너비 헤더의 폭과 높이를 줄인다
+//   - 둥근 검은색 플로팅 바 형태로 전환하고 장바구니 버튼은 아이콘만 남긴다
+//   - 맨 위로 다시 스크롤하면 원래의 전체 너비 헤더로 복원한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport. One pass takes 4.7 s (twice per 9.4 s pack cycle). Scroll: 0→150 px over 0.4–1.9 s, 150→0 over 2.9–4.3 s (cubic ease-in-out).
+//   - Shrink amount q = easeInOut(scroll / 70): fully shrunk after 70 px, then it stays.
+//   - With q: width 511 → 310, height 46 → 34, top gap 0 → 10, radius 0 → 17, color white → black (#1E1E21 at 92%), shadow blur 6 → 16; text 13 → 11 px, nav spacing 56 → 40 px.
+//   - The cart button goes from 82 to 30 px wide: the label fades out and a bag icon fades in. Text color goes from black to white.
+//   - #075 Sticky header only stays on top and #149 Hide-on-scroll header hides on the way down; a shrinking header stays and changes its shape and size.
+// 활용 장면: 첫 화면 히어로는 넓게 보여 주면서도 스크롤 내내 내비게이션을 콤팩트하게 유지할 때.
+// 태그: header, shrink, navbar, scroll, sticky, pill, floating-nav
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#245
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 05
+// 05 縮むヘッダー（ページの上の幅いっぱいのヘッダーが、スクロールすると細い角丸のピル形に縮んで上に浮く。戻ると元に広がる）
+CELLS[4] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 0);
+  const y = steps([[0.4, 0], [1.9, 150], [2.9, 150], [4.3, 0]], u);     // スクロール量
+  const q = eIO(clamp(y / 70));                                         // 縮み具合（70px スクロールで縮みきる）
+  view(k, () => {
+    // ページ
+    k.save(); k.translate(0, -y);
+    art(k, 0, 0, VW, 150, 0, 0);
+    txt(k, 'SUMMER', 30, 98, `900 38px ${EN}`, '#fff', 'left', 'alphabetic', '2px');
+    txt(k, 'COLLECTION', 32, 120, `800 14px ${EN}`, 'rgba(255,255,255,.85)', 'left', 'alphabetic', '3px');
+    for (let i = 0; i < 4; i++) { art(k, 24 + i * 120, 170, 106, 84, i + 2, 8); bars(k, 24 + i * 120, 262, 90, 2); }
+    art(k, 24, 300, 466, 70, 4, 8);
+    k.restore();
+    // ヘッダー: 幅 511→310、高さ 46→34、上の余白 0→10、角丸 0→17、白→黒
+    const hw = lerp(VW, 310, q), hh = lerp(46, 34, q), hx = (VW - hw) / 2, hy = lerp(0, 10, q), r = lerp(0, 17, q);
+    k.save(); k.shadowColor = `rgba(30,30,33,${0.08 + 0.22 * q})`; k.shadowBlur = 6 + 10 * q; k.shadowOffsetY = 2 + 3 * q;
+    k.fillStyle = mix('#FFFFFF', C.ink, q * 0.92); rr(k, hx, hy, hw, hh, r); k.fill(); k.restore();
+    const ink = mix(C.ink, '#FFFFFF', q), cy = hy + hh / 2;
+    k.fillStyle = C.blue; k.beginPath(); k.arc(hx + lerp(22, 20, q), cy, lerp(7, 6, q), 0, 7); k.fill();
+    txt(k, 'PALETTE', hx + lerp(34, 31, q), cy + 0.5, `800 ${lerp(13, 11, q)}px ${EN}`, ink, 'left', 'middle', '1px');
+    const nav = ['Shop', 'Story', 'Blog'];
+    nav.forEach((s, i) => txt(k, s, hx + hw - lerp(232, 168, q) + i * lerp(56, 40, q), cy + 0.5, `600 ${lerp(12, 10.5, q)}px ${EN}`, ink, 'left', 'middle'));
+    const bw = lerp(82, 30, q), bh = lerp(28, 24, q);
+    k.fillStyle = C.blue; rr(k, hx + hw - bw - lerp(14, 6, q), cy - bh / 2, bw, bh, bh / 2); k.fill();
+    k.globalAlpha = 1 - q; txt(k, '购物车', hx + hw - bw / 2 - lerp(14, 6, q), cy + 0.5, `700 11px ${JP}`, '#fff', 'center', 'middle'); k.globalAlpha = 1;
+    if (q > 0) { k.globalAlpha = q; k.strokeStyle = '#fff'; k.lineWidth = 1.8; const bx = hx + hw - bw / 2 - 6, by = cy; k.beginPath(); k.moveTo(bx - 6, by - 4); k.lineTo(bx - 4, by + 4); k.lineTo(bx + 5, by + 4); k.lineTo(bx + 6, by - 2); k.lineTo(bx - 5, by - 2); k.stroke(); k.globalAlpha = 1; }
+    sbar(k, y / 150, 0.45);
+  });
+};

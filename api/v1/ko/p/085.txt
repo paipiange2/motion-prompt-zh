@@ -1,0 +1,12 @@
+Motion Prompt #085의 「리플 이펙트」(Ripple effect) 효과를 내 프로젝트에 적용해 주세요.
+효과: 클릭한 지점에서 동심원 물결이 퍼져 나가며 사라지는 효과
+구현 단계:
+- 실제 클릭 좌표를 물결의 중심점으로 설정
+- 흰색 원형 물결을 버튼 전체를 덮을 때까지 확산
+- 버튼 경계 안으로 클리핑하며 투명도를 낮춰 소멸
+활용 장면: 버튼이나 리스트 항목을 눌렀을 때 정확한 터치·클릭 지점에 즉각적인 피드백을 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#085
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/085.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

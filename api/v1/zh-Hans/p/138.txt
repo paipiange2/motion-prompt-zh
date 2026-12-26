@@ -1,0 +1,12 @@
+请参考 Motion Prompt #138，为我的项目制作「百叶窗转场」（Blinds transition）。
+效果：从细条缝隙中打开下一画面
+参考示例的实现步骤：
+- 用平行条带覆盖画面
+- 逐步扩大条带间的空隙
+- 露出完整下一幕
+适用场景：分条揭示画面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#138
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/138.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #154，为我的项目制作「聚光灯悬停」（Spotlight hover）。
+效果：只有光标周围变亮
+参考示例的实现步骤：
+- 以指针为圆心照亮局部
+- 周边保持深色
+- 光圈经过卡片边缘时出现辉光
+适用场景：深色卡片导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#154
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/154.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

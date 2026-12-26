@@ -1,0 +1,12 @@
+请参考 Motion Prompt #215，为我的项目制作「合成器浪潮（Synthwave）」（Synthwave）。
+效果：80年代风的霓虹网格与条纹夕阳
+参考示例的实现步骤：
+- 铺设紫青色发光网格
+- 加入条纹落日
+- 用霓虹轮廓勾出房屋和树
+适用场景：复古未来感封面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#215
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/215.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

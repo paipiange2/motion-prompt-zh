@@ -1,0 +1,12 @@
+Motion Prompt #039의 「타임랩스」(Time-lapse) 효과를 내 프로젝트에 적용해 주세요.
+효과: 몇 시간에 걸친 변화를 몇 초로 압축해 빠르게 보여 주는 기법
+구현 단계:
+- 고정된 위치에서 동일한 장면을 장시간 촬영
+- 오전 6시부터 오후 6시까지의 시간을 몇 초로 압축
+- 햇빛, 구름, 행인, 그림자가 함께 고속으로 이동
+활용 장면: 긴 시간의 흐름이나 도시, 하늘, 작업 과정의 변화를 짧게 압축해 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#039
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/039.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

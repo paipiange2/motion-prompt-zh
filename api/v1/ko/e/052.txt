@@ -1,0 +1,39 @@
+// Motion Prompt #052 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#052
+//
+// 아코디언 / Accordion
+// 팩: ui (UI 컴포넌트 이름) · element 04 · 카테고리: 열기 및 오버레이
+// 효과: 제목을 클릭해 숨겨진 내용을 펼치거나 접는 컴포넌트
+// 효과 단계:
+//   - 첫 번째 항목의 제목을 클릭
+//   - 본문 영역을 펼치며 아래 항목들을 자연스럽게 밀어냄
+//   - 제목을 다시 클릭하면 본문을 접음
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. Three headings (494 wide, 34 tall, radius 8, gap 6) with a down chevron at the right.
+//   - The cursor reaches the first heading at 0.95 s and clicks at 1.0 s and 3.3 s.
+//   - Open amount ex: 0→1 over 1.0–1.35 s with easeInOutCubic, then 1→0 over 3.3–3.62 s.
+//   - The first row grows from 34 to 92 tall (+58·ex) and pushes the rows below down; its two content lines are clipped to the row and fade in with opacity ex.
+//   - While open, the chevron rotates 180°·ex, the border turns light blue and the heading blue.
+// 활용 장면: FAQ나 긴 설명처럼 제목을 훑어보고 필요한 항목만 골라 열어 보게 할 때
+// 태그: accordion, collapsible, expand, collapse, disclosure, faq, details
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#052
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 04
+// 04 アコーディオン（Accordion）
+CELLS[3] = ui((w, h, t) => {
+  const ex = eio(seg(t, 1.0, 1.35)) * (1 - eio(seg(t, 3.3, 3.62)));
+  let y = 12; const H0 = 34, EX = 58;
+  for (let i = 0; i < 3; i++) {
+    const extra = i === 0 ? EX * ex : 0;
+    strokeRR(24, y, 494, H0 + extra, 8, i === 0 && ex > .05 ? C.sb : C.line2, 1.5);
+    bar(42, y + 12, [180, 220, 150][i], i === 0 && ex > .05 ? C.blue : C.line2, 10);
+    chevron(494, y + 17, 6, i === 0 ? Math.PI * ex : 0, i === 0 && ex > .05 ? C.blue : '#9a9896');
+    if (i === 0 && ex > 0) { X.save(); rr(24, y, 494, H0 + extra, 8); X.clip(); X.globalAlpha = ex; bar(42, y + H0 + 6, 420); bar(42, y + H0 + 24, 320); X.restore(); }
+    y += H0 + extra + 6;
+  }
+  pointer([[.3, w + 30, h + 30], [.95, 300, 31], [1.6, 300, 31], [3.0, 300, 31], [3.55, 300, 31], [4.2, w + 30, h + 30]], [1.0, 3.3], t);
+});

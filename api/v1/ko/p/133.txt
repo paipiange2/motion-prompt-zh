@@ -1,0 +1,12 @@
+Motion Prompt #133의 「텍스트 마스크」(Text mask) 효과를 내 프로젝트에 적용해 주세요.
+효과: 글자 모양으로 오려 내 그 안쪽에만 사진이나 영상을 비추는 효과
+구현 단계:
+- 굵은 서체의 글자 형태를 클리핑 마스크로 설정
+- 마스크 내부 영역에만 움직이는 바다 풍경 합성
+- 구간 마지막에 바깥 투명도를 올려 전체 풍경 공개
+활용 장면: 타이틀이나 브랜드명 안에 사진·영상을 담아 단어와 이미지를 하나로 묶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#133
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/133.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

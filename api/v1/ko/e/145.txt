@@ -1,0 +1,54 @@
+// Motion Prompt #145 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#145
+//
+// 스크롤 타임라인 / Timeline on scroll
+// 팩: lp2 (랜딩 페이지 · 웹 인터랙션 2) · element 01 · 카테고리: 스크롤 연출
+// 효과: 스크롤에 맞춰 연표 세로선이 아래로 자라나는 연출
+// 효과 단계:
+//   - 스크롤 진행에 맞춰 주황색 타임라인 선을 아래로 연장
+//   - 선이 각 노드를 지날 때 원을 채우고 연도와 항목을 오른쪽에서 페이드인
+//   - 위로 스크롤하면 선이 줄어들며 항목이 역순으로 숨겨짐
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 168 browser viewport. Scroll: 0→190 px over 0.3–2.3 s, 190→0 over 3.0–4.3 s (cubic ease-in-out). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - The timeline line is at x = 168: an orange line grows over a gray track (width 3). Its tip sits at scroll + 126 px, so always 126 px from the top of the viewport (42 px from the bottom).
+//   - Five items (2018–2026), with dots (white, radius 7.5, ring width 2.5) at page y = 72, 126, 180, 234 and 288.
+//   - Over the 22 px of line growth after the tip passes a dot (cubic ease-out): the ring turns orange, an inner dot grows from radius 0 to 4, and the year (18 px, orange) and event (15 px) fade in while sliding 16 px from the right.
+//   - Scrolling back shrinks the line and hides the items by the same formula. The scrollbar thumb on the right follows the scroll.
+// 활용 장면: 회사 연혁, 마일스톤, 도입 절차처럼 시간순으로 읽히는 콘텐츠에.
+// 태그: timeline, scroll, history, milestones, scroll-driven, progress-line
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#145
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 01
+// 01 タイムラインアニメーション（スクロールに合わせて年表の線が上から伸び、線が届いた年が順に現れる）
+CELLS[0] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k);
+  const y = steps([[0.3, 0], [2.3, 190], [3.0, 190], [4.3, 0]], u);
+  const ROWS = [[72, '2018', '创立'], [126, '2020', '首店开业'], [180, '2022', '会员破万'], [234, '2024', '应用上线'], [288, '2026', '走向海外']];
+  const LX = 168, L = y + 126;                         // 線の先（画面の下から 42px の所までページと一緒に伸びる）
+  view(k, () => {
+    k.save(); k.translate(0, -y);
+    txt(k, 'HISTORY', 34, 34, `800 11px ${EN}`, C.acc, 'left', 'alphabetic', '2px');
+    txt(k, '发展历程', 34, 60, `800 20px ${JP}`, C.ink);
+    pic(k, 34, 76, 100, 62, 0, 6); bars(k, 34, 148, 90, 2);
+    k.fillStyle = C.faint; rr(k, LX - 1.5, 52, 3, 248, 1.5); k.fill();
+    k.fillStyle = C.acc; rr(k, LX - 1.5, 52, 3, clamp(L - 52, 0, 248), 1.5); k.fill();
+    for (const [iy, yr, lab] of ROWS) {
+      const q = eOut(clamp((L - iy) / 22));
+      k.fillStyle = '#fff'; k.beginPath(); k.arc(LX, iy, 7.5, 0, 7); k.fill();
+      k.lineWidth = 2.5; k.strokeStyle = q > 0 ? C.acc : C.faint; k.stroke();
+      if (q > 0) { k.fillStyle = C.acc; k.beginPath(); k.arc(LX, iy, 4 * q, 0, 7); k.fill(); }
+      k.save(); k.globalAlpha = q; k.translate(16 * (1 - q), 0);
+      txt(k, yr, LX + 22, iy + 6, `800 18px ${EN}`, C.acc);
+      txt(k, lab, LX + 82, iy + 5, `700 15px ${JP}`, C.ink);
+      bars(k, LX + 82, iy + 15, 190, 1, C.faint, 5);
+      k.restore();
+    }
+    k.restore();
+    sbar(k, y / 190, 0.45);
+  });
+};

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #167，为我的项目制作「向下滚动提示」（Scroll-down cue）。
+效果：持续循环、引导向下滚动的动画
+参考示例的实现步骤：
+- 在首屏下方放滚动字样
+- 鼠标轮廓内的圆点向下滑
+- 两侧箭头重复下移
+适用场景：提示下方还有内容。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#167
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/167.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

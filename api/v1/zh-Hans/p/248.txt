@@ -1,0 +1,12 @@
+请参考 Motion Prompt #248，为我的项目制作「无限画布」（Infinite canvas）。
+效果：向任意方向拖动浏览，没有尽头
+参考示例的实现步骤：
+- 项目卡片铺成网格
+- 拖动时整面网格同步位移
+- 循环衔接边界，保持内容连续
+适用场景：自由探索作品墙。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#248
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/248.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

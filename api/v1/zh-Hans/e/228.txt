@@ -1,0 +1,72 @@
+// Motion Prompt #228 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#228
+//
+// 雷达图 / Radar chart
+// 专题: diagram (图解与图表) · element 12 · 分类: 展示数字的图表
+// 效果: 用蛛网的形状比较多个项目
+// 效果拆解:
+//   - 建立六轴网格
+//   - 灰色多边形从中心展开
+//   - 蓝色多边形略微过冲后停稳
+// 原版技术参数（英文）：
+//   - Scale: four nested hexagons up to radius 86 px (the outer one darker) and six spokes; they stay for the whole cycle
+//   - Comparison: a gray polygon (values 0.46–0.74, fill opacity 0.22) spreads out from the center from 0.4 s to 1.1 s (ease-out)
+//   - Main: a blue polygon (values 0.92, 0.58, 0.84, 0.4, 0.76, 0.52; fill opacity 0.28, 3 px outline, dots on the corners) spreads from 0.95 s to 1.85 s, a 55:45 blend of ease-out and ease-out-back for a slight overshoot
+//   - End: the axes and grid stay; only the data fades out from 4.15 s to 4.55 s (one pass = 4.7 s)
+// 适用场景: 能力画像、多指标比较。
+// 关键词: radar chart, spider chart, web chart, polygon, compare, skills, balance
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#228
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 12
+// 12 レーダーチャート: a spider-web scale; a gray polygon, then the blue polygon spreads out from the center
+const RA = [0.92, 0.58, 0.84, 0.4, 0.76, 0.52];
+const RB = [0.55, 0.74, 0.46, 0.72, 0.5, 0.66];
+function radarPath(k, cx, cy, R, vals, s) {
+  k.beginPath();
+  vals.forEach((v, i) => {
+    const a = -Math.PI / 2 + i / vals.length * Math.PI * 2, r = R * v * s;
+    const x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r;
+    i ? k.lineTo(x, y) : k.moveTo(x, y);
+  });
+  k.closePath();
+}
+function radar(k, w, h, u) {
+  bg(k, w, h);
+  const cx = w / 2, cy = h / 2 + 2, R = 86, n = 6;
+  k.lineJoin = 'round';
+  for (let ring = 1; ring <= 4; ring++) {
+    radarPath(k, cx, cy, R, Array(n).fill(ring / 4), 1);
+    k.strokeStyle = ring === 4 ? C.g4 : C.g3; k.lineWidth = 2; k.stroke();
+  }
+  for (let i = 0; i < n; i++) {
+    const a = -Math.PI / 2 + i / n * Math.PI * 2;
+    seg(k, cx, cy, cx + Math.cos(a) * R, cy + Math.sin(a) * R, C.g3, 2);
+    dot(k, cx + Math.cos(a) * R, cy + Math.sin(a) * R, 4, C.g4);
+  }
+  const fo = dataFade(u);
+  const sb = easeOut(P(u, 0.4, 1.1));
+  if (sb > 0.01) {
+    k.save(); k.globalAlpha = fo;
+    radarPath(k, cx, cy, R, RB, sb);
+    k.fillStyle = 'rgba(169,168,165,0.22)'; k.fill();
+    k.strokeStyle = C.g4; k.lineWidth = 2.5; k.stroke();
+    k.restore();
+  }
+  const qa = P(u, 0.95, 1.85), sa = lerp(easeOut(qa), easeOutBack(qa), 0.45);   // mild overshoot, stays near the web
+  if (sa > 0.01) {
+    k.save(); k.globalAlpha = fo;
+    radarPath(k, cx, cy, R, RA, sa);
+    k.fillStyle = 'rgba(47,107,235,0.28)'; k.fill();
+    k.strokeStyle = C.blue; k.lineWidth = 3; k.stroke();
+    RA.forEach((v, i) => {
+      const a = -Math.PI / 2 + i / n * Math.PI * 2, r = R * v * sa;
+      dot(k, cx + Math.cos(a) * r, cy + Math.sin(a) * r, 4.5, C.blue);
+    });
+    k.restore();
+  }
+}
+CELLS[11] = radar;

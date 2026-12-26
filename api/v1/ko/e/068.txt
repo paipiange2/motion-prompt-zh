@@ -1,0 +1,46 @@
+// Motion Prompt #068 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#068
+//
+// 스텝 인디케이터 / Step indicator
+// 팩: ui (UI 컴포넌트 이름) · element 20 · 카테고리: 탐색 및 상태 피드백
+// 효과: 여러 단계로 이루어진 절차에서 현재 진행 위치를 보여 주는 표시기
+// 효과 단계:
+//   - 다음 버튼을 클릭해 단계 진행
+//   - 완료된 단계 원을 체크 아이콘으로 변경
+//   - 파란 연결선을 다음 단계까지 연장
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. Four steps ("Details, Review, Payment, Done" in Japanese) at x 80, 207, 334, 461, y 35; circles of radius 17 joined by a 4 px grey line.
+//   - The cursor clicks "Next" (110×38, bottom right) at 0.9, 1.7 and 2.5 s.
+//   - On each click the current step becomes a blue circle with a white check and the next becomes the current one (blue circle, white number). Steps not reached are white with a grey rim.
+//   - The blue line grows 127 px per click over 0.3 s with easeInOutCubic; after the third click all four are checked.
+//   - Reset: the indicator fades out over 3.75–4.05 s and fades back in at step 1 over 4.05–4.3 s.
+// 활용 장면: 회원가입이나 결제 같은 다단계 절차에서 현재 진행 상황과 남은 단계를 알릴 때
+// 태그: step-indicator, stepper, steps, progress-steps, wizard, multi-step, checkout
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#068
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 20
+// 20 ステップインジケーター（Step indicator）
+CELLS[19] = ui((w, h, t) => {
+  const clicks = [.9, 1.7, 2.5]; let step = 0; clicks.forEach(c => { if (t >= c) step++; });
+  const reset = seg(t, 3.75, 4.05), back = seg(t, 4.05, 4.3);
+  const showStep = reset >= 1 ? 0 : step;
+  const xs = [80, 207, 334, 461], labs = ['填写', '确认', '付款', '完成'];
+  const prog = clicks.reduce((s, c) => s + eio(seg(t, c, c + .3)), 0);
+  X.save(); X.globalAlpha = reset < 1 ? 1 - reset : back;
+  const pr = reset >= 1 ? 0 : prog;
+  fillRR(xs[0], 33, xs[3] - xs[0], 4, 2, '#e3e1df'); fillRR(xs[0], 33, (xs[1] - xs[0]) * pr, 4, 2, C.blue);
+  xs.forEach((x, i) => {
+    const done = i < showStep || (showStep === 3 && i === 3), cur = i === showStep && showStep < 3;
+    circle(x, 35, 17, done || cur ? C.blue : '#fff'); if (!(done || cur)) ring(x, 35, 16, C.line2, 2);
+    if (done) check(x, 35, 7, '#fff', 2.6); else text(String(i + 1), x, 36, 16, cur ? '#fff' : '#9a9896', 700, 'center', NUMF);
+    text(labs[i], x, 70, 14, done || cur ? C.blue : '#9a9896', 600, 'center');
+  });
+  X.restore();
+  strokeRR(24, 96, 494, 30, 7, C.line2, 1.5); bar(36, 106, 160, C.line); bar(24, 148, 200, C.line);
+  fillRR(w - 24 - 110, 142, 110, 38, 8, C.blue); text('下一步', w - 24 - 55, 161, 16, '#fff', 600, 'center');
+  pointer([[.3, w + 30, h + 30], [.85, w - 74, 166], [2.6, w - 74, 166], [3.3, w + 30, h + 30]], clicks, t);
+});

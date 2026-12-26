@@ -1,0 +1,12 @@
+Motion Prompt #191의 「불릿 타임」(Bullet time) 효과를 내 프로젝트에 적용해 주세요.
+효과: 시간이 멈춘 듯한 순간을 카메라가 빙 둘러 회전하며 담는 기법
+구현 단계:
+- 점프 정점에서 영상 속도를 0.1배속으로 낮춰 시간을 정지 직전처럼 연출
+- 피사체를 중심으로 카메라가 원형 궤도를 따라 시점 회전
+- 회전 종료 후 정상 속도로 복귀해 자연스럽게 착지 연결
+활용 장면: 결정적인 액션 순간을 입체적이고 극적으로 강조할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#191
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/191.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

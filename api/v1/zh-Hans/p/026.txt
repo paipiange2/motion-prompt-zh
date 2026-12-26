@@ -1,0 +1,12 @@
+请参考 Motion Prompt #026，为我的项目制作「垂直摇镜头」（Tilt）。
+效果：机位固定，向上或下转动镜头
+参考示例的实现步骤：
+- 固定机位
+- 从地面人物向上仰拍
+- 视线最后落在塔顶
+适用场景：高楼、人物出场。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#026
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/026.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

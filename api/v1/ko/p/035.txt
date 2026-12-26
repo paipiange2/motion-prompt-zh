@@ -1,0 +1,12 @@
+Motion Prompt #035의 「FPV 드론 샷」(FPV drone shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 1인칭 시점으로 공간을 빠르고 역동적으로 날아 통과하는 기법
+구현 단계:
+- 지면에 가깝게 낮고 빠른 속도로 전진 비행
+- 양옆으로 늘어선 나무 사이를 통과
+- 좌우로 선회할 때 화면을 방향에 맞춰 롤(기울임) 처리
+활용 장면: 압도적인 속도감과 몰입감으로 넓은 공간을 하나의 연속 동작으로 훑을 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#035
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/035.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

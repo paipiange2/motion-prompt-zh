@@ -1,0 +1,33 @@
+// Motion Prompt #045 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#045
+//
+// 와이프 / Wipe
+// 팩: camera (카메라 워크와 전환) · element 21 · 카테고리: 전환 (트랜지션)
+// 효과: 움직이는 경계선이 화면을 밀어내며 다음 장면으로 교체하는 전환
+// 효과 단계:
+//   - 화면 왼쪽에서 세로 경계선을 등장
+//   - 경계선을 오른쪽 끝까지 일정하게 이동
+//   - 경계선이 지나간 영역을 다음 장면으로 교체
+// 원본 기술 파라미터 (영어):
+//   - Join: 1.1 s, from 1.7 s to 2.8 s; the edge travels from just outside the left side (x = -4 px) to just outside the right side (x = 543 px)
+//   - Easing: cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - The incoming picture shows left of the edge and the outgoing one right of it; neither picture moves (a reveal by clipping, not a push)
+//   - Edge: a 4 px blue vertical line, visible only while it is moving
+//   - Camera: fixed in both pictures; the subjects do not move either
+//   - Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows "A → B" / "B → A"
+// 활용 장면: 장면이나 주제의 명확한 전환을 보여 주거나 전후 비교를 나눌 때
+// 태그: wipe, linear wipe, reveal, clip, edge, left to right, transition
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#045
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 21
+// 21 ワイプ
+CELLS[20] = shot(abCell((k, w, h, u, A, B) => {
+  const p = eIO(P(u, 1.7, 2.8)), ex = p * (w + 8) - 4;
+  A(k, w, h);
+  if (p > 0) { k.save(); k.beginPath(); k.rect(0, 0, ex, h); k.clip(); k.fillStyle = '#fff'; k.fillRect(0, 0, w, h); B(k, w, h); k.restore(); }
+  if (p > 0 && p < 1) { k.fillStyle = C.blue; k.fillRect(ex - 2, 0, 4, h); }
+}));

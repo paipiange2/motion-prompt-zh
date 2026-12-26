@@ -1,0 +1,12 @@
+请参考 Motion Prompt #060，为我的项目制作「分段控制器」（Segmented control）。
+效果：一排相连按钮用于切换视图
+参考示例的实现步骤：
+- 点击日、周、月
+- 蓝色高亮滑向当前选项
+- 下方柱状图同步更新
+适用场景：时间粒度、视图切换。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#060
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/060.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

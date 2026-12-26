@@ -1,0 +1,12 @@
+请参考 Motion Prompt #146，为我的项目制作「滚动文字显现」（Scroll text reveal）。
+效果：随着阅读，文字逐字变深
+参考示例的实现步骤：
+- 整段标题初始为浅灰
+- 随滚动从左上角逐字加深
+- 向上滚动时从末尾褪色
+适用场景：引导文案阅读。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#146
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/146.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

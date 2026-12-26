@@ -1,0 +1,12 @@
+请参考 Motion Prompt #043，为我的项目制作「甩镜头转场」（Whip pan）。
+效果：快速横摇形成模糊并切入下一镜头
+参考示例的实现步骤：
+- 快速横向甩动镜头
+- 在运动模糊最强处换景
+- 顺着原方向减速停稳
+适用场景：快速衔接两段动作。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#043
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/043.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

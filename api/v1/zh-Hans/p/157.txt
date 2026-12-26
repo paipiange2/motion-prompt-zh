@@ -1,0 +1,12 @@
+请参考 Motion Prompt #157，为我的项目制作「悬停图片预览」（Hover image reveal）。
+效果：悬停列表项时显示对应照片
+参考示例的实现步骤：
+- 悬停在文字列表某行
+- 在指针旁淡入对应照片
+- 让预览图跟随指针
+适用场景：纯文字作品目录。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#157
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/157.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

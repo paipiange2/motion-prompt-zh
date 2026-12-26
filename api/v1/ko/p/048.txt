@@ -1,0 +1,12 @@
+Motion Prompt #048의 「L-컷」(L-cut) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화면이 바뀐 뒤에도 이전 장면의 소리가 잠시 이어지는 편집 기법
+구현 단계:
+- 비디오 트랙을 먼저 다음 장면으로 전환
+- 이전 장면의 오디오는 끊기지 않고 계속 재생
+- 잠시 후 오디오 트랙을 다음 장면 소리로 전환
+활용 장면: 화자의 목소리를 유지한 채 듣는 사람의 표정이나 관련 인서트 화면을 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#048
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/048.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

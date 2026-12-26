@@ -1,0 +1,12 @@
+Motion Prompt #258의 「플루티드 글래스」(Fluted glass) 효과를 내 프로젝트에 적용해 주세요.
+효과: 세로 홈이 파인 모루 유리 너머로 색채가 일렁이며 비치는 효과
+구현 단계:
+- 유리 패널 영역을 일정 폭(16px)의 세로 홈 단위로 분할한다
+- 각 홈마다 뒤쪽 배경의 더 넓은 구간을 좌우 반전·압축하고 살짝 흐려 투영한다
+- 홈 왼쪽에 밝은 하이라이트, 오른쪽에 음영 그라데이션을 입히고 패널을 천천히 이동시킨다
+활용 장면: 인테리어, 뷰티, 호텔 사이트에서 사진이나 색 위에 부드럽고 촉각적인 레이어를 얹을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#258
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/258.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

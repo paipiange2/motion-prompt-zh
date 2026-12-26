@@ -1,0 +1,12 @@
+请参考 Motion Prompt #210，为我的项目制作「体素艺术」（Voxel art）。
+效果：用小立方体堆成的3D
+参考示例的实现步骤：
+- 用小立方体堆出全部景物
+- 顶面受光，侧面较暗
+- 保留立体方块的棱角
+适用场景：像素感立体微缩场景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#210
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/210.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

@@ -1,0 +1,12 @@
+Motion Prompt #088의 「이탈 방지 팝업」(Exit-intent popup) 효과를 내 프로젝트에 적용해 주세요.
+효과: 방문자가 페이지를 떠나려는 움직임을 보일 때 띄우는 팝업
+구현 단계:
+- 커서가 브라우저 상단 경계 밖으로 이동하는 시점을 감지
+- 배경을 어둡게 처리하고 혜택 안내 팝업을 표시
+- 닫기 버튼(×) 클릭으로 팝업을 즉시 닫을 수 있게 제공
+활용 장면: 전환 없이 사이트를 떠나려는 방문자에게 마지막 제안이나 혜택을 건넬 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#088
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/088.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

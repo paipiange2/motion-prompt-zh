@@ -1,0 +1,12 @@
+请参考 Motion Prompt #038，为我的项目制作「速度渐变」（Speed ramp）。
+效果：在同一镜头中改变播放速度
+参考示例的实现步骤：
+- 同一镜头从快速播放开始
+- 平滑降到慢速
+- 左下角曲线同步显示速度
+适用场景：曲线变速、动作高潮。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#038
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/038.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

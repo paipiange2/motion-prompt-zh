@@ -1,0 +1,12 @@
+Motion Prompt #264의 「CRT 효과」(CRT effect) 효과를 내 프로젝트에 적용해 주세요.
+효과: 주사선과 색수차, 빛 번짐으로 옛 브라운관 화면을 재현하는 효과
+구현 단계:
+- 둥근 모서리 어두운 화면에 색수차와 글로우가 번지는 발광 텍스트를 띄운다
+- 3px 간격의 가로 주사선과 미세한 세로 스트라이프, 미세 깜빡임을 겹친다
+- 위에서 아래로 흐르는 밝은 스캔 띠와 네 모서리 비네팅을 추가한다
+활용 장면: 레트로하고 강렬한 분위기의 게임, 음악, 아케이드 이벤트 공개 페이지.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#264
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/264.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

@@ -1,0 +1,12 @@
+Motion Prompt #181의 「버즈아이 뷰」(Bird's-eye view) 효과를 내 프로젝트에 적용해 주세요.
+효과: 바로 위에서 수직 90° 아래를 내려다보는 부감 쇼트
+구현 단계:
+- 카메라를 피사체 바로 위에서 수직 90° 아래로 고정
+- 도로, 차량, 보행자, 나무를 평면 배치 형태로 표현
+- 고도를 점점 높여 화면에 담기는 전체 공간 범위 확장
+활용 장면: 공간 배치와 동선을 도면처럼 보여 주거나 전지적 시점으로 조망할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#181
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/181.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #225，为我的项目制作「散点图」（Scatter plot）。
+效果：用点的分布看两个数字的关系
+参考示例的实现步骤：
+- 画出横纵坐标轴
+- 从左到右依次出现蓝色散点
+- 最后绘制虚线趋势
+适用场景：观察相关性和离群值。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#225
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/225.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

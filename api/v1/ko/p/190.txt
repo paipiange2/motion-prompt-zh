@@ -1,0 +1,12 @@
+Motion Prompt #190의 「교차 편집」(Cross-cutting) 효과를 내 프로젝트에 적용해 주세요.
+효과: 동시에 벌어지는 두 장면을 번갈아 보여 주는 편집 기법
+구현 단계:
+- 같은 시간 축에서 진행되는 두 사건(달리는 인물·차량)을 교차 배치
+- 한 장면이 보이지 않는 동안에도 시간이 계속 흐르도록 동선 연동
+- 후반부로 갈수록 컷 길이를 점차 줄여 긴박감 고조
+활용 장면: 추격전이나 구출처럼 동시 진행되는 두 사건의 긴장감을 높일 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#190
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/190.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

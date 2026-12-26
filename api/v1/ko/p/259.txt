@@ -1,0 +1,12 @@
+Motion Prompt #259의 「리퀴드 메탈」(Liquid metal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 녹아내린 금속 표면처럼 반사광이 출렁이며 흐르는 질감 효과
+구현 단계:
+- 글자와 구체 실루엣 내부로만 반사 패턴이 보이도록 클리핑한다
+- 사인파 합성으로 검정·파랑·흰색 금속 반사 띠가 연속적으로 흐르게 한다
+- 구체 하이라이트와 외곽 글로우를 더해 유광 액체 금속 질감을 완성한다
+활용 장면: AI, 테크, 음악 사이트의 미래적이고 감각적인 타이틀과 로고.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#259
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/259.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

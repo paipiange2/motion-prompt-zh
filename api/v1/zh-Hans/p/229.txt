@@ -1,0 +1,12 @@
+请参考 Motion Prompt #229，为我的项目制作「仪表图」（Gauge chart）。
+效果：用半圆表盘和指针显示达成率
+参考示例的实现步骤：
+- 绘制半圆仪表盘
+- 指针越过目标后回摆
+- 色带和读数同步停在 72%
+适用场景：目标完成率、实时状态。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#229
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/229.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

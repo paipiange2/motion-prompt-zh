@@ -1,0 +1,39 @@
+// Motion Prompt #190 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#190
+//
+// 交叉剪辑 / Cross-cutting
+// 专题: camera2 (运镜与转场 2) · element 22 · 分类: 转场与剪辑
+// 效果: 交替呈现同时发生的两个场景
+// 效果拆解:
+//   - 交替展示跑者和车辆
+//   - 两条行动线同时推进
+//   - 逐渐缩短每个镜头的时长
+// 原版技术参数（英文）：
+//   - Two scenes share one clock: A is a runner (0.3 m left, depth 15 m → 4.5 m, legs at u×12), B is a car in the city (1 m right, depth 17 m → 4.5 m); both close in over 4.7 s
+//   - Cuts: straight cuts between A and B at 0 / 1.1 / 2.0 / 2.7 / 3.3 / 3.8 / 4.2 / 4.5 s; the shots shorten 1.1 → 0.9 → 0.7 → 0.6 → 0.5 → 0.4 → 0.3 s to raise the tension
+//   - Each scene keeps running while the other is on screen (when it comes back, its subject has moved on)
+//   - Camera: A at height 1.3 m, fixed, with four posts in the foreground; B at height 1.6 m, pitch +0.06 rad, fixed, with the city and sun
+//   - Bottom strip: eight alternating sections A (grey) and B (blue) with a playhead; the last 0.3 s cross-fades back to the start of A
+//   - Top-right readout shows "SCENE A" / "SCENE B"
+// 适用场景: 追逐、制造紧张感。
+// 关键词: cross-cutting, parallel editing, intercut, parallel action, chase, edit
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#190
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 22
+// 22 クロスカッティング: 同時に進む2つの場面（走る人物・走る車）を、だんだん短く交互に見せる
+const XC = [0, 1.1, 2.0, 2.7, 3.3, 3.8, 4.2, 4.5, CYC];
+CELLS[21] = shot((k, w, h, u) => {
+  const r = P(u, CYC - 0.3, CYC);
+  const runA = (kk, t) => world(kk, w, h, cam({ y: 1.3 }), { person: { x: -0.3, z: lerp(15, 4.5, t / CYC), walk: t * 12 }, fg: [[-2.2, 3.5], [-2.2, 6.5], [-2.2, 9.5], [-2.2, 12.5]] });
+  const carB = (kk, t) => world(kk, w, h, cam({ y: 1.6, pitch: 0.06 }), { city: true, mountains: false, trees: false, sun: [-26, 40, 150], extra: [[1.0, 0, lerp(17, 4.5, t / CYC), CAR[3]]] });
+  let i = 0; while (u >= XC[i + 1]) i++;
+  const isA = i % 2 === 0;
+  blend(k, kk => (isA ? runA : carB)(kk, u), kk => runA(kk, 0), eIOs(r));   // 最後の0.3秒で A の開始状態へ戻す
+  const segs = []; for (let j = 0; j < XC.length - 1; j++) segs.push([XC[j], XC[j + 1], j % 2 ? 'B' : 'A', j % 2 ? C.blue : C.g2]);
+  strip(k, w, h, segs, u);
+  return r > .5 || isA ? 'SCENE A' : 'SCENE B';
+});

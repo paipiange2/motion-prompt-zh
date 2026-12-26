@@ -1,0 +1,12 @@
+请参考 Motion Prompt #125，为我的项目制作「脉冲动画」（Pulse）。
+效果：像心跳一样有节奏地缩放
+参考示例的实现步骤：
+- 以心形中心为缩放原点
+- 每组连续跳动两下
+- 圆环同步向外扩散
+适用场景：心跳、强调热点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#125
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/125.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+Motion Prompt #237의 「트리맵」(Treemap) 효과를 내 프로젝트에 적용해 주세요.
+효과: 사각형의 넓이로 전체 중 각 항목의 비중을 보여주는 차트
+구현 단계:
+- 전체 영역을 나타내는 점선 외곽 프레임을 먼저 표시한다
+- 비중이 큰 순서대로 7개의 사각형을 빈틈없이 채워 넣는다
+- 각 사각형의 면적과 색 농도로 전체 대비 점유율을 표현한다
+활용 장면: 제한된 사각 공간 안에서 전체 대비 각 항목의 비중을 한눈에 비교할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#237
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/237.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

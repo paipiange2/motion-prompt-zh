@@ -1,0 +1,12 @@
+请参考 Motion Prompt #191，为我的项目制作「子弹时间」（Bullet time）。
+效果：时间静止，相机绕主体旋转
+参考示例的实现步骤：
+- 在跳跃顶点让时间近乎静止
+- 镜头继续围绕人物移动
+- 从不同角度观察同一姿势
+适用场景：动作高光时刻。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#191
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/191.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

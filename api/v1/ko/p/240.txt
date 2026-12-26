@@ -1,0 +1,12 @@
+Motion Prompt #240의 「동심원 다이어그램」(Concentric circle diagram) 효과를 내 프로젝트에 적용해 주세요.
+효과: 같은 중심에 겹쳐진 원으로 시장 범위를 좁혀 가는 도표
+구현 단계:
+- 같은 중심점에서 바깥원부터 안쪽원 순으로 3개 원을 확장한다
+- 안쪽 원이 바깥 원 안에 완전히 포함되는 중첩 구조를 만든다
+- 바깥에서 안쪽으로 TAM, SAM, SOM 라벨과 진해지는 색을 적용한다
+활용 장면: TAM·SAM·SOM처럼 전체 시장에서 목표 영역으로 범위를 좁혀 설명할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#240
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/240.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

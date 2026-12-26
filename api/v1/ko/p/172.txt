@@ -1,0 +1,12 @@
+Motion Prompt #172의 「롱테이크」(Long take) 효과를 내 프로젝트에 적용해 주세요.
+효과: 컷을 나누지 않고 한 쇼트로 계속 이어 찍는 기법
+구현 단계:
+- 걷는 인물을 따라 카메라를 부드럽게 수평 이동·패닝
+- 중간에 컷을 나누지 않고 단일 연속 쇼트로 전개 유지
+- 하단 타임라인을 끊김 없는 단일 클립으로 표시
+활용 장면: 긴장감과 현장감을 끊지 않고 유지하거나 동작의 흐름을 한 호흡으로 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#172
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/172.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

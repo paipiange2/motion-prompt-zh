@@ -1,0 +1,12 @@
+Motion Prompt #262의 「등고선 패턴」(Topographic contour lines) 효과를 내 프로젝트에 적용해 주세요.
+효과: 지형 등고선 곡선이 천천히 형태를 바꾸며 흐르는 배경 효과
+구현 단계:
+- 여러 개의 가상 언덕 높이 필드를 두고 중심이 천천히 회전 이동하게 한다
+- 격자 높이에서 등고선(marching squares) 11단계를 추출해 파란 곡선으로 그린다
+- 높이에 따라 선 색상과 투명도를 달리하고 전경 제목 카드를 고정한다
+활용 장면: 아웃도어, 여행, 지도, 부동산 사이트처럼 지형과 공간감을 암시하는 배경.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#262
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/262.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

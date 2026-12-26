@@ -1,0 +1,57 @@
+// Motion Prompt #259 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#259
+//
+// 리퀴드 메탈 / Liquid metal
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 19 · 카테고리: 배경·질감
+// 효과: 녹아내린 금속 표면처럼 반사광이 출렁이며 흐르는 질감 효과
+// 효과 단계:
+//   - 글자와 구체 실루엣 내부로만 반사 패턴이 보이도록 클리핑한다
+//   - 사인파 합성으로 검정·파랑·흰색 금속 반사 띠가 연속적으로 흐르게 한다
+//   - 구체 하이라이트와 외곽 글로우를 더해 유광 액체 금속 질감을 완성한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport on a light gradient (white → #F1F0EE), with the word FLOW (84 px) and a sphere (radius 52). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Pattern value v = sin(0.03x + 2.3·sin(0.045y + a) + a) + 0.55·sin(0.08y − 0.018x + 2a) + 0.3·sin(0.05(x+y) − a), with a = 2πt/4.7.
+//   - Color maps v × 0.22 + y × 0.002 onto a repeating band: black #1E1E21 → blue #2F6BEB → #C9D8FB → white → #9DB8F6 → white → #E4ECFE → #2F6BEB → #1E1E21.
+//   - Computed on a 128 × 43 grid, stretched and cut to the shapes of the word and the sphere. The sphere gets a white highlight at the top left and shade at the bottom right; a blue glow (opacity 0.25, blur 14) around everything.
+//   - #022 Light sweep is one band of light crossing; liquid metal is the whole surface's reflection warping and moving.
+// 활용 장면: AI, 테크, 음악 사이트의 미래적이고 감각적인 타이틀과 로고.
+// 태그: liquid-metal, chrome, metallic, shader, reflection, typography
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#259
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 19
+// 19 リキッドメタル（見出しの文字と球の中を、溶けた金属のような映り込みがうねりながら流れ続ける）
+CELLS[18] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 2);
+  // 金属の色の並び（黒→青→薄い青→白→中間の青→白→ごく薄い青→青→黒）
+  const RAMP = [C.ink, C.blue, C.blueL, '#FFFFFF', C.blueM, '#FFFFFF', C.blueXL, C.blue, C.ink].map(hex);
+  const ramp = t => { t = mod(t, 1) * (RAMP.length - 1); const i = Math.floor(t), f = t - i, a = RAMP[i], b = RAMP[Math.min(i + 1, RAMP.length - 1)];
+    return `rgb(${lerp(a[0], b[0], f) | 0},${lerp(a[1], b[1], f) | 0},${lerp(a[2], b[2], f) | 0})`; };
+  view(k, () => {
+    const bg = k.createLinearGradient(0, 0, 0, VH); bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(1, C.desk); k.fillStyle = bg; k.fillRect(0, 0, VW, VH);
+    const ph = W1 * u;
+    const [c, g] = layer(k, 'metal', VW, VH);
+    field(g, 'metal-f', 0, 0, VW, VH, 128, 43, (i, j) => {
+      const x = i * 4, y = j * 4;
+      const v = Math.sin(x * 0.03 + 2.3 * Math.sin(y * 0.045 + ph) + ph) + 0.55 * Math.sin(y * 0.08 - x * 0.018 + 2 * ph) + 0.3 * Math.sin((x + y) * 0.05 - ph);
+      return ramp(v * 0.22 + y * 0.002);
+    });
+    // 形だけ残す（文字と球を1枚の型にまとめてから切り抜く）
+    const [mc, mg] = layer(k, 'metal-m', VW, VH);
+    txt(mg, 'FLOW', 30, 112, `900 84px ${EN}`, '#000', 'left', 'alphabetic', '2px');
+    mg.beginPath(); mg.arc(414, 80, 52, 0, 7); mg.fill(); mg.restore();
+    g.globalCompositeOperation = 'destination-in'; g.drawImage(mc, 0, 0, VW, VH);
+    g.globalCompositeOperation = 'source-over';
+    // 球の立体感
+    const sg = g.createRadialGradient(396, 60, 6, 414, 80, 56); sg.addColorStop(0, 'rgba(255,255,255,.55)'); sg.addColorStop(0.55, 'rgba(255,255,255,0)'); sg.addColorStop(1, 'rgba(30,30,33,.55)');
+    g.fillStyle = sg; g.beginPath(); g.arc(414, 80, 52, 0, 7); g.fill();
+    g.restore();
+    k.save(); k.shadowColor = rgba(C.blue, 0.25); k.shadowBlur = 14; k.drawImage(c, 0, 0, VW, VH); k.restore();
+    txt(k, 'Liquid metal type & objects', 32, 140, `600 11px ${EN}`, C.sub);
+    k.fillStyle = 'rgba(30,30,33,.08)'; k.beginPath(); k.ellipse(414, 150, 46, 6, 0, 0, 7); k.fill();
+  });
+};

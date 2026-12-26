@@ -1,0 +1,12 @@
+Motion Prompt #060의 「세그먼트 컨트롤」(Segmented control) 효과를 내 프로젝트에 적용해 주세요.
+효과: 붙어 있는 버튼 모음 중 하나를 골라 뷰를 전환하는 컴포넌트
+구현 단계:
+- 일, 주, 월 옵션을 차례로 클릭
+- 파란색 선택 하이라이트가 현재 옵션으로 슬라이드 이동
+- 하단 막대 차트 데이터를 선택 단위에 맞춰 갱신
+활용 장면: 일/주/월처럼 같은 콘텐츠의 2~4가지 보기 모드를 전환할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#060
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/060.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

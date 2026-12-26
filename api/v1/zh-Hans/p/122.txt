@@ -1,0 +1,12 @@
+请参考 Motion Prompt #122，为我的项目制作「跟随动作」（Follow-through）。
+效果：主体停下后，局部仍延迟摆动
+参考示例的实现步骤：
+- 圆形角色滑入并急停
+- 头顶旗子和尾巴继续摆动
+- 摆幅逐渐减小直至静止
+适用场景：表现惯性和柔软材质。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#122
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/122.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

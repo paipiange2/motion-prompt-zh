@@ -1,0 +1,12 @@
+Motion Prompt #001의 「팝인」(Pop-in) 효과를 내 프로젝트에 적용해 주세요.
+효과: 통통 튀어 오르듯 탄성 있게 나타나는 효과
+구현 단계:
+- 아이콘을 크기 0에서 확대
+- 0.28초부터 약 126%까지 튀어 올랐다가 원래 크기로 안착
+- 0.62초에 오른쪽 위 알림 배지가 팝인으로 등장
+활용 장면: 아이콘, 버튼, 배지 등 작은 요소를 가볍게 강조하며 등장시킬 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#001
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/001.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #090，为我的项目制作「懒加载」（Lazy loading）。
+效果：图片接近视口时才开始加载
+参考示例的实现步骤：
+- 先显示首行图片
+- 灰色占位框进入视口才加载
+- 用图片淡入替换转圈提示
+适用场景：图片较多的长页面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#090
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/090.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

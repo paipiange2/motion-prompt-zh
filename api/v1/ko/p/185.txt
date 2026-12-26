@@ -1,0 +1,12 @@
+Motion Prompt #185의 「인서트 샷」(Insert shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 같은 장면 속 중요한 사물이나 손동작을 짧게 끼워 넣는 샷
+구현 단계:
+- 메인 인물 쇼트에서 같은 장면의 손목시계 클로즈업으로 하드 컷
+- 시계 디테일과 초침 움직임을 1.3초간 선명하게 표시
+- 다시 원래 메인 쇼트로 즉시 복귀해 흐름 유지
+활용 장면: 작은 소품이나 손동작처럼 이야기에 중요한 디테일을 강조할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#185
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/185.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

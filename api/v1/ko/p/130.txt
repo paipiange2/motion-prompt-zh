@@ -1,0 +1,12 @@
+Motion Prompt #130의 「웨이브 텍스트」(Wave text) 효과를 내 프로젝트에 적용해 주세요.
+효과: 글자들이 파도처럼 차례대로 오르내리는 효과
+구현 단계:
+- 단어를 개별 글자 단위로 분리
+- 각 글자에 동일한 진폭의 상하 사인파 움직임 적용
+- 글자마다 위상을 조금씩 늦춰 연속적인 파도 리듬 형성
+활용 장면: 로고, 짧은 제목, 음악 리듬에 맞춘 자막에 경쾌함과 생동감을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#130
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/130.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

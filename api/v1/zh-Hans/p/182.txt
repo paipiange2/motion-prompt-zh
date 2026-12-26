@@ -1,0 +1,12 @@
+请参考 Motion Prompt #182，为我的项目制作「深焦镜头」（Deep focus）。
+效果：从近处到远处全部清晰
+参考示例的实现步骤：
+- 将近处花朵纳入焦内
+- 保留中景人物细节
+- 远处建筑同样清晰
+适用场景：多层次场面调度。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#182
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/182.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

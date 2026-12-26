@@ -1,0 +1,12 @@
+Motion Prompt #110의 「어안 렌즈」(Fisheye lens) 효과를 내 프로젝트에 적용해 주세요.
+효과: 중앙이 볼록하게 커지고 직선이 둥글게 휘어지는 초광각 렌즈 효과
+구현 단계:
+- 화면 중앙 영역을 볼록하게 확대하는 방사형 왜곡 적용
+- 건물과 도로의 직선을 바깥쪽 곡선으로 휘어지게 변환
+- 네 모서리 위치를 고정해 초광각 배럴 왜곡 완성
+활용 장면: 스케이트보드나 뮤직비디오처럼 박력 있고 개성 있는 초광각 시점을 만들 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#110
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/110.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

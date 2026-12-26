@@ -1,0 +1,12 @@
+Motion Prompt #077의 「가로 스크롤」(Horizontal scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 세로로 스크롤할 때 콘텐츠가 가로 방향으로 흘러가게 하는 효과
+구현 단계:
+- 세로 스크롤로 작업물 섹션에 진입
+- 해당 섹션을 화면에 일시 고정
+- 세로 스크롤 진행량에 맞춰 카드 4장을 왼쪽으로 슬라이드
+활용 장면: 긴 세로 페이지 안에서 포트폴리오, 사례, 제품 카드를 가로로 나열해 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#077
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/077.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

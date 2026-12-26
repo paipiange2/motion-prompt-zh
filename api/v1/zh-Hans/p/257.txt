@@ -1,0 +1,12 @@
+请参考 Motion Prompt #257，为我的项目制作「液态玻璃」（Liquid glass）。
+效果：像水做的透镜一样弯曲背后的画面
+参考示例的实现步骤：
+- 让圆角玻璃条滑过文字
+- 边缘处的底图放大和弯曲更明显
+- 在上边缘保留白色高光
+适用场景：玻璃质感控件。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#257
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/257.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

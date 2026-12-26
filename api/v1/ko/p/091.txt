@@ -1,0 +1,12 @@
+Motion Prompt #091의 「무한 스크롤」(Infinite scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 목록 맨 아래에 닿으면 다음 항목을 자동으로 이어 불러오는 방식
+구현 단계:
+- 목록 최하단 도달 시점을 감지
+- 하단에 로딩 스피너를 잠시 표시
+- 새 항목 3개를 이어 붙여 끊김 없이 스크롤 유지
+활용 장면: 페이지 이동 없이 계속 훑어보는 SNS 피드나 뉴스 목록에
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#091
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/091.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

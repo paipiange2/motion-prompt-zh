@@ -1,0 +1,12 @@
+Motion Prompt #227의 「히트맵」(Heatmap) 효과를 내 프로젝트에 적용해 주세요.
+효과: 표의 각 칸을 값의 크기에 따른 색 농도로 채우는 차트
+구현 단계:
+- 12열 5행의 격자 셀과 왼쪽 행 라벨을 정렬한다
+- 왼쪽 위에서 오른쪽 아래로 대각선 파동처럼 값에 맞는 파란색을 채운다
+- 색상의 진하기로 수치의 높고 낮음을 직관적으로 구분한다
+활용 장면: 요일·시간대별 밀집도나 활성 구간을 한눈에 파악할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#227
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/227.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

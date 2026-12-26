@@ -1,0 +1,12 @@
+Motion Prompt #210의 「복셀 아트」(Voxel art) 효과를 내 프로젝트에 적용해 주세요.
+효과: 작은 정육면체 블록을 쌓아 만든 3D 입체 스타일
+구현 단계:
+- 모든 사물을 작은 정육면체 블록을 쌓은 3D 형태로 구성한다
+- 윗면은 밝고 옆면은 어둡게 명암을 주어 입체감을 살린다
+- 약간 위에서 내려다본 시점으로 블록의 각진 모서리를 보여 준다
+활용 장면: 게임풍 3D 그래픽이나 아기자기한 미니어처 디오라마.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#210
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/210.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

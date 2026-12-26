@@ -1,0 +1,12 @@
+Motion Prompt #178의 「하이 앵글」(High angle) 효과를 내 프로젝트에 적용해 주세요.
+효과: 높은 위치에서 아래를 내려다보며 찍는 앵글
+구현 단계:
+- 카메라 높이를 눈높이보다 훨씬 위로 상승
+- 렌즈를 아래로 기울여 내려다보는 부감 구도 설정
+- 지면 비율을 넓히고 인물 비중을 줄여 왜소함과 공간감 부각
+활용 장면: 인물을 약하고 작아 보이게 하거나 주변 상황을 위에서 내려다보며 설명할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#178
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/178.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+Motion Prompt #144의 「화면 분할」(Split screen) 효과를 내 프로젝트에 적용해 주세요.
+효과: 한 화면을 여러 구역으로 나눠 서로 다른 장면을 동시에 보여 주는 연출
+구현 단계:
+- 단일 전체 화면에서 시작해 분할선으로 2열·3열 순차 분할
+- 각 분할 영역에 바다·도시·들판 장면을 개별 클리핑해 배치
+- 모든 구역의 애니메이션이 동시에 독립적으로 재생되도록 유지
+활용 장면: 비교, 동시 진행, 여러 인물·장소나 전후 모습을 나란히 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#144
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/144.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

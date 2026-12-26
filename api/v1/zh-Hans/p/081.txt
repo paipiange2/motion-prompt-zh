@@ -1,0 +1,12 @@
+请参考 Motion Prompt #081，为我的项目制作「悬停抬升」（Hover lift）。
+效果：悬停时元素抬高并加深阴影
+参考示例的实现步骤：
+- 指针进入卡片
+- 仅抬高当前卡片并扩大阴影
+- 移出时回落
+适用场景：可点击内容卡片。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#081
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/081.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

@@ -1,0 +1,12 @@
+Motion Prompt #011의 「스쿼시 앤 스트레치」(Squash & stretch) 효과를 내 프로젝트에 적용해 주세요.
+효과: 찌그러뜨리고 늘려서 물체의 탄성과 무게감을 표현하는 기법
+구현 단계:
+- 도약 시 세로 방향으로 길게 늘림
+- 착지 시 납작하게 누르며 양옆으로 넓힘
+- 원래 형태로 복원하며 다시 튀어 오름
+활용 장면: 캐릭터나 로고에 쫀득한 탄성과 무게감을 부여할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#011
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/011.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

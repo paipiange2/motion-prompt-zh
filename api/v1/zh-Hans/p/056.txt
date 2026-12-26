@@ -1,0 +1,12 @@
+请参考 Motion Prompt #056，为我的项目制作「轻提示」（Toast notification）。
+效果：短消息出现后自动消失
+参考示例的实现步骤：
+- 点击保存
+- 右下角滑入深色提示条
+- 倒计时结束后滑出
+适用场景：保存成功等非阻塞提示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#056
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/056.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

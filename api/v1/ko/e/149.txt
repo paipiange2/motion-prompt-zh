@@ -1,0 +1,46 @@
+// Motion Prompt #149 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#149
+//
+// 스크롤 숨김 헤더 / Hide-on-scroll header
+// 팩: lp2 (랜딩 페이지 · 웹 인터랙션 2) · element 05 · 카테고리: 스크롤 연출
+// 효과: 아래로 스크롤하면 숨고 위로 올리면 다시 나타나는 헤더
+// 효과 단계:
+//   - 아래 방향 스크롤 감지 시 헤더를 위로 슬라이드해 숨김
+//   - 본문 콘텐츠가 화면을 넓게 쓰도록 상단 공간 확보
+//   - 위로 스크롤하거나 페이지 최상단 근처에서는 즉시 헤더 복귀
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 168 viewport with a 34 px header fixed at the top. Scroll: 0→170 px over 0.3–1.1 s (down), 170→100 over 1.5–1.9 s (up), 100→230 over 2.4–2.9 s (down), 230→0 over 3.3–4.3 s (up), each with cubic ease-in-out. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - If the last movement was downward the header hides; if upward it shows. Within 34 px of the top of the page it always shows.
+//   - Hiding and showing both move it 36 px upward over 0.3 s (quadratic ease-in-out), like transform: translateY with a transition.
+//   - While scrolled, a 12 px shadow sits under the header (opacity 0→0.14 over the first 30 px of scroll). The scrollbar thumb follows the scroll.
+// 활용 장면: 모바일 등 좁은 화면에서 콘텐츠 영역을 확보하면서 메뉴 접근성도 유지할 때.
+// 태그: header, hide-on-scroll, headroom, navigation, sticky-header, scroll-direction
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#149
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 05
+// 05 隠れるヘッダー（下へスクロールするとヘッダーが上へ引っ込み、上へ戻すとすっと出てくる）
+CELLS[4] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k);
+  const SY = t => steps([[0.3, 0], [1.1, 170], [1.5, 170], [1.9, 100], [2.4, 100], [2.9, 230], [3.3, 230], [4.3, 0]], t), y = SY(u);
+  // 最後に動いた向きが「下」なら隠す（ページの一番上にいるときは出す）
+  const hidden = t => { const yt = SY(t); if (yt < 34) return false; for (let i = 0, tt = t; i < 600; i++, tt -= 1 / 120) { const d = SY(tt) - SY(tt - 1 / 120); if (Math.abs(d) > 1e-4) return d > 0; } return false; };
+  const q = trans(hidden, u, 0.3, eIOs);
+  view(k, () => {
+    k.save(); k.translate(0, -y);
+    pic(k, 24, 48, 214, 110, 1, 8);
+    txt(k, '出行准备，', 262, 84, `800 22px ${JP}`, C.ink); txt(k, '一站搞定。', 262, 114, `800 22px ${JP}`, C.ink); bars(k, 262, 128, 200, 2); btn(k, 262, 152, 100, 24, '查看详情');
+    k.fillStyle = C.soft; k.fillRect(0, 196, VW, 260);
+    txt(k, '热门方案', VW / 2, 232, `800 17px ${JP}`, C.ink, 'center');
+    for (let r = 0; r < 2; r++) for (let i = 0; i < 3; i++) { const x = 34 + i * 152, y0 = 250 + r * 100; k.fillStyle = '#fff'; rr(k, x, y0, 136, 88, 8); k.fill(); pic(k, x + 8, y0 + 8, 120, 46, (i + r) % 3, 5); bars(k, x + 10, y0 + 64, 100, 2, C.faint, 5, 10); }
+    k.restore();
+    const hy = -36 * q;
+    if (y > 0 && q < 1) { const g = k.createLinearGradient(0, hy + 34, 0, hy + 46); g.addColorStop(0, `rgba(28,35,51,${0.14 * clamp(y / 30)})`); g.addColorStop(1, 'rgba(28,35,51,0)'); k.fillStyle = g; k.fillRect(0, hy + 34, VW, 12); }
+    header(k, hy);
+    sbar(k, y / 230, 0.42);
+  });
+};

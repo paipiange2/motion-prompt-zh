@@ -1,0 +1,12 @@
+Motion Prompt #057의 「탭」(Tabs) 효과를 내 프로젝트에 적용해 주세요.
+효과: 상단 라벨을 클릭해 같은 공간의 콘텐츠 패널을 전환하는 컴포넌트
+구현 단계:
+- 상단 탭 항목을 순서대로 클릭
+- 파란색 활성 밑줄이 선택한 탭 아래로 슬라이드 이동
+- 하단 콘텐츠 패널을 해당 탭 내용으로 전환
+활용 장면: 같은 위계의 연관된 화면 여러 개를 한 영역 안에서 오가며 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#057
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/057.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

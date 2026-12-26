@@ -1,0 +1,54 @@
+// Motion Prompt #156 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#156
+//
+// 호버 텍스트 롤 / Text roll on hover
+// 팩: lp2 (랜딩 페이지 · 웹 인터랙션 2) · element 12 · 카테고리: 마우스 · 입력 인터랙션
+// 효과: 마우스를 올리면 글자가 위로 굴러가며 새 색 글자로 바뀌는 효과
+// 효과 단계:
+//   - 메뉴 글자 아래에 강조 색상의 복제 글자를 배치하고 영역 클리핑
+//   - 호버 시 글자마다 짧은 시차를 두고 위로 굴려 색이 다른 글자로 교체
+//   - 커서가 벗어나면 같은 시차와 속도로 아래 방향으로 원위치 복귀
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 168 viewport with three menu words (WORKS, ABOUT, CONTACT; 30 px, weight 800, 1 px letter spacing). The cursor rests on each, left to right, for about 0.85 s. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - An orange copy of each word sits 40 px below it, and both are clipped to a 39 px tall box (overflow: hidden).
+//   - On hover each letter, staggered by 0.035 s, moves 40 px up and out over 0.36 s (cubic ease-in-out) while its orange copy rises into place.
+//   - On leave the letters roll back down with the same stagger and timing.
+// 활용 장면: 헤더 내비게이션이나 버튼 같은 짧은 텍스트 링크에 경쾌한 손맛을 줄 때.
+// 태그: text-roll, hover, menu, link, stagger, typography
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#156
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 12
+// 12 テキストロール（メニューの文字にカーソルを乗せると、文字が上に回って同じ文字が下から出てくる）
+CELLS[11] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k);
+  const LINKS = ['WORKS', 'ABOUT', 'CONTACT'], F = `800 30px ${EN}`, GAP = 44, LY = 100, LH = 40;
+  const cur = t => path([[0, 110, 200], [0.4, 120, 92], [1.25, 140, 96], [1.5, 252, 92], [2.35, 268, 96], [2.6, 380, 92], [3.45, 400, 96], [3.9, 450, 200], [4.7, 110, 200]], t);
+  view(k, () => {
+    k.fillStyle = '#FFF3EA'; k.fillRect(0, 0, VW, VH);
+    logo(k, 24, 28); txt(k, 'MENU', VW - 26, 28.5, `800 11px ${EN}`, C.sub, 'right', 'middle', '2px');
+    k.font = F; k.letterSpacing = '1px'; const ws = LINKS.map(s => k.measureText(s).width); k.letterSpacing = '0px';
+    let x = (VW - ws.reduce((a, b) => a + b, 0) - GAP * (LINKS.length - 1)) / 2;
+    LINKS.forEach((s, i) => {
+      const x0 = x, x1 = x + ws[i], inside = t => { const [a, b] = cur(t); return a > x0 - 6 && a < x1 + 6 && b > LY - 30 && b < LY + 10; };
+      const on = inside(u), tc = lastSwitch(inside, u);
+      k.save(); k.beginPath(); k.rect(x0 - 4, LY - 31, ws[i] + 8, 39); k.clip();
+      let cxp = x0;
+      [...s].forEach((ch, j) => {
+        const f = tc === null ? (on ? 1 : 0) : eIO(P(u, tc + 0.035 * j, tc + 0.035 * j + 0.36)), q = on ? f : 1 - f;
+        k.font = F; k.letterSpacing = '1px'; const cw = k.measureText(ch).width; k.letterSpacing = '0px';
+        txt(k, ch, cxp, LY - LH * q, F, C.ink, 'left', 'alphabetic', '1px');
+        txt(k, ch, cxp, LY + LH - LH * q, F, C.acc, 'left', 'alphabetic', '1px');
+        cxp += cw;
+      });
+      k.restore();
+      x += ws[i] + GAP;
+    });
+    bars(k, VW / 2 - 110, 132, 220, 1, '#F1D9C9', 6);
+    const [cx, cy] = cur(u); cursor(k, cx, cy);
+  });
+};

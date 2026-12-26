@@ -1,0 +1,12 @@
+Motion Prompt #200의 「스테인드글라스」(Stained glass) 효과를 내 프로젝트에 적용해 주세요.
+효과: 검은 납선으로 나눈 색유리 사이로 빛이 투과하는 화풍
+구현 단계:
+- 굵은 검은 납선으로 대상과 배경의 윤곽을 분할한다
+- 나뉜 영역마다 서로 다른 색상의 유리 조각을 채운다
+- 유리 뒤에서 빛이 투과해 반짝이는 발광감을 더한다
+활용 장면: 경건하거나 화려하게 빛나는 장식 그래픽, 창문 패턴.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#200
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/200.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

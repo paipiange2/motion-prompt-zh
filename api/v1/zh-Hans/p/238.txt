@@ -1,0 +1,12 @@
+请参考 Motion Prompt #238，为我的项目制作「泳道图」（Swimlane diagram）。
+效果：按负责人分泳道排列步骤
+参考示例的实现步骤：
+- 分出客户、销售、制作三条泳道
+- 步骤框按责任人依次出现
+- 跨泳道用折线箭头连接
+适用场景：跨部门协作流程。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#238
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/238.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

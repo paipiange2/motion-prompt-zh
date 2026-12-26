@@ -1,0 +1,12 @@
+Motion Prompt #183의 「설정 샷」(Establishing shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 장면 시작 부분에서 장소와 분위기를 소개하는 넓은 샷
+구현 단계:
+- 높은 시점과 광각 렌즈로 도시 전체 풍경 포착
+- 안정적으로 천천히 전진하며 공간의 규모감 전달
+- 화면 좌측 하단에 장소와 시간대 자막 오버레이 표시
+활용 장면: 새 장면이 시작될 때 어디인지 알려 주거나 장소·시간대가 바뀔 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#183
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/183.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

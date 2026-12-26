@@ -1,0 +1,38 @@
+// Motion Prompt #013 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#013
+//
+// 液态动效 / Liquid motion
+// 专题: motion (动态图形) · element 13 · 分类: 运动细节
+// 效果: 形状像液体一样流动和融合
+// 效果拆解:
+//   - 拉长一团液体
+//   - 中段变细并分裂成水滴
+//   - 水滴靠近后重新融合
+// 原版技术参数（英文）：
+//   - Lead circle (radius 44): moves 300 px right at 0.35–1.45 s with cubic-bezier(.7, 0, .2, 1), rising 34 px on a sine arc while moving; returns the same way at 2.7–3.8 s.
+//   - Seven circles follow the same path, each 0.065 s later, radius tapering 44→15, wobbling ±6 px vertically.
+//   - Even while it rests, three small circles (radius 15, 13, 11) move in and out between 34 and 64 px from it, twice per cycle.
+//   - Merged look: draw the circles in white → blur 9 px → threshold the alpha (soft only between 112 and 144) → fill what remains with colour.
+//   - Fill is a diagonal gradient mint → blue → violet (#7C5CFF), with a white elliptical highlight on the lead circle.
+// 适用场景: 液体、柔和的有机过渡。
+// 关键词: liquid, blob, goo, gooey, metaball, fluid, organic, drip
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#013
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 13
+// 13 リキッドモーション（しずくが伸びて、ちぎれて、ぬるっと1つにまとまる）
+const LQ = bez(.7, 0, .2, 1);
+const lqPos = uu => { const u = mod(uu, CYC); let p; if (u < 0.35) p = 0; else if (u < 1.45) p = LQ(P(u, 0.35, 1.45)); else if (u < 2.7) p = 1; else if (u < 3.8) p = 1 - LQ(P(u, 2.7, 3.8)); else p = 0; const mvp = (u >= 0.35 && u < 1.45) ? P(u, 0.35, 1.45) : (u >= 2.7 && u < 3.8) ? P(u, 2.7, 3.8) : 0; return [lerp(120, 420, p), 104 - 34 * Math.sin(Math.PI * mvp)]; };
+CELLS[12] = (k, w, h, u) => {
+  stage(k);
+  const blobs = [];
+  for (let i = 0; i < 8; i++) { const [x, y] = lqPos(u - i * 0.065); blobs.push([x, y + (i ? 6 * Math.sin(u * 2.67 + i) : 0), lerp(44, 15, i / 7)]); }
+  // 止まっている間、まわりで小さなしずくが出入りする
+  for (let j = 0; j < 3; j++) { const [x, y] = lqPos(u - 0.1), a = j * 2.2 + 0.6, d = 34 + 30 * (0.5 - 0.5 * Math.cos(u / CYC * Math.PI * 4 + j * 2.1)); blobs.push([x + Math.cos(a) * d, y + Math.sin(a) * d * 0.8, 15 - j * 2]); }
+  const L = goo(g => { for (const b of blobs) { g.beginPath(); g.arc(b[0], b[1], b[2], 0, 7); g.fill(); } }, 9, g => { const gr = g.createLinearGradient(60, 30, 480, 180); gr.addColorStop(0, C.mint); gr.addColorStop(0.55, C.blue); gr.addColorStop(1, '#7C5CFF'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  k.drawImage(L, 0, 0);
+  const [hx, hy] = lqPos(u); k.fillStyle = 'rgba(255,255,255,.75)'; k.beginPath(); k.ellipse(hx - 14, hy - 17, 10, 6, -0.6, 0, 7); k.fill();
+};

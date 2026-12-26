@@ -1,0 +1,12 @@
+Motion Prompt #049의 「모달 대화상자」(Modal dialog) 효과를 내 프로젝트에 적용해 주세요.
+효과: 배경을 어둡게 가리고 화면 중앙에 열리는 팝업 창
+구현 단계:
+- 열기 버튼을 클릭해 트리거
+- 배경 페이지를 어둡게 덮고 중앙에 모달을 확대하며 표시
+- 닫기 아이콘(×)을 클릭하면 모달을 닫음
+활용 장면: 삭제 확인이나 짧은 입력처럼 사용자가 잠시 멈추고 한 가지 작업을 처리해야 할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#049
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/049.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

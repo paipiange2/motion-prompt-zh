@@ -1,0 +1,12 @@
+Motion Prompt #206의 「레이어드 페이퍼 아트」(Layered paper art) 효과를 내 프로젝트에 적용해 주세요.
+효과: 오려 낸 색종이를 여러 겹 쌓아 그림자로 입체감을 만든 스타일
+구현 단계:
+- 대상의 윤곽을 여러 층의 색종이 레이어로 분리한다
+- 앞뒤 원근 순서대로 색종이 층을 겹쳐 쌓는다
+- 각 층의 가장자리에 부드러운 그림자를 드리워 깊이감을 준다
+활용 장면: 그림책이나 입체 카드처럼 따뜻하고 깊이감 있는 비주얼.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#206
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/206.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

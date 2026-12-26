@@ -1,0 +1,12 @@
+Motion Prompt #031의 「크레인 업」(Crane up) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라 자체를 높은 곳으로 들어 올리는 움직임
+구현 단계:
+- 카메라 위치를 수직 위로 상승
+- 상승과 동시에 카메라 각도를 아래로 틸트
+- 눈높이 시점에서 인물과 주변을 내려다보는 구도로 전환
+활용 장면: 장면 끝에서 인물로부터 멀어지며 주변 공간의 전체 규모를 드러낼 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#031
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/031.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

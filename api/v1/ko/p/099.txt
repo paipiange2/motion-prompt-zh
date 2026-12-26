@@ -1,0 +1,12 @@
+Motion Prompt #099의 「실루엣」(Silhouette) 효과를 내 프로젝트에 적용해 주세요.
+효과: 밝은 하늘을 배경으로 피사체를 검은 윤곽만으로 표현
+구현 단계:
+- 밝은 노을 하늘을 기준으로 노출 설정
+- 전경의 인물과 건물을 어두운 검은 형태로 처리
+- 내부 디테일을 줄이고 선명한 외곽 실루엣만 유지
+활용 장면: 노을이나 밝은 창문을 배경으로 형태와 포즈만으로 강한 인상을 남길 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#099
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/099.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

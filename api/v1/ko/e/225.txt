@@ -1,0 +1,55 @@
+// Motion Prompt #225 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#225
+//
+// 산점도 / Scatter plot
+// 팩: diagram (프레젠테이션 도표와 차트) · element 09 · 카테고리: 수치를 보여주는 차트
+// 효과: 점의 분포로 두 수치의 상관관계를 보는 차트
+// 효과 단계:
+//   - L자형 가로세로 좌표축과 연한 가로 격자선을 배치한다
+//   - 왼쪽에서 오른쪽 순서로 파란 데이터 점들을 우상향 분포로 찍는다
+//   - 분포의 흐름을 요약하는 점선 추세선을 대각선으로 그린다
+// 원본 기술 파라미터 (영어):
+//   - Axes: L-shaped axes from x = 96 to 448 and y = 24 to 184 (gray, 2.5 px) with three light horizontal grid lines; they stay for the whole cycle
+//   - Dots: 52 dots (fixed seed) of radius 5 px in blue, scattered upward to the right, each popping in over 0.28 s (ease-out-back) from left to right between 0.4 s and 1.65 s according to its x
+//   - Trend line: a gray dashed line (7 px dash, 8 px gap) grows from bottom-left to top-right from 1.85 s to 2.5 s
+//   - Unlike #226 Bubble chart: many small dots, all the same size
+//   - End: the axes and grid stay; only the data fades out from 4.15 s to 4.55 s (one pass = 4.7 s)
+// 활용 장면: 두 변수 사이의 상관관계나 이상치를 한눈에 파악할 때.
+// 태그: scatter plot, scatter chart, correlation, dots, trend line, xy chart, data
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#225
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 09
+// 09 散布図: many small dots pop in from left to right, rising to the right; a dashed trend line follows
+const SCPTS = (() => {
+  const r = rand(907), pts = [];
+  for (let i = 0; i < 52; i++) {
+    const x = 0.04 + r() * 0.92;
+    const y = clamp(0.1 + 0.74 * x + (r() + r() - 1) * 0.2, 0.05, 0.95);
+    pts.push({ x, y });
+  }
+  return pts.sort((a, b) => a.x - b.x);
+})();
+function scatter(k, w, h, u) {
+  bg(k, w, h);
+  const A = SC; axes(k, A.x0, A.y0, A.x1, A.y1);
+  const fo = dataFade(u);
+  k.save(); k.globalAlpha = fo;
+  const X = x => lerp(A.x0 + 10, A.x1 - 8, x), Y = y => lerp(A.y1 - 8, A.y0 + 6, y);
+  // trend line (drawn after the dots)
+  const tl = easeInOut(P(u, 1.85, 2.5));
+  if (tl > 0) {
+    const xa = X(0.02), ya = Y(0.11), xb = X(0.98), yb = Y(0.83);
+    seg(k, xa, ya, lerp(xa, xb, tl), lerp(ya, yb, tl), C.g4, 2.5, [7, 8]);
+  }
+  for (const p of SCPTS) {
+    const t0 = 0.4 + p.x * 1.25;
+    const s = easeOutBack(P(u, t0, t0 + 0.28));
+    dot(k, X(p.x), Y(p.y), 5 * s, C.blue);
+  }
+  k.restore();
+}
+CELLS[8] = scatter;

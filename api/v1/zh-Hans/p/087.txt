@@ -1,0 +1,12 @@
+请参考 Motion Prompt #087，为我的项目制作「前后对比滑块」（Before/after slider）。
+效果：拖动分隔线比较处理前后
+参考示例的实现步骤：
+- 重叠同一照片的两个版本
+- 拖动中间分界线
+- 左边灰度，右边彩色
+适用场景：修图、改造前后对照。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#087
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/087.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

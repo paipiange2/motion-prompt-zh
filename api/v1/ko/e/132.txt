@@ -1,0 +1,36 @@
+// Motion Prompt #132 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#132
+//
+// 가변 폰트 애니메이션 / Variable font animation
+// 팩: motion2 (모션 그래픽 연출 2) · element 12 · 카테고리: 텍스트 · 도형 연출
+// 효과: 글자의 굵기가 끊김 없이 부드럽게 변하는 효과
+// 효과 단계:
+//   - 동일한 단어를 가변 폰트 축으로 렌더링
+//   - 글자 굵기를 100에서 900 사이로 부드럽게 왕복 보간
+//   - 하단 슬라이더와 수치 표시를 현재 굵기와 동기화
+// 원본 기술 파라미터 (영어):
+//   - "MOTION" (112 px, system-ui, 2 px letter spacing). The weight goes back and forth twice per 4.7 s: v = 0.5 − 0.5·cos(2π × 2 × time ÷ 4.7), which eases at both ends.
+//   - Weight = round(100 + 800v), from 100 to 900, set directly as the font weight.
+//   - A slider below (x = 112→427, y = 180) labelled thin on the left and bold on the right. The knob (yellow, radius 14) follows v, with the current weight shown above it.
+// 활용 장면: 제목이나 로고, 강조하고 싶은 단어의 강약을 글자 형태 자체로 표현할 때.
+// 태그: variable-font, font-weight, typography, text, weight, kinetic-type
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#132
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 12
+// 12 可変フォントアニメーション（同じ単語の太さが、細→極太→細となめらかに変わる）
+CELLS[11] = (k, w, h, u) => {
+  stage(k);
+  const v = 0.5 - 0.5 * Math.cos(2 * Math.PI * 2 * u / CYC), wt = Math.round(100 + 800 * v);
+  txt(k, 'MOTION', w / 2, 80, `${wt} 112px system-ui`, '#fff', 'center', 'middle', '2px');
+  const x0 = 112, x1 = w - 112, y = 180, kx = x0 + (x1 - x0) * v;
+  txt(k, '细', x0 - 34, y + 1, `300 30px ${JP}`, C.dim, 'center', 'middle');
+  txt(k, '粗', x1 + 34, y + 1, `900 30px ${JP}`, C.dim, 'center', 'middle');
+  k.fillStyle = C.navy3; rr(k, x0, y - 5, x1 - x0, 10, 5); k.fill();
+  k.fillStyle = C.blue; rr(k, x0, y - 5, Math.max(10, kx - x0), 10, 5); k.fill();
+  k.fillStyle = C.yel; k.beginPath(); k.arc(kx, y, 14, 0, 7); k.fill();
+  txt(k, String(wt), kx, y - 30, `800 24px ${DISP}`, C.yel, 'center', 'middle');
+};

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #109，为我的项目制作「镜头眩光」（Lens flare）。
+效果：强光在镜头内产生光环和光斑
+参考示例的实现步骤：
+- 太阳从建筑后露出
+- 沿光源与画面中心的连线排布光斑
+- 叠加光环、六边形和放射光
+适用场景：强光入镜、电影氛围。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#109
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/109.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #242，为我的项目制作「滚动序列帧动画」（Image sequence on scroll）。
+效果：产品随着滚动旋转
+参考示例的实现步骤：
+- 准备 36 帧商品旋转图
+- 将滚动进度映射到帧号
+- 反向滚动时倒序播放
+适用场景：展示商品各个角度。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#242
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/242.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

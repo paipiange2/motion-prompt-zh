@@ -1,0 +1,12 @@
+Motion Prompt #242의 「스크롤 이미지 시퀀스」(Image sequence on scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤할 때마다 연속 프레임을 바꿔 제품을 회전시키는 연출
+구현 단계:
+- 제품을 한 바퀴 촬영한 36개 연속 프레임을 준비한다
+- 스크롤 진행률을 현재 프레임 번호에 1:1로 매핑한다
+- 역방향 스크롤 시 프레임을 역순 재생해 자연스럽게 되돌린다
+활용 장면: 애플 제품 페이지처럼 스크롤로 제품의 모든 각도나 영상 시퀀스를 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#242
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/242.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

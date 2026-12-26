@@ -1,0 +1,12 @@
+请参考 Motion Prompt #047，为我的项目制作「J 型剪辑」（J-cut）。
+效果：下一场景的声音先于画面进入
+参考示例的实现步骤：
+- 下一场景的声音提前进入
+- 短暂保留当前画面
+- 随后再切换视频轨道
+适用场景：声音先入、引出下一幕。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#047
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/047.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

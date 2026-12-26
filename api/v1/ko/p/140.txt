@@ -1,0 +1,12 @@
+Motion Prompt #140의 「페이지 넘김」(Page curl) 효과를 내 프로젝트에 적용해 주세요.
+효과: 종이 모서리가 말려 넘어가며 다음 페이지가 드러나는 전환
+구현 단계:
+- 오른쪽 아래 모서리에서 접히는 선을 대각선으로 이동
+- 접힌 영역을 반전해 종이 뒷면과 그림자 표현
+- 넘어간 영역 아래로 다음 페이지와 접힘 그림자 노출
+활용 장면: 책, 카탈로그, 앨범, 챕터 구분처럼 종이 질감과 이야기 흐름을 살릴 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#140
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/140.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

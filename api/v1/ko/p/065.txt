@@ -1,0 +1,12 @@
+Motion Prompt #065의 「햄버거 메뉴」(Hamburger menu) 효과를 내 프로젝트에 적용해 주세요.
+효과: 메뉴를 여닫는 가로 세 줄 모양 아이콘 버튼
+구현 단계:
+- 우측 상단 세 줄 아이콘을 클릭
+- 아이콘이 × 모양으로 변형되며 드롭다운 메뉴가 전개
+- 아이콘을 다시 클릭하면 메뉴를 접고 원래 모양으로 복귀
+활용 장면: 좁은 모바일 화면에서 메인 내비게이션을 버튼 하나로 깔끔하게 접어 둘 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#065
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/065.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

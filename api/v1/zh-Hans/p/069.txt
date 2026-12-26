@@ -1,0 +1,12 @@
+请参考 Motion Prompt #069，为我的项目制作「骨架屏」（Skeleton screen）。
+效果：加载时以灰色块预示内容布局
+参考示例的实现步骤：
+- 点击重新加载
+- 用同形灰色块占位并扫过亮带
+- 数据就绪后显示真实内容
+适用场景：列表加载过渡。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#069
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/069.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

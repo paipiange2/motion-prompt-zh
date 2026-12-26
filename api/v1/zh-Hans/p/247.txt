@@ -1,0 +1,12 @@
+请参考 Motion Prompt #247，为我的项目制作「封面流（Cover Flow）」（Cover Flow）。
+效果：倾斜的封面旋转到正中
+参考示例的实现步骤：
+- 让中央封面正对观众
+- 两侧封面倾斜并部分重叠
+- 切换时新封面转正，标题同步变化
+适用场景：专辑、书籍封面浏览。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#247
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/247.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

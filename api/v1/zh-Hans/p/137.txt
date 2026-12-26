@@ -1,0 +1,12 @@
+请参考 Motion Prompt #137，为我的项目制作「推入转场」（Push transition）。
+效果：下一画面把当前画面推出
+参考示例的实现步骤：
+- 从侧面推入下一幕
+- 两幕边缘相接同时移动
+- 旧场景完整移出
+适用场景：有方向感的场景切换。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#137
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/137.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

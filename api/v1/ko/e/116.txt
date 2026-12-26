@@ -1,0 +1,30 @@
+// Motion Prompt #116 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#116
+//
+// 듀오톤 / Duotone
+// 팩: photo (사진 표현 · 빛과 스타일) · element 20 · 카테고리: 톤과 후보정 스타일
+// 효과: 어두운 영역과 밝은 영역을 단 두 가지 색으로 매핑
+// 효과 단계:
+//   - 이미지의 어두운 영역을 짙은 남색에 매핑
+//   - 밝은 영역을 선명한 핑크 색상에 매핑
+//   - 중간 톤은 두 색 사이의 그라데이션만으로 구성
+// 원본 기술 파라미터 (영어):
+//   - Scene 3: a bust on the left (head centre x 140, y 82, radius 28 px) and hills, a house, trees and the sun (x 432, y 54, radius 15 px) on the right. 
+//   - Two colours: #1F2A5C for the dark end, #FF9FB2 for the light end
+//   - Conversion: from each colour’s luminance L, t = ((L − 70) / 180)^2.4, and the two colours are mixed by t (this spreads the light tones apart)
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 활용 장면: 포스터, 앨범 커버, SNS 이미지를 브랜드 컬러로 통일할 때.
+// 태그: duotone, two-tone, gradient map, color overlay, poster, graphic
+// 크기: 539x208 px · 루프 길이: 5 s
+// 필요 키트: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#116
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 20
+// デュオトーン: 暗い所を藍、明るい所をピンクの2色だけに置き換える
+CELLS[19] = cell((k, u) => {
+  const a = env(u);
+  const DUO = mapPal(BASE, c => mixc('#1F2A5C', '#FF9FB2', Math.pow(clamp((lum(c) - 70) / (250 - 70)), 2.4)));
+  stageLand(k, pal(BASE, DUO, a));
+});

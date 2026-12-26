@@ -1,0 +1,12 @@
+请参考 Motion Prompt #200，为我的项目制作「彩绘玻璃」（Stained glass）。
+效果：黑色铅条分隔的透光彩色玻璃
+参考示例的实现步骤：
+- 用粗黑铅条分割轮廓
+- 各区域填入不同颜色的玻璃
+- 让背光穿过玻璃
+适用场景：教堂窗饰、装饰图案。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#200
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/200.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

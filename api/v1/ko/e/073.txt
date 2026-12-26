@@ -1,0 +1,46 @@
+// Motion Prompt #073 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#073
+//
+// 패럴랙스 스크롤 / Parallax scrolling
+// 팩: lp (랜딩 페이지 및 웹 인터랙션) · element 01 · 카테고리: 스크롤 효과
+// 효과: 스크롤할 때 배경 레이어가 콘텐츠보다 느리게 움직여 입체감을 주는 효과
+// 효과 단계:
+//   - 페이지를 아래 방향으로 스크롤
+//   - 헤드라인 콘텐츠는 기본 스크롤 속도로 이동
+//   - 하늘, 원경 산, 근경 산 레이어가 각기 다른 배율로 느리게 이동
+// 원본 기술 파라미터 (영어):
+//   - A browser window with a 511 × 168 viewport. Scroll: 0→120 px at 0.3–1.9 s, 120→0 at 2.9–4.3 s (cubic ease-in-out).
+//   - Each layer moves by scroll × factor: sky and sun 0.15, far hills 0.4, near hills 0.7.
+//   - Headline (28 px), button and the next section move at 1.0 (normal scrolling).
+//   - The next section (white) starts at the bottom of the hero (168 px) and slides over the slower background.
+//   - The scrollbar thumb on the right moves with the scroll.
+// 활용 장면: 히어로 섹션이나 배경 사진에 깊이감과 입체적인 서사를 더할 때
+// 태그: parallax, parallax-scrolling, scroll, depth, layers, hero, background
+// 크기: 539x208 px · 루프 길이: 4.8 s
+// 필요 키트: kit lp -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#073
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 01
+// 01 パララックススクロール（スクロールすると、空・山・見出しが違う速さで動く）
+CELLS[0] = (k, w, h, u) => {
+  frame(k);
+  const s = steps([[0.3, 0], [1.9, 1], [2.9, 1], [4.3, 0]], u), y = s * 120;
+  view(k, () => {
+    const g = k.createLinearGradient(0, 0, 0, 200); g.addColorStop(0, '#9DB6FB'); g.addColorStop(1, '#E6ECFF');
+    k.save(); k.translate(0, -y * 0.15);                         // 空と太陽: 0.15倍
+    k.fillStyle = g; k.fillRect(0, 0, VW, 260); k.fillStyle = C.acc; k.beginPath(); k.arc(392, 54, 25, 0, 7); k.fill(); k.restore();
+    k.save(); k.translate(0, -y * 0.4); mount(k, VW, 190, M1, '#7D9AF4', 0); k.restore();   // 遠い山: 0.4倍
+    k.save(); k.translate(0, -y * 0.7); mount(k, VW, 205, M2, '#4B6BDB', 1); k.restore();   // 近い山: 0.7倍
+    k.save(); k.translate(0, -y);                                // 見出し・ボタン・次のセクション: 1倍
+    txt(k, '去山里吧。', 34, 64, `800 28px ${JP}`, '#fff', 'left', 'alphabetic', '1px');
+    bars(k, 34, 78, 160, 2, 'rgba(255,255,255,.85)');
+    btn(k, 34, 106, 92, 26, '立即预订');
+    k.fillStyle = '#fff'; k.fillRect(0, VH, VW, 200);
+    txt(k, '热门路线', 34, VH + 34, `800 16px ${JP}`, C.ink);
+    for (let i = 0; i < 3; i++) { pic(k, 34 + i * 152, VH + 50, 136, 58, i, 6); bars(k, 34 + i * 152, VH + 116, 110, 1, C.faint); }
+    k.restore();
+    sbar(k, s * 0.35, 0.4);
+  });
+};

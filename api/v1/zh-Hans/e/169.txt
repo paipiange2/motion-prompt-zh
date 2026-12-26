@@ -1,0 +1,29 @@
+// Motion Prompt #169 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#169
+//
+// 垂直升降镜头 / Pedestal
+// 专题: camera2 (运镜与转场 2) · element 01 · 分类: 镜头运动
+// 效果: 相机整体垂直上下平移
+// 效果拆解:
+//   - 机位垂直升高
+//   - 保持镜头朝向和地平线不变
+//   - 人物与建筑向画面下方移动
+// 原版技术参数（英文）：
+//   - Camera: moves straight up from 1.0 m to 3.2 m; direction (yaw, pitch) and focal length (330 px) stay fixed
+//   - Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person stands still 7 m ahead and slides down the frame, leaving at the bottom feet first; a tower stands 3.5 m right, 26 m away
+//   - Because the pitch does not change, the horizon stays at the centre of the frame (#031 Crane up tilts down while rising)
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - Top-right readout shows the height (↕ 1.0m → ↕ 3.2m)
+// 适用场景: 展示高度变化。
+// 关键词: pedestal, boom, vertical move, rise, elevate, camera move, no tilt
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#169
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 01
+// 01 ペデスタル: カメラごと真上へ平行移動。向き（ピッチ）は変えないので地平線は画面の中央のまま（#031 クレーンアップとの違い）
+CELLS[0] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ y: lerp(1.0, 3.2, p) }), { person: { z: 7 }, tower: [3.5, 26], buildings: true }),
+  p => `↕ ${lerp(1.0, 3.2, p).toFixed(1)}m`));

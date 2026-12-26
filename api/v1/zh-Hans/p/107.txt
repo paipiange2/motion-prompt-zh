@@ -1,0 +1,12 @@
+请参考 Motion Prompt #107，为我的项目制作「长曝光」（Long exposure）。
+效果：延长快门时间，让移动光源留下轨迹
+参考示例的实现步骤：
+- 固定夜景机位
+- 延长快门时间记录移动光源
+- 车身淡化，车灯拖成光轨
+适用场景：夜间车流、光绘。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#107
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/107.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

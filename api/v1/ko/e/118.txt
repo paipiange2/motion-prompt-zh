@@ -1,0 +1,34 @@
+// Motion Prompt #118 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#118
+//
+// 필름 그레인 / Film grain
+// 팩: photo (사진 표현 · 빛과 스타일) · element 22 · 카테고리: 톤과 후보정 스타일
+// 효과: 아날로그 필름 사진처럼 미세한 입자 질감을 얹는 효과
+// 효과 단계:
+//   - 고정된 미세 입자 패턴을 생성해 화면 전체에 분포
+//   - 밝은 입자와 어두운 입자를 적절한 투명도로 합성
+//   - 전체 색감을 살짝 따뜻한 크림 톤으로 보정
+// 원본 기술 파라미터 (영어):
+//   - Scene 3: a bust on the left (head centre x 140, y 82, radius 28 px) and hills, a house, trees and the sun (x 432, y 54, radius 15 px) on the right. 
+//   - Grain: 2,600 squares (fixed seed), 0.8–1.7 px; 55% dark #3A3530, 45% white
+//   - Grain opacity: 16–38% × the effect; the grain does not move (no flicker)
+//   - Colour: every colour moves 16% towards #F2DDBE
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 활용 장면: 매끈한 디지털 느낌을 덜어내고 필름 카메라 특유의 아날로그 질감을 살릴 때.
+// 태그: film grain, grain, noise, analog, 35mm film, texture, warm tone
+// 크기: 539x208 px · 루프 길이: 5 s
+// 필요 키트: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#118
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 22
+// フィルムグレイン: 細かい粒子が全体に乗り、全体が少し暖かい色に寄る
+CELLS[21] = cell((k, u) => {
+  const a = env(u);
+  const FILM = mapPal(BASE, c => mixc(c, '#F2DDBE', 0.16));
+  const p = pal(BASE, FILM, a);
+  const G = once('grain', () => { const r = rng(22), o = []; for (let i = 0; i < 2600; i++) o.push([r() * CW, r() * CH, 0.8 + r() * 0.9, r() < 0.55 ? 0 : 1, 0.16 + r() * 0.22]); return o; });
+  const grain = kk => { kk.save(); for (const [x, y, s, d, al] of G) { kk.globalAlpha = al * a; kk.fillStyle = d ? '#FFFFFF' : '#3A3530'; kk.fillRect(x, y, s, s); } kk.restore(); };
+  stageLand(k, p); grain(k);
+});

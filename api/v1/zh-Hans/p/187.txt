@@ -1,0 +1,12 @@
+请参考 Motion Prompt #187，为我的项目制作「淡出到黑场」（Fade to black）。
+效果：画面逐渐变暗直至全黑
+参考示例的实现步骤：
+- 当前画面逐渐变暗
+- 完全变黑后换景
+- 新画面从黑场渐亮
+适用场景：章节结束、时间流逝。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#187
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/187.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

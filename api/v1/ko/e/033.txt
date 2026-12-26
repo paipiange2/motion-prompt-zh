@@ -1,0 +1,40 @@
+// Motion Prompt #033 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#033
+//
+// 랙 포커스 / Rack focus
+// 팩: camera (카메라 워크와 전환) · element 09 · 카테고리: 촬영 기법 및 시간 연출
+// 효과: 가까운 물체와 먼 물체 사이로 초점을 부드럽게 옮기는 기법
+// 효과 단계:
+//   - 카메라 구도를 움직이지 않고 고정
+//   - 전경의 꽃에서 배경 인물로 초점 거리를 이동
+//   - 전경이 서서히 흐려지고 뒤쪽 인물이 선명해짐
+// 원본 기술 파라미터 (영어):
+//   - Camera: position, direction and focal length all fixed (height 1.1 m); only the blur amounts change
+//   - Blur: the foreground flower (0.75 m left, 2 m away) goes 0 px → 7 px; the person and background (person 0.9 m right, 9 m away) go 6 px → 0 px; the ground grid uses 0.6× the background blur
+//   - Timing: 1.0 s to 2.6 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Focus marker: blue corner brackets travel in a straight line from the flower to the person, half-width shrinking 46 px → 30 px
+//   - Subject: neither the flower nor the person moves
+//   - Return: hold 2.6–4.2 s, then cross-fade back over the last 0.5 s; top-right readout shows focus distance (◎ 2m → ◎ 9m)
+// 활용 장면: 컷 전환 없이 관객의 시선을 전경에서 배경으로(또는 반대로) 자연스럽게 유도할 때
+// 태그: rack focus, focus pull, pull focus, depth of field, blur, bokeh, foreground
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#033
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 09
+// 09 ラックフォーカス
+CELLS[8] = shot(camCell((k, w, h, p) => {
+  world(k, w, h, cam({ y: 1.1 }), {
+    person: { x: 0.9, z: 9 }, blurFg: 7 * p, blurBg: 6 * (1 - p),
+    extra: [[-0.75, 0, 2.0, (kk, s) => { kk.fillStyle = C.g3; kk.fillRect(-0.025, 0, 0.05, 0.75); kk.fillStyle = C.blueM; for (let i = 0; i < 6; i++) { kk.beginPath(); kk.ellipse(Math.cos(i) * 0.09, 0.8 + Math.sin(i) * 0.09, 0.08, 0.05, i, 0, 7); kk.fill(); } kk.fillStyle = C.blue; kk.beginPath(); kk.arc(0, 0.8, 0.05, 0, 7); kk.fill(); }, true]],
+    after: (kk, cc) => {   // ピント位置の枠
+      const a = proj(cc, -0.75, 0.8, 2.0), b = proj(cc, 0.9, 0.9, 9);
+      const x = lerp(a.x, b.x, p), y = lerp(a.y, b.y, p), r = lerp(46, 30, p);
+      kk.strokeStyle = C.blue; kk.lineWidth = 2; kk.beginPath();
+      [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sy]) => { kk.moveTo(x + sx * r, y + sy * r - sy * 9); kk.lineTo(x + sx * r, y + sy * r); kk.lineTo(x + sx * r - sx * 9, y + sy * r); });
+      kk.stroke();
+    }
+  });
+}, p => `◎ ${lerp(2, 9, p).toFixed(0)}m`, 1.0, 2.6));

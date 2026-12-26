@@ -1,0 +1,12 @@
+请参考 Motion Prompt #003，为我的项目制作「放射爆发」（Burst）。
+效果：元素出现时向外迸出线条和圆点
+参考示例的实现步骤：
+- 先把空心爱心缩至 70%
+- 0.5 秒时填色并回弹
+- 圆环扩散，短线和圆点向外消散
+适用场景：点赞、答题成功。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#003
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/003.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

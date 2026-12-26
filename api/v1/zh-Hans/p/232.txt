@@ -1,0 +1,12 @@
+请参考 Motion Prompt #232，为我的项目制作「百分比堆积条形图」（100% stacked bar chart）。
+效果：把条按比例分段，比较构成
+参考示例的实现步骤：
+- 四根等长条从左向右填充
+- 用虚线连接相邻分段边界
+- 标出首段百分比
+适用场景：不同群体的构成对比。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#232
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/232.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #118，为我的项目制作「胶片颗粒」（Film grain）。
+效果：画面覆盖细微胶片质感颗粒
+参考示例的实现步骤：
+- 给画面加入细颗粒
+- 让颗粒覆盖整幅风景
+- 色调略偏暖白
+适用场景：模拟传统胶片。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#118
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/118.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

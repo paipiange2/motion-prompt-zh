@@ -1,0 +1,12 @@
+请参考 Motion Prompt #070，为我的项目制作「加载转圈」（Spinner）。
+效果：旋转圆环表示等待
+参考示例的实现步骤：
+- 点击发送
+- 遮罩上显示旋转蓝色圆弧
+- 完成时变成对勾并淡出
+适用场景：提交等待、处理反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#070
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/070.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #068，为我的项目制作「步骤指示器」（Step indicator）。
+效果：显示流程的当前步骤与进度
+参考示例的实现步骤：
+- 点击下一步
+- 已完成的步骤显示对勾
+- 蓝线延伸到下一步
+适用场景：注册、结算流程。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#068
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/068.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

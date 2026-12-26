@@ -1,0 +1,12 @@
+请参考 Motion Prompt #260，为我的项目制作「焦散」（Caustics）。
+效果：水底摇曳的光网
+参考示例的实现步骤：
+- 铺设蓝色渐变水底
+- 让网状亮线随水波闪动
+- 浮标和阴影轻轻起伏
+适用场景：泳池、水下光影。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#260
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/260.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

@@ -1,0 +1,12 @@
+Motion Prompt #044의 「크로스 디졸브」(Cross dissolve) 효과를 내 프로젝트에 적용해 주세요.
+효과: 앞 장면이 서서히 사라지며 다음 장면과 겹쳐 바뀌는 전환
+구현 단계:
+- 다음 컷을 현재 화면 위에 중첩 배치
+- 다음 컷의 불투명도를 0에서 100%로 서서히 증가
+- 중간 구간에서 두 장면이 반투명하게 겹쳐 보임
+활용 장면: 부드러운 시간 경과나 공간 이동, 회상 장면으로 넘어갈 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#044
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/044.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

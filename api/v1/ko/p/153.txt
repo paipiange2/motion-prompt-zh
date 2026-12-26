@@ -1,0 +1,12 @@
+Motion Prompt #153의 「3D 틸트」(3D tilt on hover) 효과를 내 프로젝트에 적용해 주세요.
+효과: 마우스 커서 방향에 따라 카드가 입체적으로 기울어지는 효과
+구현 단계:
+- 카드 중심 기준 커서 좌표를 계산해 X·Y축 원근 기울기 적용
+- 커서 위치를 따라 카드 표면의 반사광과 바닥 그림자 오프셋 이동
+- 커서가 벗어나면 부드러운 트랜지션으로 원래 평면 상태로 복귀
+활용 장면: 멤버십 카드, 제품 패키지, 요금제 카드에 손에 잡히는 듯한 입체감을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#153
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/153.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,12 @@
+Motion Prompt #027의 「돌리 인」(Dolly in) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라 자체를 피사체 쪽으로 물리적으로 가까이 이동시키는 기법
+구현 단계:
+- 렌즈 초점 거리를 일정하게 유지
+- 카메라 본체를 피사체 방향으로 전진
+- 근경은 빠르게 커지고 원경의 산은 미세하게만 변화
+활용 장면: 깊이감을 살리면서 인물이나 디테일에 몰입감 있게 다가갈 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#027
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/027.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+Motion Prompt #107의 「장노출」(Long exposure) 효과를 내 프로젝트에 적용해 주세요.
+효과: 셔터를 오래 열어 움직이는 빛을 선으로 남기는 기법
+구현 단계:
+- 야경 구도로 카메라를 고정해 안정된 배경 유지
+- 셔터 속도를 길게 설정해 움직이는 광원 궤적 기록
+- 차체는 반투명하게 흐리고 전조등과 후미등을 연속된 빛의 선으로 표현
+활용 장면: 밤거리의 차량 흐름이나 물·구름의 부드러운 움직임을 한 장에 담을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#107
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/107.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

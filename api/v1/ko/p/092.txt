@@ -1,0 +1,12 @@
+Motion Prompt #092의 「페이지 트랜지션」(Page transition) 효과를 내 프로젝트에 적용해 주세요.
+효과: 한 페이지에서 다음 페이지로 넘어갈 때 사이를 부드럽게 이어 주는 전환
+구현 단계:
+- 작업물 카드를 클릭해 이동 트리거
+- 주황색 패널이 왼쪽에서 화면을 완전히 덮은 순간 페이지를 전환
+- 패널이 오른쪽으로 퇴장하며 상세 페이지를 노출하고 뒤로 가기 시 반복
+활용 장면: 브랜드 사이트나 포트폴리오에서 목록과 상세 페이지 사이를 매끄럽게 연결할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#092
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/092.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

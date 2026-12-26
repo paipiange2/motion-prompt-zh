@@ -1,0 +1,12 @@
+请参考 Motion Prompt #236，为我的项目制作「客户旅程地图」（Customer journey map）。
+效果：并列各阶段的行为和心情起伏
+参考示例的实现步骤：
+- 横向排列五个阶段和行动卡片
+- 绘制起伏的体验曲线
+- 每个节点标记情绪
+适用场景：梳理用户体验痛点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#236
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/236.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

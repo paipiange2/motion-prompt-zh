@@ -1,0 +1,30 @@
+// Motion Prompt #138 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#138
+//
+// 블라인드 전환 / Blinds transition
+// 팩: motion2 (모션 그래픽 연출 2) · element 18 · 카테고리: 전환 · 하이라이트
+// 효과: 가느다란 띠 사이 틈이 벌어지며 다음 화면이 열리는 전환
+// 효과 단계:
+//   - 화면을 동일한 간격의 평행한 가로 띠 여러 개로 분할
+//   - 각 띠의 위쪽부터 아래로 새 장면이 드러나는 영역을 동시에 확장
+//   - 두 장면의 위치는 고정한 채 틈이 완전히 열리며 전환 완료
+// 원본 기술 파라미터 (영어):
+//   - Day scene → night scene → day, 2.35 s each. Seven horizontal strips (208 ÷ 7 ≈ 29.7 px each).
+//   - 0.4–1.65 s (1.25 s), quadratic ease-in-out: in every strip at once, the next scene is revealed from the strip's top edge downward, opening from 0 to the full strip height.
+//   - The previous scene stays underneath. Neither picture moves.
+// 활용 장면: 낮과 밤, 계절, 전후 비교처럼 두 장면을 또렷하거나 레트로하게 전환할 때.
+// 태그: blinds, venetian-blinds, stripes, transition, wipe, scene-change
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#138
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 18
+// 18 ブラインド（細い帯ごとのすき間がだんだん広がって、次の画面が開く）
+CELLS[17] = abCell((k, w, h, u, a, b) => {
+  const p = eIOs(P(u, TA - 0.1, TB + 0.15)), N = 7, sh = h / N, S = [scrA, scrB];
+  S[a](k, w, h);
+  if (p <= 0) return;
+  k.save(); k.beginPath(); for (let i = 0; i < N; i++) k.rect(0, i * sh, w, sh * p + (p > 0.999 ? 1 : 0)); k.clip(); S[b](k, w, h); k.restore();
+});

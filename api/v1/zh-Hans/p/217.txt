@@ -1,0 +1,12 @@
+请参考 Motion Prompt #217，为我的项目制作「维恩图」（Venn diagram）。
+效果：用重叠的圆表示共同点
+参考示例的实现步骤：
+- 两个圆从两侧滑入
+- 在中间形成重叠区域
+- 仅用深蓝强调交集
+适用场景：比较两个集合的共同点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#217
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/217.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

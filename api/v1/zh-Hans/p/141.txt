@@ -1,0 +1,12 @@
+请参考 Motion Prompt #141，为我的项目制作「像素化转场」（Pixelate）。
+效果：马赛克逐渐变粗后切换画面
+参考示例的实现步骤：
+- 逐渐放大像素块
+- 在最粗时切换画面
+- 缩小色块恢复清晰
+适用场景：复古数码转场。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#141
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/141.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

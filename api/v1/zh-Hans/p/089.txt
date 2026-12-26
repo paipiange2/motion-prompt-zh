@@ -1,0 +1,12 @@
+请参考 Motion Prompt #089，为我的项目制作「预加载画面」（Preloader）。
+效果：页面加载期间显示的过渡界面
+参考示例的实现步骤：
+- 深色背景上显示标志
+- 进度从 0% 增至 100%
+- 遮罩上移，主页淡入
+适用场景：资源加载等待。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#089
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/089.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

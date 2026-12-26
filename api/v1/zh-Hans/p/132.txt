@@ -1,0 +1,12 @@
+请参考 Motion Prompt #132，为我的项目制作「可变字体动画」（Variable font animation）。
+效果：文字粗细平滑变化
+参考示例的实现步骤：
+- 保持同一个单词
+- 字重从细连续过渡到粗再返回
+- 下方滑块同步指示字重
+适用场景：字体演示、标题强调。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#132
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/132.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

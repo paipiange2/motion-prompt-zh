@@ -1,0 +1,12 @@
+Motion Prompt #050의 「드로어 (오프캔버스)」(Drawer (Off-canvas)) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화면 옆에서 미끄러지듯 열려 나오는 메뉴 패널
+구현 단계:
+- 메뉴 버튼을 클릭
+- 사이드 패널이 왼쪽 가장자리에서 슬라이드인
+- 패널 바깥 영역을 클릭하면 다시 수납
+활용 장면: 특히 모바일에서 내비게이션이나 필터를 평소엔 숨겨 두었다가 필요할 때만 열 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#050
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/050.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

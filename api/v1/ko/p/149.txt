@@ -1,0 +1,12 @@
+Motion Prompt #149의 「스크롤 숨김 헤더」(Hide-on-scroll header) 효과를 내 프로젝트에 적용해 주세요.
+효과: 아래로 스크롤하면 숨고 위로 올리면 다시 나타나는 헤더
+구현 단계:
+- 아래 방향 스크롤 감지 시 헤더를 위로 슬라이드해 숨김
+- 본문 콘텐츠가 화면을 넓게 쓰도록 상단 공간 확보
+- 위로 스크롤하거나 페이지 최상단 근처에서는 즉시 헤더 복귀
+활용 장면: 모바일 등 좁은 화면에서 콘텐츠 영역을 확보하면서 메뉴 접근성도 유지할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#149
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/149.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

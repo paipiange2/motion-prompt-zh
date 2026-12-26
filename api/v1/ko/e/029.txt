@@ -1,0 +1,32 @@
+// Motion Prompt #029 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#029
+//
+// 트래킹 샷 / Tracking shot
+// 팩: camera (카메라 워크와 전환) · element 05 · 카테고리: 카메라 움직임
+// 효과: 움직이는 피사체와 함께 카메라도 나란히 이동하며 촬영하는 기법
+// 효과 단계:
+//   - 카메라를 걷는 인물과 동일한 속도로 수평 이동
+//   - 인물을 프레임 중앙에 일정하게 유지
+//   - 가까운 기둥과 전경이 배경보다 빠르게 지나감
+// 원본 기술 파라미터 (영어):
+//   - Camera: moves right at a constant 1.7 m/s (x = -4.0 m → +4.0 m in 4.7 s); height 1.3 m, facing straight ahead; no easing
+//   - Subject: a person walks at the same x as the camera (7.5 m away) and stays in the centre of frame; legs and arms swing by sin(u×7)×0.42 rad
+//   - Parallax: posts every 1.6 m at 4 m depth sweep left fastest, then trees, then buildings (48 m away); mountains hardly move
+//   - Top-right readout shows "→ 1.7m/s"
+//   - Repeat: jumps back to the start every 4.7 s (posts and ground grid line up at the seam; background buildings and trees jump)
+// 활용 장면: 걷거나 달리는 피사체의 동작과 생동감 있는 이동감을 함께 담을 때
+// 태그: tracking, tracking shot, follow, truck, lateral, sideways, parallax, walk
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#029
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 05
+// 05 トラッキング: 人物と並んで横移動（手前ほど速く流れる）
+CELLS[4] = shot((k, w, h, u) => {
+  const x = (u - CYC / 2) * 1.7;
+  const fgp = []; for (let i = -12; i <= 12; i++) fgp.push([i * 1.6, 4]);
+  world(k, w, h, cam({ x, y: 1.3 }), { person: { x, z: 7.5, walk: u * 7 }, fg: fgp });
+  return '→ 1.7m/s';
+});

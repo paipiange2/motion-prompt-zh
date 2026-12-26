@@ -1,0 +1,12 @@
+Motion Prompt #241의 「스크롤리텔링」(Scrollytelling) 효과를 내 프로젝트에 적용해 주세요.
+효과: 글을 내려 읽으면 옆에 고정된 그림이 함께 바뀌는 연출
+구현 단계:
+- 왼쪽에 단계별 텍스트 열을 두고 스크롤로 이동시킨다
+- 오른쪽 하늘 일러스트를 고정(sticky)해 화면에 유지한다
+- 스크롤 진행도에 따라 배경색과 해·달·별을 아침→낮→밤으로 전환한다
+활용 장면: 브랜드 스토리, 제작 과정, 데이터 저널리즘처럼 글과 그래픽을 단계별로 함께 읽힐 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#241
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/241.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

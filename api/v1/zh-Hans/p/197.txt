@@ -1,0 +1,12 @@
+请参考 Motion Prompt #197，为我的项目制作「点彩画」（Pointillism）。
+效果：用一个个小色点排列成画
+参考示例的实现步骤：
+- 用可见的独立色点铺满物体
+- 相邻颜色并置而非涂匀
+- 靠疏密和色差塑造形体
+适用场景：有颗粒感的光色风景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#197
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/197.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

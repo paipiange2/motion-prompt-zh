@@ -1,0 +1,12 @@
+请参考 Motion Prompt #144，为我的项目制作「分屏」（Split screen）。
+效果：分割画面，同时展示多个场景
+参考示例的实现步骤：
+- 从单张全屏画面开始
+- 依次分成两栏和三栏
+- 各栏独立播放自己的内容
+适用场景：多场景对照、并行叙事。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#144
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/144.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

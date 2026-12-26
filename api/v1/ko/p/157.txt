@@ -1,0 +1,12 @@
+Motion Prompt #157의 「호버 이미지 프리뷰」(Hover image reveal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 텍스트 목록 항목에 마우스를 올리면 해당 사진이 떠오르는 효과
+구현 단계:
+- 텍스트 리스트 항목 호버 시 글자를 살짝 밀고 강조 색상으로 전환
+- 커서 옆 위치에 해당 항목의 썸네일 이미지를 페이드인·확대 표시
+- 미리보기 이미지가 커서를 실시간으로 따라다니며 다른 행 이동 시 교체
+활용 장면: 포트폴리오, 프로젝트, 매물 목록을 깔끔한 텍스트로 유지하며 이미지를 미리 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#157
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/157.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

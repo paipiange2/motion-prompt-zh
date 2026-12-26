@@ -1,0 +1,12 @@
+请参考 Motion Prompt #073，为我的项目制作「视差滚动」（Parallax scrolling）。
+效果：滚动时背景层比内容移动得慢
+参考示例的实现步骤：
+- 向下滚动页面
+- 标题正常上移
+- 天空、远山、近山按不同速度移动
+适用场景：分层风景、首屏叙事。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#073
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/073.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

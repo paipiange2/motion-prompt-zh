@@ -1,0 +1,36 @@
+// Motion Prompt #132 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#132
+//
+// 可变字体动画 / Variable font animation
+// 专题: motion2 (动态图形 2) · element 12 · 分类: 文字与图形
+// 效果: 文字粗细平滑变化
+// 效果拆解:
+//   - 保持同一个单词
+//   - 字重从细连续过渡到粗再返回
+//   - 下方滑块同步指示字重
+// 原版技术参数（英文）：
+//   - "MOTION" (112 px, system-ui, 2 px letter spacing). The weight goes back and forth twice per 4.7 s: v = 0.5 − 0.5·cos(2π × 2 × time ÷ 4.7), which eases at both ends.
+//   - Weight = round(100 + 800v), from 100 to 900, set directly as the font weight.
+//   - A slider below (x = 112→427, y = 180) labelled thin on the left and bold on the right. The knob (yellow, radius 14) follows v, with the current weight shown above it.
+// 适用场景: 字体演示、标题强调。
+// 关键词: variable-font, font-weight, typography, text, weight, kinetic-type
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#132
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 12
+// 12 可変フォントアニメーション（同じ単語の太さが、細→極太→細となめらかに変わる）
+CELLS[11] = (k, w, h, u) => {
+  stage(k);
+  const v = 0.5 - 0.5 * Math.cos(2 * Math.PI * 2 * u / CYC), wt = Math.round(100 + 800 * v);
+  txt(k, 'MOTION', w / 2, 80, `${wt} 112px system-ui`, '#fff', 'center', 'middle', '2px');
+  const x0 = 112, x1 = w - 112, y = 180, kx = x0 + (x1 - x0) * v;
+  txt(k, '细', x0 - 34, y + 1, `300 30px ${JP}`, C.dim, 'center', 'middle');
+  txt(k, '粗', x1 + 34, y + 1, `900 30px ${JP}`, C.dim, 'center', 'middle');
+  k.fillStyle = C.navy3; rr(k, x0, y - 5, x1 - x0, 10, 5); k.fill();
+  k.fillStyle = C.blue; rr(k, x0, y - 5, Math.max(10, kx - x0), 10, 5); k.fill();
+  k.fillStyle = C.yel; k.beginPath(); k.arc(kx, y, 14, 0, 7); k.fill();
+  txt(k, String(wt), kx, y - 30, `800 24px ${DISP}`, C.yel, 'center', 'middle');
+};

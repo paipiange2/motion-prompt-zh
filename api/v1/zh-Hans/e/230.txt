@@ -1,0 +1,64 @@
+// Motion Prompt #230 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#230
+//
+// 组合图（柱形图＋折线图） / Combo chart (bar + line)
+// 专题: diagram (图解与图表) · element 14 · 分类: 展示数字的图表
+// 效果: 柱形和折线叠在一张图里（左右两个刻度）
+// 效果拆解:
+//   - 按左轴生长六根柱子
+//   - 沿右轴刻度绘制折线
+//   - 用蓝色区分第二组指标
+// 原版技术参数（英文）：
+//   - Axes: the left axis and its five ticks are gray, the right axis and its five ticks blue, with three light grid lines; they stay for the whole cycle
+//   - Bars: six light-blue bars 36 px wide grow up over 0.36 s (ease-out), from 0.4 s, 0.12 s apart
+//   - Line: a 3.5 px blue line joins six points from left to right between 1.3 s and 2.2 s at an even speed; the points are ring markers (radius 7 px) popping in from 1.25 s, 0.18 s apart
+//   - End: the axes and grid stay; only the data fades out from 4.15 s to 4.55 s (one pass = 4.7 s)
+// 适用场景: 同时展示规模和趋势。
+// 关键词: combo chart, combination chart, bar and line, dual axis, secondary axis, chart, data
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#230
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 14
+// 14 複合グラフ（棒＋折れ線）: bars on the left scale (gray ticks), a dotted line on the right scale (blue ticks)
+const CB = [42, 55, 50, 66, 74, 88];       // bars (left scale, % of height)
+const CL = [26, 34, 52, 46, 64, 80];       // line (right scale, % of height)
+function combo(k, w, h, u) {
+  bg(k, w, h);
+  const floor = 186, top = 24, sc = (floor - top) / 100, x0 = 86, x1 = 452, slot = (x1 - x0) / CB.length, bw = 36;
+  for (let i = 1; i <= 3; i++) { const y = lerp(floor, top, i / 3.4); seg(k, x0 + 4, y, x1 - 4, y, C.g2, 2); }
+  seg(k, x0, top, x0, floor, C.g4, 2.5);
+  seg(k, x1, top, x1, floor, C.blue, 2.5);
+  seg(k, x0, floor, x1, floor, C.g4, 2.5);
+  for (let i = 0; i <= 4; i++) {   // two different scales: gray ticks on the left, blue ticks on the right
+    const y = lerp(floor, top, i / 4);
+    seg(k, x0 - 10, y, x0, y, C.g4, 2.5);
+    seg(k, x1, y, x1 + 10, y, C.blue, 2.5);
+  }
+  const fo = dataFade(u);
+  k.save(); k.globalAlpha = fo;
+  CB.forEach((v, i) => {
+    const t0 = 0.4 + i * 0.12, p = easeOut(P(u, t0, t0 + 0.36));
+    if (p <= 0) return;
+    const hh = v * sc * p;
+    rr(k, x0 + slot * (i + 0.5) - bw / 2, floor - hh, bw, hh, 3); k.fillStyle = C.blueL; k.fill();
+  });
+  const pts = CL.map((v, i) => [x0 + slot * (i + 0.5), floor - v * sc]);
+  const pl = P(u, 1.3, 2.2) * (pts.length - 1);
+  if (pl > 0) {
+    k.strokeStyle = C.blue; k.lineWidth = 3.5; k.lineJoin = 'round'; k.lineCap = 'round';
+    k.beginPath(); k.moveTo(pts[0][0], pts[0][1]);
+    const n = Math.floor(pl);
+    for (let i = 1; i <= n; i++) k.lineTo(pts[i][0], pts[i][1]);
+    if (n < pts.length - 1) { const f = pl - n; k.lineTo(lerp(pts[n][0], pts[n + 1][0], f), lerp(pts[n][1], pts[n + 1][1], f)); }
+    k.stroke();
+  }
+  pts.forEach(([x, y], i) => {
+    const s = easeOutBack(P(u, 1.25 + i * 0.18, 1.45 + i * 0.18));
+    if (s > 0) { dot(k, x, y, 7 * s, C.blue); dot(k, x, y, 3 * s, C.stage); }
+  });
+  k.restore();
+}
+CELLS[13] = combo;

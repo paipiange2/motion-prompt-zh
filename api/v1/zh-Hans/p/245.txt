@@ -1,0 +1,12 @@
+请参考 Motion Prompt #245，为我的项目制作「收缩式页眉」（Shrinking header）。
+效果：滚动时缩成细长的悬浮胶囊形
+参考示例的实现步骤：
+- 向下滚动时收窄白色页头
+- 变成悬浮黑色圆角栏，购物车只留图标
+- 向上滚动复原
+适用场景：节省导航空间。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#245
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/245.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

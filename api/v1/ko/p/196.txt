@@ -1,0 +1,12 @@
+Motion Prompt #196의 「우키요에 목판화」(Ukiyo-e woodblock print) 효과를 내 프로젝트에 적용해 주세요.
+효과: 검은 윤곽선과 평면적인 색면으로 찍어 낸 전통 목판화
+구현 단계:
+- 집과 나무를 전통 기와집과 소나무 형태로 재구성한다
+- 가는 검은 윤곽선 안에 평면 색면을 채우고 태양은 붉은 원으로 그린다
+- 위쪽 짙은 남색에서 아래로 옅어지는 하늘 그라데이션과 한지 질감을 더한다
+활용 장면: 선과 평면 색채로 강렬한 전통 판화 분위기를 내고 싶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#196
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/196.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

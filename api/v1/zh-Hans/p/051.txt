@@ -1,0 +1,12 @@
+请参考 Motion Prompt #051，为我的项目制作「底部面板」（Bottom sheet）。
+效果：从屏幕底部升起的面板
+参考示例的实现步骤：
+- 点击查看详情
+- 面板从下方升起
+- 向下拖动顶部把手关闭
+适用场景：移动端详情、操作列表。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#051
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/051.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

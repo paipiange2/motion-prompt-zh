@@ -1,0 +1,12 @@
+请参考 Motion Prompt #077，为我的项目制作「横向滚动」（Horizontal scroll）。
+效果：纵向滚动驱动内容横移
+参考示例的实现步骤：
+- 竖向滚动到作品区
+- 暂时固定当前区块
+- 让四张作品卡片向左滑动
+适用场景：横向作品集。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#077
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/077.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

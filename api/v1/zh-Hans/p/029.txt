@@ -1,0 +1,12 @@
+请参考 Motion Prompt #029，为我的项目制作「跟拍」（Tracking shot）。
+效果：相机随主体一起移动
+参考示例的实现步骤：
+- 相机与行走的人同速横移
+- 让人物保持在画面中央
+- 近处立柱更快掠过
+适用场景：行走、运动跟随。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#029
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/029.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

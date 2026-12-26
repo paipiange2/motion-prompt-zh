@@ -1,0 +1,12 @@
+Motion Prompt #046의 「스매시 컷」(Smash cut) 효과를 내 프로젝트에 적용해 주세요.
+효과: 분위기가 정반대인 장면으로 예고 없이 뚝 잘라 전환하는 편집
+구현 단계:
+- 조용하게 잠든 침실 장면을 잠시 유지
+- 예고나 페이드 없이 격렬한 장면으로 하드 컷 전환
+- 전환 순간 볼륨 미터가 급격히 상승
+활용 장면: 고요함과 혼란, 기대와 현실의 극명한 대비로 코미디나 충격을 연출할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#046
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/046.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #013，为我的项目制作「液态动效」（Liquid motion）。
+效果：形状像液体一样流动和融合
+参考示例的实现步骤：
+- 拉长一团液体
+- 中段变细并分裂成水滴
+- 水滴靠近后重新融合
+适用场景：液体、柔和的有机过渡。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#013
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/013.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

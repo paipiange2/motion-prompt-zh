@@ -1,0 +1,12 @@
+请参考 Motion Prompt #012，为我的项目制作「形状变形」（Shape morph）。
+效果：一种形状平滑变成另一种
+参考示例的实现步骤：
+- 从圆形平滑过渡到方形
+- 接着变成星形和心形
+- 轮廓和颜色同步渐变
+适用场景：标志变化、形状衔接。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#012
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/012.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

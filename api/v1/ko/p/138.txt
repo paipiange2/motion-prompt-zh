@@ -1,0 +1,12 @@
+Motion Prompt #138의 「블라인드 전환」(Blinds transition) 효과를 내 프로젝트에 적용해 주세요.
+효과: 가느다란 띠 사이 틈이 벌어지며 다음 화면이 열리는 전환
+구현 단계:
+- 화면을 동일한 간격의 평행한 가로 띠 여러 개로 분할
+- 각 띠의 위쪽부터 아래로 새 장면이 드러나는 영역을 동시에 확장
+- 두 장면의 위치는 고정한 채 틈이 완전히 열리며 전환 완료
+활용 장면: 낮과 밤, 계절, 전후 비교처럼 두 장면을 또렷하거나 레트로하게 전환할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#138
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/138.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

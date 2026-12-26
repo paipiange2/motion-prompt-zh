@@ -1,0 +1,42 @@
+// Motion Prompt #049 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#049
+//
+// 模态对话框 / Modal dialog
+// 专题: ui (UI 组件) · element 01 · 分类: 浮层与展开
+// 效果: 打开浮窗并暂时阻止操作背景
+// 效果拆解:
+//   - 点击打开按钮
+//   - 压暗整页并在中央放大弹窗
+//   - 点击关闭图标收起
+// 原版技术参数（英文）：
+//   - 4.5 s cycle on a 542×191 card. The cursor reaches the "Open" button (120×36, lower left) at 0.95 s and clicks at 1.0 s.
+//   - Open amount a: 0→1 over 1.0–1.32 s with easeOutCubic. A full-card scrim rgba(18,20,28) at opacity 0.42·a.
+//   - Window: white 280×140, radius 12, centred at (271, 97), shadow blur 24, offset y 8, alpha 0.25. Scale 0.9 + 0.1·a, opacity a.
+//   - Inside: a bold title bar, two text lines, a blue 88×30 button at lower right and × at top right.
+//   - Close: the cursor moves to × by 3.0 s and clicks at 3.3 s; a is multiplied by (1 − easeInOutCubic over 3.3–3.58 s).
+// 适用场景: 需要确认的操作。
+// 关键词: modal, modal-dialog, dialog, popup, overlay, backdrop, lightbox, confirm
+// 尺寸: 542x191 px · 循环时长: 4.5 s
+// 依赖: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#049
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 01
+// 01 モーダル（Modal dialog）
+CELLS[0] = ui((w, h, t) => {
+  pageLines(24, 18, 494);
+  fillRR(24, 92, 120, 36, 8, C.blue); text('打开', 84, 110, 16, '#fff', 600, 'center');
+  fillRR(170, 92, 348, 36, 8, C.block); fillRR(24, 142, 494, 38, 8, C.block);
+  const a = eo(seg(t, 1.0, 1.32)) * (1 - eio(seg(t, 3.3, 3.58)));
+  if (a > 0) {
+    X.fillStyle = `rgba(18,20,28,${.42 * a})`; X.fillRect(0, 0, w, h);
+    X.save(); X.globalAlpha = a; X.translate(271, 97); const s = .9 + .1 * a; X.scale(s, s);
+    shadowed(() => fillRR(-140, -70, 280, 140, 12, '#fff'), 24, 8, .25);
+    bar(-116, -48, 120, C.ink, 11); bar(-116, -20, 232); bar(-116, -2, 180);
+    fillRR(28, 26, 88, 30, 7, C.blue);
+    X.strokeStyle = '#9a9896'; X.lineWidth = 2.2; X.lineCap = 'round'; X.beginPath(); X.moveTo(110, -54); X.lineTo(120, -44); X.moveTo(120, -54); X.lineTo(110, -44); X.stroke();
+    X.restore();
+  }
+  pointer([[.3, w + 30, h + 30], [.95, 86, 114], [1.5, 86, 114], [3.0, 389, 50], [3.5, 389, 50], [4.2, w + 30, h + 30]], [1.0, 3.3], t);
+});

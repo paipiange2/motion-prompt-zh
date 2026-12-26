@@ -1,0 +1,12 @@
+请参考 Motion Prompt #173，为我的项目制作「斯坦尼康」（Steadicam）。
+效果：消除抖动，平稳流畅地移动
+参考示例的实现步骤：
+- 镜头平稳跟随步行者
+- 只保留缓慢的轻微起伏
+- 消除高频抖动
+适用场景：流畅的移动跟拍。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#173
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/173.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

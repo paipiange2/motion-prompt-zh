@@ -1,0 +1,12 @@
+请参考 Motion Prompt #016，为我的项目制作「视差」（Parallax）。
+效果：远近图层以不同速度移动形成纵深
+参考示例的实现步骤：
+- 把风景分成远中近层
+- 各层朝同一方向横移
+- 近景移动快，远景移动慢
+适用场景：横向场景的空间感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#016
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/016.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

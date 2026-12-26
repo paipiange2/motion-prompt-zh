@@ -1,0 +1,12 @@
+Motion Prompt #094의 「마키 (전광판 스크롤)」(Marquee) 효과를 내 프로젝트에 적용해 주세요.
+효과: 텍스트나 로고가 띠 형태로 끊김 없이 계속 옆으로 흐르는 효과
+구현 단계:
+- 서비스 이름 사이에 구분점을 배치해 트랙 구성
+- 어두운 배너 안에서 일정 속도로 왼쪽으로 연속 이동
+- 트랙을 복제해 끝과 시작이 빈틈없이 무한 루프 연결
+활용 장면: 서비스 목록, 고객사 로고, 핵심 슬로건을 리듬감 있고 역동적으로 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#094
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/094.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

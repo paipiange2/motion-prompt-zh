@@ -1,0 +1,12 @@
+请参考 Motion Prompt #224，为我的项目制作「鱼骨图」（Fishbone diagram）。
+效果：以鱼骨的形状列出原因
+参考示例的实现步骤：
+- 用水平主干指向右侧结果
+- 从上下两侧接入斜线
+- 细分支列出具体原因
+适用场景：因果分析、问题排查。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#224
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/224.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

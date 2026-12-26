@@ -1,0 +1,12 @@
+请参考 Motion Prompt #206，为我的项目制作「层叠纸雕」（Layered paper art）。
+效果：彩纸剪开层层叠放，靠阴影做出纵深
+参考示例的实现步骤：
+- 把轮廓拆成多层彩纸
+- 按前后关系叠放
+- 在层与层的边缘添加投影
+适用场景：立体贺卡、纸雕风景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#206
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/206.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #178，为我的项目制作「高角度镜头」（High angle）。
+效果：从高处向下拍
+参考示例的实现步骤：
+- 抬高机位并俯拍
+- 让地面占据大部分画面
+- 缩小人物在画面中的比例
+适用场景：展示环境、突出孤立感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#178
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/178.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

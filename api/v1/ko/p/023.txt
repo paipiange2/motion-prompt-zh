@@ -1,0 +1,12 @@
+Motion Prompt #023의 「글리치」(Glitch) 효과를 내 프로젝트에 적용해 주세요.
+효과: 신호 오류처럼 화면이 어긋나고 색이 분리되는 효과
+구현 단계:
+- 텍스트를 여러 가로 슬라이스로 분할
+- 일부 슬라이스를 좌우로 어긋나게 이동하고 색상 채널을 분리
+- 전체 밝기 점멸 없이 빠르게 원위치로 복귀
+활용 장면: 테크 무드 타이틀이나 장면 전환에 디지털 오류 및 긴장감 포인트를 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#023
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/023.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

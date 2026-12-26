@@ -1,0 +1,12 @@
+Motion Prompt #075의 「스티키 헤더」(Sticky header) 효과를 내 프로젝트에 적용해 주세요.
+효과: 페이지를 스크롤해도 상단에 계속 고정되어 따라오는 헤더
+구현 단계:
+- 상단 공지 배너는 페이지와 함께 스크롤 아웃
+- 내비게이션 헤더가 화면 최상단에 닿으면 고정
+- 본문 콘텐츠가 고정된 헤더 아래로 스크롤 통과
+활용 장면: 긴 페이지에서도 메뉴와 주요 CTA 버튼에 언제든 바로 접근할 수 있게 할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#075
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/075.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

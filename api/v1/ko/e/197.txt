@@ -1,0 +1,25 @@
+// Motion Prompt #197 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#197
+//
+// 점묘화 / Pointillism
+// 팩: artstyle (이미지 생성용 화풍) · element 05 · 카테고리: 회화·판화
+// 효과: 작은 색점을 나란히 찍어 형태와 빛을 만드는 화풍
+// 효과 단계:
+//   - 선이나 면 대신 눈에 띄는 독립된 색점으로 대상 전체를 채운다
+//   - 인접한 색점을 문지르지 않고 나란히 병치한다
+//   - 점의 밀도와 색 대비로 명암과 형태를 표현한다
+// 원본 기술 파라미터 (영어):
+//   - Technique: only dots of color placed side by side; no lines or filled areas
+//   - Dot size: large enough to stay visible on a small card (tiny dots read as watercolor)
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 활용 장면: 밝고 경쾌하며 리드미컬한 수작업 질감의 풍경이나 일러스트.
+// 태그: pointillism, dots, stipple, painting, texture, colorful
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#197
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 05
+// 点描: 小さな色の点を並べて描く
+CELLS[4] = (k, w, h, u) => gafu(k, w, h, u, '05');

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #133，为我的项目制作「文字遮罩」（Text mask）。
+效果：镂空成文字形状，透出内部画面
+参考示例的实现步骤：
+- 以粗体字形作为窗口
+- 只在字形内播放海景
+- 末尾展开为完整画面
+适用场景：片名、风景揭示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#133
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/133.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

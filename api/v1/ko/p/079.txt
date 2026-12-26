@@ -1,0 +1,12 @@
+Motion Prompt #079의 「스크롤 프로그레스 바」(Scroll progress bar) 효과를 내 프로젝트에 적용해 주세요.
+효과: 페이지 상단 막대로 현재까지 읽은 진행률을 보여 주는 표시기
+구현 단계:
+- 페이지 최상단에 얇은 진행 바를 고정 배치
+- 스크롤 비율에 맞춰 왼쪽에서 오른쪽으로 길이 확장
+- 문서 최하단에 도달하면 가로 너비 100% 도달
+활용 장면: 긴 글이나 아티클에서 독자에게 앞으로 얼마나 남았는지 직관적으로 알려 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#079
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/079.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

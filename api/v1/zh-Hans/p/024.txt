@@ -1,0 +1,12 @@
+请参考 Motion Prompt #024，为我的项目制作「冲击震动」（Impact shake）。
+效果：物体落下时带动整个画面震动
+参考示例的实现步骤：
+- 标题板从上方加速坠落
+- 撞击瞬间带动画面震动
+- 振幅逐渐衰减至静止
+适用场景：促销标题、节奏重拍。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#024
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/024.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

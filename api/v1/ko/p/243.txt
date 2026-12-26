@@ -1,0 +1,12 @@
+Motion Prompt #243의 「벨로시티 스큐」(Velocity skew) 효과를 내 프로젝트에 적용해 주세요.
+효과: 빠르게 스크롤하는 동안 이미지가 속도에 맞춰 기울어지는 효과
+구현 단계:
+- 3열 이미지 리스트가 스크롤에 따라 위로 이동하게 한다
+- 프레임별 스크롤 속도를 측정해 이미지의 기울기(skewY)에 반영한다
+- 스크롤 속도가 줄어들거나 멈추면 기울기를 0°로 부드럽게 복원한다
+활용 장면: 포트폴리오, 패션, 사진 사이트에서 이미지 목록에 속도감과 물리적 탄력을 주고 싶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#243
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/243.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

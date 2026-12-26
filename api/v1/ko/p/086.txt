@@ -1,0 +1,12 @@
+Motion Prompt #086의 「언더라인 애니메이션」(Underline animation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 링크에 마우스를 올리면 밑줄이 왼쪽에서 스르륵 그려지는 효과
+구현 단계:
+- 텍스트 링크에 마우스 커서를 올림
+- 주황색 밑줄이 왼쪽에서 오른쪽으로 확장
+- 커서가 떠나면 오른쪽 끝으로 수축하며 퇴장
+활용 장면: 메뉴나 텍스트 링크에서 포인터 위치를 절제되고 세련되게 표시할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#086
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/086.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

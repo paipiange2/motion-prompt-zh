@@ -1,0 +1,12 @@
+请参考 Motion Prompt #052，为我的项目制作「折叠面板」（Accordion）。
+效果：点击标题展开或收起内容
+参考示例的实现步骤：
+- 点击第一行标题
+- 展开内容并推开后续行
+- 再次点击折叠
+适用场景：常见问题、分组设置。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#052
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/052.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

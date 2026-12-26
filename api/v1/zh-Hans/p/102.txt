@@ -1,0 +1,12 @@
+请参考 Motion Prompt #102，为我的项目制作「蝴蝶光」（Butterfly lighting）。
+效果：正面高位光在鼻下形成蝶形阴影
+参考示例的实现步骤：
+- 主光置于面部正前上方
+- 保持左右受光均匀
+- 鼻下形成对称的小阴影
+适用场景：美妆、时尚人像。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#102
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/102.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #055，为我的项目制作「气泡卡片」（Popover）。
+效果：点击后显示指向触发按钮的小面板
+参考示例的实现步骤：
+- 点击详情按钮
+- 右边展开带尖角的白色卡片
+- 点击卡片里的确认键关闭
+适用场景：局部说明、快捷操作。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#055
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/055.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

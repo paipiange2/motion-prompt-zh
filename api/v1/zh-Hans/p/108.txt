@@ -1,0 +1,12 @@
+请参考 Motion Prompt #108，为我的项目制作「追随拍摄」（Panning shot）。
+效果：跟随运动主体，使背景产生拖影
+参考示例的实现步骤：
+- 镜头跟随行驶中的汽车
+- 车身保持居中清晰
+- 让街景横向拉出模糊条纹
+适用场景：赛车、运动摄影。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#108
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/108.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

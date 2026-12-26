@@ -1,0 +1,44 @@
+// Motion Prompt #129 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#129
+//
+// 文字乱码效果 / Text scramble
+// 专题: motion2 (动态图形 2) · element 09 · 分类: 文字与图形
+// 效果: 字符随机变换后定格为正确文字
+// 效果拆解:
+//   - 先快速切换随机字符
+//   - 从左到右逐字锁定
+//   - 最终显示完整单词
+// 原版技术参数（英文）：
+//   - "HELLO" in the first 2.35 s, "WORLD" in the second. Five monospaced letters (92 px).
+//   - Unsettled slots show random characters from A–Z (without I and O), 0–9 and #$%&@?, changing 76 times per 4.7 s (about every 0.062 s), mint at 75% opacity.
+//   - Slots lock from left to right: slot i at 0.45 + 0.18i s (the last at 1.17 s). A newly locked letter is yellow for 0.22 s, then white, settling with scale 1 + 0.2·e^(−14t).
+//   - From 1.85 s the slots return to random from right to left (slot i at 1.85 + 0.08 × (4 − i) s).
+//   - A bar under each slot: blue when locked, yellow for the next one to lock, navy otherwise.
+// 适用场景: 解码、科技感标题。
+// 关键词: text-scramble, scramble, decode, shuffle, random, text, hacker
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#129
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 09
+// 09 テキストスクランブル（ランダムな文字が入れ替わり続け、左から順に正しい単語に決まる）
+const SCR_GL = 'ABCDEFGHJKLMNPQRSTUVWXYZ0123456789#$%&@?';
+CELLS[8] = (k, w, h, u) => {
+  u = snapU(u);
+  stage(k);
+  const T = CYC / 2, n = Math.floor(u / T), lu = u - n * T, word = n ? 'WORLD' : 'HELLO', N = 5;
+  const f = `700 92px Menlo, "SF Mono", monospace`; k.font = f;
+  const cw = k.measureText('M').width + 16, x0 = w / 2 - cw * (N - 1) / 2, Y = h / 2 - 8;
+  const step = Math.floor(u / (CYC / 76));
+  for (let i = 0; i < N; i++) {
+    const tl = 0.45 + i * 0.18, tu = 1.85 + (N - 1 - i) * 0.08, locked = lu >= tl && lu < tu;
+    let ch, col, sc = 1;
+    if (locked) { ch = word[i]; const age = lu - tl; col = age < 0.22 ? C.yel : '#fff'; sc = 1 + 0.2 * Math.exp(-age * 14); }
+    else { ch = SCR_GL[Math.floor(H01(step * 131 + i * 977 + n * 31) * SCR_GL.length)]; col = C.mint; }
+    k.save(); k.translate(x0 + i * cw, Y); k.scale(sc, sc); k.globalAlpha = locked ? 1 : 0.75; txt(k, ch, 0, 0, f, col, 'center', 'middle'); k.restore();
+    const next = !locked && lu < tl && (i === 0 || lu >= 0.45 + (i - 1) * 0.18);
+    k.fillStyle = locked ? C.blue : next ? C.yel : C.navy3; rr(k, x0 + i * cw - cw / 2 + 8, Y + 58, cw - 16, 8, 4); k.fill();
+  }
+};

@@ -1,0 +1,34 @@
+// Motion Prompt #034 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#034
+//
+// 手持镜头 / Handheld
+// 专题: camera (运镜与转场) · element 10 · 分类: 拍摄方式与时间效果
+// 效果: 像手持相机一样轻微晃动
+// 效果拆解:
+//   - 保持主体构图
+//   - 叠加不同频率的轻微晃动
+//   - 控制位移和转角，避免规律抖动
+// 原版技术参数（英文）：
+//   - Camera: position almost fixed; yaw, pitch, roll and height each get a sum of sine waves with different periods (T = 2π×u/4.7)
+//   - Yaw (rad) = 0.016·sin(3T) + 0.008·sin(7T+1) + 0.004·sin(13T+2), at most about ±1.6°
+//   - Pitch (rad) = 0.012·sin(4T+2) + 0.006·sin(9T+0.5) + 0.003·sin(17T+1.2), at most about ±1.2°
+//   - Roll (rad) = 0.02·sin(5T+1) + 0.008·sin(11T+3), at most about ±1.6°; height = 1.5 + 0.03·sin(6T) m
+//   - Subject: a person stands still 6.5 m ahead; the shake runs continuously with no easing or hold
+//   - All multipliers are integers, so it loops seamlessly every 4.7 s; top-right readout shows "HANDHELD"
+// 适用场景: 纪实、临场感。
+// 关键词: handheld, camera shake, shaky, documentary, wobble, noise, realism
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#034
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 10
+// 10 手持ち
+CELLS[9] = shot((k, w, h, u) => {
+  const T = u * 2 * Math.PI / CYC;   // 周期をサイクルに合わせて継ぎ目なし
+  const n = (a, b, c2) => Math.sin(T * a + b) * c2;
+  const yaw = n(3, 0, .016) + n(7, 1, .008) + n(13, 2, .004), pitch = n(4, 2, .012) + n(9, .5, .006) + n(17, 1.2, .003), roll = n(5, 1, .02) + n(11, 3, .008);
+  world(k, w, h, cam({ yaw, pitch, roll, y: 1.5 + n(6, 0, .03) }), { person: { z: 6.5 } });
+  return 'HANDHELD';
+});

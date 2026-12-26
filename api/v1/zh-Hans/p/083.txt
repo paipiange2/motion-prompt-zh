@@ -1,0 +1,12 @@
+请参考 Motion Prompt #083，为我的项目制作「光标跟随」（Cursor follower）。
+效果：图形略带延迟地跟随指针
+参考示例的实现步骤：
+- 跟踪指针坐标
+- 让橙色圆点稍有延迟地跟随
+- 停止后圆点追上指针
+适用场景：互动作品集。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#083
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/083.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

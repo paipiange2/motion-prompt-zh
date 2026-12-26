@@ -1,0 +1,12 @@
+请参考 Motion Prompt #067，为我的项目制作「巨型菜单」（Mega menu）。
+效果：主导航展开的宽幅分组链接面板
+参考示例的实现步骤：
+- 悬停在产品入口
+- 展开通栏面板，显示三列链接和配图
+- 指针离开时关闭
+适用场景：大型网站导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#067
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/067.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

@@ -1,0 +1,25 @@
+// Motion Prompt #216 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#216
+//
+// 蓝图 / Blueprint
+// 专题: artstyle (绘画风格) · element 24 · 分类: 数字、立体与材质
+// 效果: 蓝底白线的设计图
+// 效果拆解:
+//   - 以蓝色为底
+//   - 用细白线勾勒结构
+//   - 补充尺寸标注与辅助线
+// 原版技术参数（英文）：
+//   - Look: a drawing in fine white lines on a blue ground
+//   - Lines: a few dimension and construction lines (the sample has no numbers or text)
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: 工程图、产品概念展示。
+// 关键词: blueprint, technical drawing, schematic, plan, engineering, white lines
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#216
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 24
+// ブループリント（設計図風）: 青地に白い線の図面
+CELLS[23] = (k, w, h, u) => gafu(k, w, h, u, '24');

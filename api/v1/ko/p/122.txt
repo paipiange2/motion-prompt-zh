@@ -1,0 +1,12 @@
+Motion Prompt #122의 「팔로우 스루」(Follow-through) 효과를 내 프로젝트에 적용해 주세요.
+효과: 본체가 멈춘 뒤에도 딸린 요소가 관성으로 늦게 흔들리는 동작
+구현 단계:
+- 둥근 본체가 이동하다가 갑자기 정지
+- 머리 위 깃발과 꼬리가 관성으로 뒤늦게 흔들림
+- 스프링 감쇠로 진폭이 서서히 줄어들며 정지
+활용 장면: 캐릭터의 머리카락·옷·장식이나 로고 부속 요소에 자연스러운 무게감과 관성을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#122
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/122.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #163，为我的项目制作「图片热点」（Hotspots）。
+效果：点击图片上的圆点显示说明
+参考示例的实现步骤：
+- 在商品关键位置放置脉冲圆点
+- 点击圆点显示该部位说明
+- 点击另一点切换说明
+适用场景：产品功能标注。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#163
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/163.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,26 @@
+// Motion Prompt #199 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#199
+//
+// 麻胶版画 / Linocut print
+// 专题: artstyle (绘画风格) · element 07 · 分类: 绘画与版画
+// 效果: 刻版印出的粗黑白线条
+// 效果拆解:
+//   - 以粗线条和大块黑白分区
+//   - 模拟刻刀切出的边缘
+//   - 避免灰阶和模糊
+// 原版技术参数（英文）：
+//   - Medium: a carved linoleum block, printed
+//   - Look: bold lines in pure black and white, with rough marks left by the carving
+//   - Avoid: gray, blur and gradients
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: 高对比单色印刷。
+// 关键词: linocut, block print, black and white, printmaking, carved, woodcut
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#199
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 07
+// リノカット: 彫った版の太い白黒の線
+CELLS[6] = (k, w, h, u) => gafu(k, w, h, u, '07');

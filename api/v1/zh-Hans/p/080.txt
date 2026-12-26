@@ -1,0 +1,12 @@
+请参考 Motion Prompt #080，为我的项目制作「荧光笔标记动画」（Highlighter animation）。
+效果：重点文字下方逐渐画出色带
+参考示例的实现步骤：
+- 等关键词进入视口
+- 在文字下半部画黄色笔迹
+- 从左向右划过并保留文字可读性
+适用场景：强调文案重点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#080
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/080.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

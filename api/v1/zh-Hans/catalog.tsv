@@ -1,0 +1,265 @@
+# Motion Prompt catalog (zh-Hans) · 264 elements · https://paipiange2.github.io/motion-prompt-zh/ · columns: id	pack	category	title	tags	summary
+001	motion	入场与文字	弹性入场 (Pop-in)	pop,pop-in,spring,bounce,scale,icon,badge,entrance	图标从零放大，0.28 秒起弹至约 126% 再回落，0.62 秒弹出右上角角标。
+002	motion	入场与文字	交错动画 (Stagger)	stagger,sequence,delay,cascade,bar-chart,list,entrance	七根柱子底部对齐，从左到右每根错开 0.12 秒，顶端白点再迟 0.34 秒出现。
+003	motion	入场与文字	放射爆发 (Burst)	burst,explosion,radial,like,heart,celebrate,accent,sparkle	先把空心爱心缩至 70%，0.5 秒时填色并回弹，圆环扩散，短线和圆点向外消散。
+004	motion	入场与文字	线条描绘 (Line draw)	line-draw,trim-path,stroke,draw-on,chart,path,write-on	从起点沿路径逐段描线，箭头跟随线头移动，从起点追着擦除。
+005	motion	入场与文字	遮罩显现 (Mask reveal)	mask,reveal,clip,wipe,title,text,slide-up,headline	以横线作为裁切边界，主标题向上滑出，副标题向下展开。
+006	motion	入场与文字	打字机效果 (Typewriter)	typewriter,typing,text,cursor,input,prompt,chat,type-on	输入框内逐字显示，光标紧跟最后一个字，输入完成后点亮并按下发送键。
+007	motion	入场与文字	数字递增 (Count-up)	count-up,counter,number,odometer,stats,kpi,progress	从较小数字快速递增，越接近目标值增幅越小，停在准确数值上。
+008	motion	入场与文字	动态排版 (Kinetic typography)	kinetic-typography,text,typography,lyric,word,bounce,spin,slam	让字形配合词义，依次拉长、弹跳、旋转，最后一个词重重落下。
+009	motion	运动细节	缓动 (Easing)	easing,ease-in-out,cubic-bezier,linear,timing,curve,acceleration	两个方块同时出发，上方匀速，下方先加速后减速，在同一时刻到达相同终点。
+010	motion	运动细节	过冲回弹 (Overshoot)	overshoot,spring,bounce,settle,elastic,gauge,meter,needle	指针快速摆向目标，越过目标刻度再折返，逐渐减小摆幅并停稳。
+011	motion	运动细节	挤压与拉伸 (Squash & stretch)	squash,stretch,squash-and-stretch,bounce,character,ball,animation-principle	起跳时纵向拉长，落地时压扁并向两侧撑开，恢复原形再弹起。
+012	motion	运动细节	形状变形 (Shape morph)	morph,morphing,shape,path,interpolate,transform,icon	从圆形平滑过渡到方形，接着变成星形和心形，轮廓和颜色同步渐变。
+013	motion	运动细节	液态动效 (Liquid motion)	liquid,blob,goo,gooey,metaball,fluid,organic,drip	拉长一团液体，中段变细并分裂成水滴，水滴靠近后重新融合。
+014	motion	运动细节	运动拖尾 (Motion trail)	trail,motion-trail,echo,afterimage,ghost,path,speed	小球沿 8 字轨迹运动，在之前的位置保留残影，越靠后的残影越淡。
+015	motion	运动细节	粒子效果 (Particles)	particles,confetti,emitter,fountain,gravity,celebration,sparks	从同一发射点连续喷出粒子，让方向和速度各不相同，粒子散开后受重力下落。
+016	motion	运动细节	视差 (Parallax)	parallax,depth,layers,pan,2.5d,background,landscape	把风景分成远中近层，各层朝同一方向横移，近景移动快，远景移动慢。
+017	motion	转场与强调	遮罩转场 (Mask transition)	mask,transition,iris,wipe,shape-wipe,reveal,scene-change	在当前画面上开一个形状窗口，窗口内显示下一幕，放大圆形或星形直至铺满。
+018	motion	转场与强调	图形转场 (Shape transition)	shape-transition,transition,wipe,bands,stripes,cover,scene-change	多条色带依次扫过，完全遮住画面时切换场景，色带移出露出下一幕。
+019	motion	转场与强调	液态转场 (Liquid transition)	liquid,transition,drip,paint,goo,fluid,wipe,scene-change	液体从画面顶部流下，相邻液滴下落速度不同，液体铺满后显出下一幕。
+020	motion	转场与强调	穿越缩放 (Zoom through)	zoom,zoom-through,transition,push-in,scale,tunnel,scene-change	对准字母 O 的内孔，持续放大直到内孔覆盖画面，从孔中穿入下一幕。
+021	motion	转场与强调	翻转 (Flip)	flip,card,3d,rotate,turn,reveal,question-answer	以卡片竖向中轴为转轴，转到侧面时切换内容，展开背面并轻微回弹。
+022	motion	转场与强调	扫光 (Light sweep)	light-sweep,shine,sheen,glint,highlight,logo,badge,premium	将斜向光带限制在徽章内，让光带从一端扫到另一端，离开时在边角点亮星芒。
+023	motion	转场与强调	故障效果 (Glitch)	glitch,rgb-split,chromatic-aberration,distortion,digital,error,slice	将文字切成横条，局部横移并分离颜色通道，快速归位，避免整屏明暗闪烁。
+024	motion	转场与强调	冲击震动 (Impact shake)	shake,impact,camera-shake,slam,drop,thud,headline,emphasis	标题板从上方加速坠落，撞击瞬间带动画面震动，振幅逐渐衰减至静止。
+025	camera	镜头运动	水平摇镜头 (Pan)	pan,panning,yaw,rotate,horizontal,camera move,reveal	固定机位和焦距，镜头由左向右水平转动，远近景物一起横向滑过。
+026	camera	镜头运动	垂直摇镜头 (Tilt)	tilt,tilt up,pitch,vertical,look up,camera move	固定机位，从地面人物向上仰拍，视线最后落在塔顶。
+027	camera	镜头运动	推镜头 (Dolly in)	dolly,dolly in,push in,track in,move forward,parallax,camera move	保持焦距不变，让相机向主体推进，近景迅速放大，远山变化很小。
+028	camera	镜头运动	变焦推近 (Zoom in)	zoom,zoom in,focal length,lens,magnify,telephoto,camera move	锁定机位，逐渐增大镜头焦距，画面各部分等比例放大。
+029	camera	镜头运动	跟拍 (Tracking shot)	tracking,tracking shot,follow,truck,lateral,sideways,parallax,walk	相机与行走的人同速横移，让人物保持在画面中央，近处立柱更快掠过。
+030	camera	镜头运动	环绕镜头 (Orbit (Arc shot))	orbit,arc shot,circle,360,rotate around,revolve,camera move	围绕主体沿圆弧移动，镜头始终朝向主体，人物居中，背景从侧面掠过。
+031	camera	镜头运动	升镜头 (Crane up)	crane,crane up,jib,boom up,rise,high angle,camera move	相机向上升起，同时向下调整俯仰角，由平视过渡到俯视。
+032	camera	镜头运动	滑动变焦 (Dolly zoom (Vertigo))	dolly zoom,vertigo,zolly,push pull,background stretch,unease,camera move	相机向后拉远，按相同比例增加焦距，人物大小不变，背景向前挤压。
+033	camera	拍摄方式与时间效果	焦点转移 (Rack focus)	rack focus,focus pull,pull focus,depth of field,blur,bokeh,foreground	固定相机，从近处花朵转焦到远处人物，前景逐渐模糊，人物变清晰。
+034	camera	拍摄方式与时间效果	手持镜头 (Handheld)	handheld,camera shake,shaky,documentary,wobble,noise,realism	保持主体构图，叠加不同频率的轻微晃动，控制位移和转角，避免规律抖动。
+035	camera	拍摄方式与时间效果	FPV 穿越机镜头 (FPV drone shot)	fpv,drone,fly through,first person,banking,speed,aerial	贴近地面快速向前飞行，穿过两排树木，左右转向时同步侧倾。
+036	camera	拍摄方式与时间效果	荷兰角 (Dutch angle)	dutch angle,dutch tilt,canted angle,oblique,roll,tension,tilted horizon	从水平构图开始，绕镜头光轴旋转，停在地平线倾斜的位置。
+037	camera	拍摄方式与时间效果	慢动作 (Slow motion)	slow motion,slow-mo,slomo,high frame rate,120fps,time stretch,jump	固定机位，同步放慢人物跳跃和落叶，保持动作轨迹连续。
+038	camera	拍摄方式与时间效果	速度渐变 (Speed ramp)	speed ramp,time remap,ramping,fast to slow,variable speed,velocity	同一镜头从快速播放开始，平滑降到慢速，左下角曲线同步显示速度。
+039	camera	拍摄方式与时间效果	延时摄影 (Time-lapse)	time-lapse,timelapse,fast forward,time compression,sun,clouds,day to night	固定机位拍摄同一场景，把早上 6 点到傍晚 6 点压缩到几秒，日照、行人与阴影一起加速。
+040	camera	拍摄方式与时间效果	定格 (Freeze frame)	freeze frame,still frame,pause,hold,stop motion,highlight	在跳跃最高点停住画面，保持同一帧 1.4 秒，从原位置恢复播放。
+041	camera	转场	跳切 (Jump cut)	jump cut,cut,time skip,same framing,vlog,ellipsis,edit	保持机位和景别，剪掉中间一段时间，人物位置和时钟突然跳变。
+042	camera	转场	匹配剪辑 (Match cut)	match cut,graphic match,shape match,cut,transition,edit	让抛出的球到达预定位置，切到另一场景的太阳，切点前后圆形位置与大小一致。
+043	camera	转场	甩镜头转场 (Whip pan)	whip pan,swish pan,motion blur,fast pan,transition,energy	快速横向甩动镜头，在运动模糊最强处换景，顺着原方向减速停稳。
+044	camera	转场	交叉溶解 (Cross dissolve)	cross dissolve,dissolve,crossfade,fade,opacity,blend,transition	把下一镜叠在当前画面上，逐渐提高下一镜的不透明度，中段两幅画面同时可见。
+045	camera	转场	划像转场 (Wipe)	wipe,linear wipe,reveal,clip,edge,left to right,transition	从左侧引入一条垂直边界，让边界向右移动，边界后方替换为下一镜。
+046	camera	转场	突切 (Smash cut)	smash cut,hard cut,abrupt,contrast,quiet to loud,comedy,transition	先保持安静的睡眠场景，直接硬切到激烈画面，音量表同时跃升。
+047	camera	转场	J 型剪辑 (J-cut)	j-cut,j cut,split edit,audio lead,sound first,audio transition,edit	下一场景的声音提前进入，短暂保留当前画面，随后再切换视频轨道。
+048	camera	转场	L 型剪辑 (L-cut)	l-cut,l cut,split edit,audio lag,sound carries over,audio transition,edit	先切换到下一镜画面，上一镜的声音继续播放，稍后再切换音频轨道。
+049	ui	浮层与展开	模态对话框 (Modal dialog)	modal,modal-dialog,dialog,popup,overlay,backdrop,lightbox,confirm	点击打开按钮，压暗整页并在中央放大弹窗，点击关闭图标收起。
+050	ui	浮层与展开	抽屉面板 (Drawer (Off-canvas))	drawer,off-canvas,offcanvas,side-menu,navigation-drawer,sheet,sidebar,slide-in	点击菜单按钮，侧栏从左边滑入，点击面板外侧收回。
+051	ui	浮层与展开	底部面板 (Bottom sheet)	bottom-sheet,sheet,modal-sheet,mobile,slide-up,drag-to-dismiss,panel	点击查看详情，面板从下方升起，向下拖动顶部把手关闭。
+052	ui	浮层与展开	折叠面板 (Accordion)	accordion,collapsible,expand,collapse,disclosure,faq,details	点击第一行标题，展开内容并推开后续行，再次点击折叠。
+053	ui	浮层与展开	下拉选择框 (Dropdown (select))	dropdown,dropdown-menu,select,picker,combobox,options,form	点击输入框，向下展开四个选项，选中后回填并收起列表。
+054	ui	浮层与展开	文字提示 (Tooltip)	tooltip,hint,hover,help,info,title	指针停在问号上，上方浮出深色说明气泡，指针离开时消失。
+055	ui	浮层与展开	气泡卡片 (Popover)	popover,popup,callout,bubble,flyout,overlay	点击详情按钮，右边展开带尖角的白色卡片，点击卡片里的确认键关闭。
+056	ui	浮层与展开	轻提示 (Toast notification)	toast,snackbar,notification,alert,message,auto-dismiss	点击保存，右下角滑入深色提示条，倒计时结束后滑出。
+057	ui	切换与输入	标签页 (Tabs)	tabs,tab-bar,tabbed,navigation,switch-view,underline	依次点击不同标签，蓝色下划线跟随移动，同步切换下方内容。
+058	ui	切换与输入	轮播图 (Carousel)	carousel,slider,slideshow,gallery,swipe,paging-dots	点击右箭头，整排图片向左移动一格，下方圆点同步切换。
+059	ui	切换与输入	开关 (Toggle switch)	toggle,switch,toggle-switch,on-off,boolean,settings	依次打开前两个开关，滑块换边并改变底色，再次点击恢复关闭。
+060	ui	切换与输入	分段控制器 (Segmented control)	segmented-control,segmented-button,button-group,toggle-group,switcher,view-switch	点击日、周、月，蓝色高亮滑向当前选项，下方柱状图同步更新。
+061	ui	切换与输入	筛选标签 (Filter chips)	chips,filter-chips,tags,filter,facets,pills	依次点选最新和免费，选中项变蓝并显示对勾，不符合条件的卡片淡出。
+062	ui	切换与输入	范围滑块 (Range slider)	range-slider,slider,dual-thumb,min-max,price-filter,range	向右拖动左侧滑块，向左拖动右侧滑块，缩小价格区间后复位。
+063	ui	切换与输入	步进器 (Stepper (+/−))	stepper,quantity,number-input,increment,decrement,plus-minus,spin-button	连续点三次加号，数字从 1 增至 4，每次轻弹，连续点减号回到 1。
+064	ui	切换与输入	分页 (Pagination)	pagination,pager,page-numbers,paging,next-prev,navigation	依次点击第 2、3 页，蓝色圆圈标记当前页，列表更新后切回首页。
+065	ui	导航与状态反馈	汉堡菜单 (Hamburger menu)	hamburger-menu,hamburger,menu-icon,nav-toggle,mobile-menu,menu	点击右上角三条横线，图标变成叉号并展开菜单，再点一次收起。
+066	ui	导航与状态反馈	面包屑导航 (Breadcrumbs)	breadcrumbs,breadcrumb,trail,hierarchy,navigation,path	点击路径中的课程，返回上一级课程列表，点击卡片再次进入详情。
+067	ui	导航与状态反馈	巨型菜单 (Mega menu)	mega-menu,megamenu,dropdown-navigation,navigation,header-menu,multi-column	悬停在产品入口，展开通栏面板，显示三列链接和配图，指针离开时关闭。
+068	ui	导航与状态反馈	步骤指示器 (Step indicator)	step-indicator,stepper,steps,progress-steps,wizard,multi-step,checkout	点击下一步，已完成的步骤显示对勾，蓝线延伸到下一步。
+069	ui	导航与状态反馈	骨架屏 (Skeleton screen)	skeleton,skeleton-screen,placeholder,shimmer,loading,ghost-content	点击重新加载，用同形灰色块占位并扫过亮带，数据就绪后显示真实内容。
+070	ui	导航与状态反馈	加载转圈 (Spinner)	spinner,loading,loader,activity-indicator,progress-circle,busy	点击发送，遮罩上显示旋转蓝色圆弧，完成时变成对勾并淡出。
+071	ui	导航与状态反馈	徽标 (Badge)	badge,notification-badge,counter,count,dot,unread	在铃铛上叠加圆形徽标，新消息到达时从 1 递增到 3，点击铃铛清除数字。
+072	ui	导航与状态反馈	空状态 (Empty state)	empty-state,no-data,zero-state,blank-state,no-results,onboarding	删除列表里的两行内容，显示空盒插图和说明文字，提供添加按钮。
+073	lp	滚动效果	视差滚动 (Parallax scrolling)	parallax,parallax-scrolling,scroll,depth,layers,hero,background	向下滚动页面，标题正常上移，天空、远山、近山按不同速度移动。
+074	lp	滚动效果	滚动淡入 (Fade-in on scroll)	fade-in,scroll-reveal,reveal-on-scroll,intersection-observer,aos,entrance,scroll	跟踪元素进入视口的时刻，标题、卡片、正文分别触发，从下方上移并淡入。
+075	lp	滚动效果	吸顶页头 (Sticky header)	sticky,sticky-header,fixed-header,position-sticky,navigation,header,scroll	让公告条随页面滚出，导航栏到顶时固定，正文从导航栏下方滚过。
+076	lp	滚动效果	滚动固定 (Pinning)	pin,pinning,scrolltrigger,gsap,scroll-driven,steps,storytelling	整屏区块进入视口后固定，继续滚动依次切换三组图片和编号，第三组结束后解除固定。
+077	lp	滚动效果	横向滚动 (Horizontal scroll)	horizontal-scroll,sideways,scrolltrigger,pin,gallery,portfolio,scroll	竖向滚动到作品区，暂时固定当前区块，让四张作品卡片向左滑动。
+078	lp	滚动效果	滚动吸附 (Scroll snap)	scroll-snap,snap,full-page,sections,css,mandatory,scroll	用户轻轻滚动，页面自动补足剩余距离，下一节顶部与视口对齐。
+079	lp	滚动效果	滚动进度条 (Scroll progress bar)	progress-bar,reading-progress,scroll-progress,indicator,scroll-driven,article	在页面顶部放一条细线，阅读时从左向右延长，到达文末时刚好铺满。
+080	lp	滚动效果	荧光笔标记动画 (Highlighter animation)	highlighter,marker,text-highlight,emphasis,scroll-reveal,copy,underline	等关键词进入视口，在文字下半部画黄色笔迹，从左向右划过并保留文字可读性。
+081	lp	悬停与点击交互	悬停抬升 (Hover lift)	hover,lift,float,card,shadow,translatey,interaction	指针进入卡片，仅抬高当前卡片并扩大阴影，移出时回落。
+082	lp	悬停与点击交互	悬停图片放大 (Image zoom on hover)	hover,zoom,image,scale,overflow-hidden,thumbnail,gallery	固定图片外框，悬停时缓慢放大框内图片，指针离开后恢复。
+083	lp	悬停与点击交互	光标跟随 (Cursor follower)	cursor,custom-cursor,cursor-follower,mouse-follow,lerp,trail,interaction	跟踪指针坐标，让橙色圆点稍有延迟地跟随，停止后圆点追上指针。
+084	lp	悬停与点击交互	磁吸按钮 (Magnetic button)	magnetic,magnetic-button,hover,cursor,elastic,cta,interaction	指针靠近按钮，按钮向指针偏移并跟随，离开感应区后弹回原位。
+085	lp	悬停与点击交互	涟漪效果 (Ripple effect)	ripple,ink-ripple,material,click,tap,feedback,button	以实际点击位置为圆心，白色圆波扩散至铺满按钮，限制在按钮内并逐渐消失。
+086	lp	悬停与点击交互	下划线动画 (Underline animation)	underline,hover,link,navigation,menu,text-link,scalex	悬停在链接上，橙色下划线从左向右展开，离开时向右收起。
+087	lp	悬停与点击交互	前后对比滑块 (Before/after slider)	before-after,image-comparison,slider,drag,compare,clip,photo	重叠同一照片的两个版本，拖动中间分界线，左边灰度，右边彩色。
+088	lp	悬停与点击交互	离站挽留弹窗 (Exit-intent popup)	exit-intent,popup,mouseleave,coupon,conversion,retention,lp	指针移向浏览器顶部，压暗页面并弹出优惠信息，允许点击叉号关闭。
+089	lp	加载、导航与循环动效	预加载画面 (Preloader)	preloader,loading-screen,loader,percentage,intro,splash,curtain	深色背景上显示标志，进度从 0% 增至 100%，遮罩上移，主页淡入。
+090	lp	加载、导航与循环动效	懒加载 (Lazy loading)	lazy-loading,lazy-load,images,placeholder,performance,spinner,gallery	先显示首行图片，灰色占位框进入视口才加载，用图片淡入替换转圈提示。
+091	lp	加载、导航与循环动效	无限滚动 (Infinite scroll)	infinite-scroll,endless-scroll,load-more,feed,pagination,spinner,list	滚到列表底部，短暂显示加载指示器，追加三条内容并继续滚动。
+092	lp	加载、导航与循环动效	页面转场 (Page transition)	page-transition,transition,view-transitions,navigation,wipe,barba,spa	点击作品卡片，橙色面板从左侧完全覆盖后换页，向右退出露出详情，返回时重复。
+093	lp	加载、导航与循环动效	平滑滚动 (Smooth scroll)	smooth-scroll,scroll-behavior,anchor-link,in-page-link,back-to-top,navigation	点击导航中的价格，页面平滑滑到价格区，点击右下箭头回到顶部。
+094	lp	加载、导航与循环动效	跑马灯 (Marquee)	marquee,ticker,infinite-loop,scrolling-text,logo-strip,band,loop	服务名称间用圆点分隔，在深色横幅内匀速左移，首尾拼接不留空隙。
+095	lp	加载、导航与循环动效	动态渐变 (Animated gradient)	gradient,animated-gradient,mesh-gradient,background,hero,ambient,loop	将蓝橙色块置于标题后方，柔化边缘并沿圆形轨迹漂移，不同颜色不断混合。
+096	lp	加载、导航与循环动效	悬浮动画 (Floating animation)	floating,float,bob,hover-animation,keyframes,translatey,decoration,loop	手机、爱心和评分标签分别上下漂浮，错开各自的运动节奏，阴影随手机高度改变。
+097	photo	布光与时段	逆光 (Backlighting)	backlighting,backlit,contre-jour,sun behind,haze,glow,halo	太阳移到人物脑后，人物正面变暗，边缘出现亮线，加一层浅暖色薄雾。
+098	photo	布光与时段	轮廓光 (Rim light)	rim light,rim lighting,edge light,backlight,kicker,outline,studio	压暗周围环境，在人物后方左右分别布灯，只照亮头部和肩部两侧边缘。
+099	photo	布光与时段	剪影 (Silhouette)	silhouette,backlit,sunset,contre-jour,black shape,underexposed	以明亮晚霞为曝光基准，前景人物和建筑压成黑色，只保留清晰外轮廓。
+100	photo	布光与时段	分割光 (Split lighting)	split lighting,side light,portrait lighting,half face,dramatic,chiaroscuro	主光从正面偏 20° 移至侧面 90°，阴影面积逐渐扩大，明暗分界穿过面部中央。
+101	photo	布光与时段	伦勃朗光 (Rembrandt lighting)	rembrandt lighting,portrait lighting,triangle,45 degree light,chiaroscuro,painterly	主光放在侧前方 45°，高度约为仰角 45°，暗侧脸颊保留倒三角亮区。
+102	photo	布光与时段	蝴蝶光 (Butterfly lighting)	butterfly lighting,paramount lighting,beauty lighting,portrait lighting,overhead light,glamour	主光置于面部正前上方，保持左右受光均匀，鼻下形成对称的小阴影。
+103	photo	布光与时段	黄金时刻 (Golden hour)	golden hour,magic hour,sunset light,warm light,long shadows,low sun	让太阳接近地平线，天空和地面染上暖橙色，树木和路灯投下长影。
+104	photo	布光与时段	蓝调时刻 (Blue hour)	blue hour,twilight,dusk,night city,cityscape,deep blue sky	日落后天空转为深蓝，窗户和路灯亮起暖黄光，人物保留暗蓝轮廓。
+105	photo	镜头与相机效果	散景 (Bokeh)	bokeh,shallow depth of field,background blur,wide aperture,f/1.4,out of focus,lights	开大光圈对焦人物，逐渐虚化远处建筑，让背景点光源变成柔和圆斑。
+106	photo	镜头与相机效果	移轴效果 (Tilt-shift)	tilt-shift,miniature,miniature effect,fake miniature,selective focus,toy town,focus band	只让街道中间的窄带清晰，向上下两端逐渐增加模糊，保留车辆和行人细节。
+107	photo	镜头与相机效果	长曝光 (Long exposure)	long exposure,light trails,slow shutter,night photography,car trails,motion	固定夜景机位，延长快门时间记录移动光源，车身淡化，车灯拖成光轨。
+108	photo	镜头与相机效果	追随拍摄 (Panning shot)	panning,panning shot,motion blur,speed,sports photography,slow shutter	镜头跟随行驶中的汽车，车身保持居中清晰，让街景横向拉出模糊条纹。
+109	photo	镜头与相机效果	镜头眩光 (Lens flare)	lens flare,flare,ghosting,sun flare,starburst,cinematic	太阳从建筑后露出，沿光源与画面中心的连线排布光斑，叠加光环、六边形和放射光。
+110	photo	镜头与相机效果	鱼眼镜头 (Fisheye lens)	fisheye,fisheye lens,barrel distortion,ultra wide,8mm,distortion	放大街景中央，让建筑与道路直线向外弯曲，固定四角位置。
+111	photo	镜头与相机效果	色差 (Chromatic aberration)	chromatic aberration,color fringing,rgb split,lens aberration,fringe,glitch	拆分红绿蓝通道，以略有不同的比例重叠，越接近画面边缘，红青彩边越明显。
+112	photo	镜头与相机效果	暗角 (Vignette)	vignette,vignetting,dark corners,edge darkening,lens falloff,focus	保持中央人物明亮，从四角向内渐变压暗，让边界自然过渡。
+113	photo	色调与后期风格	高调 (High-key)	high-key,high key,bright,white background,airy,low contrast	提升整体亮度，把景物推向接近白色的浅色调，弱化阴影，直方图集中在右侧。
+114	photo	色调与后期风格	低调 (Low-key)	low-key,low key,dark,black background,moody,dramatic,chiaroscuro	压暗大部分背景和人物，保留一侧轮廓亮光，直方图集中在左侧。
+115	photo	色调与后期风格	黑白 (Black and white)	black and white,monochrome,b&w,grayscale,desaturated,classic	逐步降低画面饱和度，将全部颜色转成灰阶，依靠明暗区分形体。
+116	photo	色调与后期风格	双色调 (Duotone)	duotone,two-tone,gradient map,color overlay,poster,graphic	将暗部映射为靛蓝，亮部映射为粉色，中间调只在两色之间过渡。
+117	photo	色调与后期风格	青橙色调 (Teal and orange)	teal and orange,orange and teal,cinematic,color grading,blockbuster,film look	阴影和背景偏青，阳光及人物亮边偏橙，保留亮暗层次。
+118	photo	色调与后期风格	胶片颗粒 (Film grain)	film grain,grain,noise,analog,35mm film,texture,warm tone	给画面加入细颗粒，让颗粒覆盖整幅风景，色调略偏暖白。
+119	photo	色调与后期风格	漏光 (Light leak)	light leak,film leak,vintage,analog,lomo,warm glow	从右侧引入漏光带，外缘偏红，内侧浅黄，轻微摆动并柔化边缘。
+120	photo	色调与后期风格	双重曝光 (Double exposure)	double exposure,multiple exposure,blend,silhouette,surreal,composite	把背景提亮至白色，以人像剪影作为蒙版，仅在轮廓内叠入山林和房屋。
+121	motion2	动效技巧	预备动作 (Anticipation)	anticipation,wind-up,squash,character,jump,dash,animation-principle	方块先向反方向后撤，压缩身体蓄力，快速向前冲出。
+122	motion2	动效技巧	跟随动作 (Follow-through)	follow-through,overlapping-action,secondary-motion,spring,drag,character,animation-principle	圆形角色滑入并急停，头顶旗子和尾巴继续摆动，摆幅逐渐减小直至静止。
+123	motion2	动效技巧	弹跳 (Bounce)	bounce,drop,gravity,ball,physics,landing,easing	小球自由落下，每次触地后弹起更低，逐渐停在地面上。
+124	motion2	动效技巧	随机抖动 (Wiggle)	wiggle,jitter,shake,random,noise,bell,notification	以铃铛中心为基准，连续叠加小幅不规则偏移，避免变成等间隔单次震动。
+125	motion2	动效技巧	脉冲动画 (Pulse)	pulse,heartbeat,throb,scale,loop,like,attention	以心形中心为缩放原点，每组连续跳动两下，圆环同步向外扩散。
+126	motion2	动效技巧	运动路径 (Motion path)	motion-path,path,curve,trajectory,follow-path,orient-to-path,loop	沿虚线路径移动纸飞机，朝向跟随路径切线，途中绕环再继续前行。
+127	motion2	动效技巧	往返循环 (Ping-pong loop)	ping-pong,loop,boomerang,yoyo,reverse,back-and-forth,loader	方块移动到路径终点，沿同一路径倒放返回，首尾连续重复。
+128	motion2	动效技巧	定格动画风格 (Stop-motion style)	stop-motion,choppy,frame-rate,on-twos,jitter,handmade,claymation	把星星跳跃分成离散姿势，按每秒约 8 帧更新，每帧保留轻微偏差。
+129	motion2	文字与图形	文字乱码效果 (Text scramble)	text-scramble,scramble,decode,shuffle,random,text,hacker	先快速切换随机字符，从左到右逐字锁定，最终显示完整单词。
+130	motion2	文字与图形	波浪文字 (Wave text)	wave-text,wave,text,letters,stagger,bounce,kinetic-type	拆分单词中的字母，每个字母按同样幅度起伏，逐字错开相位形成波浪。
+131	motion2	文字与图形	路径文字 (Text on a path)	text-on-path,path-text,curved-text,text,marquee,wave,scroll	沿波浪线排列文字，让字符沿路径向前流动，随路径弯曲调整倾角。
+132	motion2	文字与图形	可变字体动画 (Variable font animation)	variable-font,font-weight,typography,text,weight,kinetic-type	保持同一个单词，字重从细连续过渡到粗再返回，下方滑块同步指示字重。
+133	motion2	文字与图形	文字遮罩 (Text mask)	text-mask,mask,clipping-mask,knockout,text,typography,title	以粗体字形作为窗口，只在字形内播放海景，末尾展开为完整画面。
+134	motion2	文字与图形	中继器 (Repeater)	repeater,duplicate,radial,array,clone,pattern,loader	把单个图形绕圆心复制，副本依次旋转和缩放，让各副本的节拍略微错开。
+135	motion2	文字与图形	万花筒 (Kaleidoscope)	kaleidoscope,symmetry,mirror,mandala,pattern,radial,psychedelic	以中心划分八个扇区，将图案旋转镜像复制，整体向外扩散。
+136	motion2	文字与图形	线条抖动 (Line boil)	line-boil,boil,hand-drawn,wobble,jitter,sketch,frame-by-frame	固定插图的位置和构图，每隔几帧微调线条轮廓，避免整张图片平移。
+137	motion2	转场与强调	推入转场 (Push transition)	push,push-transition,slide,transition,scene-change,carousel	从侧面推入下一幕，两幕边缘相接同时移动，旧场景完整移出。
+138	motion2	转场与强调	百叶窗转场 (Blinds transition)	blinds,venetian-blinds,stripes,transition,wipe,scene-change	用平行条带覆盖画面，逐步扩大条带间的空隙，露出完整下一幕。
+139	motion2	转场与强调	立方体转场 (Cube transition)	cube,cube-transition,3d,rotate,transition,perspective	把两幅画面贴在相邻立方体面上，让正面绕轴转走，侧面转到正前方。
+140	motion2	转场与强调	翻页转场 (Page curl)	page-curl,page-turn,page-peel,paper,book,transition	从页角掀起纸张，沿折线向另一侧翻折，显露下方页面。
+141	motion2	转场与强调	像素化转场 (Pixelate)	pixelate,mosaic,pixel,transition,retro,8-bit,scene-change	逐渐放大像素块，在最粗时切换画面，缩小色块恢复清晰。
+142	motion2	转场与强调	玻璃碎裂 (Shatter)	shatter,glass-break,broken-glass,shards,crack,transition,impact	先出现玻璃裂纹，沿裂缝拆成碎片，碎片飞散露出下一幕。
+143	motion2	转场与强调	爆炸图 (Exploded view)	exploded-view,explode,layers,isometric,product,breakdown,explainer	将手机按结构分层，沿同一方向拉开部件距离，展示后按原位组装。
+144	motion2	转场与强调	分屏 (Split screen)	split-screen,multi-screen,panels,side-by-side,comparison,layout	从单张全屏画面开始，依次分成两栏和三栏，各栏独立播放自己的内容。
+145	lp2	滚动效果	滚动时间轴 (Timeline on scroll)	timeline,scroll,history,milestones,scroll-driven,progress-line	橙线随滚动向下延伸，经过节点时点亮圆点并从右滑入年份和事件，向上滚动时倒放。
+146	lp2	滚动效果	滚动文字显现 (Scroll text reveal)	scroll,text-reveal,scroll-driven,typography,opacity,storytelling	整段标题初始为浅灰，随滚动从左上角逐字加深，向上滚动时从末尾褪色。
+147	lp2	滚动效果	堆叠卡片 (Stacking cards)	stacking-cards,sticky,scroll,cards,position-sticky,steps	下一张卡片从下方升起，略微错位叠在前一张上方，下层卡片缩小并变暗。
+148	lp2	滚动效果	滚动切换背景色 (Background color change on scroll)	background-color,scroll,section,color-transition,scroll-driven,storytelling	滚动进入新章节，背景从米色过渡到深蓝再到浅蓝，深底时文字切换为白色。
+149	lp2	滚动效果	滚动隐藏页头 (Hide-on-scroll header)	header,hide-on-scroll,headroom,navigation,sticky-header,scroll-direction	向下滚动时页头向上滑出，腾出页面阅读空间，稍向上滚动即恢复页头。
+150	lp2	滚动效果	滚动监听 (Scrollspy)	scrollspy,table-of-contents,toc,navigation,active-state,scroll	监听页面当前章节，高亮目录中对应条目，下一标题进入时转移高亮。
+151	lp2	滚动效果	回到顶部按钮 (Back-to-top button)	back-to-top,scroll-to-top,button,navigation,floating-button,smooth-scroll	页面下滑一段距离，在右下角显示圆形箭头，点击后回到页首。
+152	lp2	滚动效果	滚动放大 (Zoom on scroll)	zoom,scroll,image,scale,scroll-driven,hero,fullscreen	让中央小图随滚动放大，周围文字逐渐淡出，图片铺满视口后叠加标题。
+153	lp2	鼠标与输入交互	3D 倾斜 (3D tilt on hover)	tilt,3d,hover,perspective,card,glare,parallax	根据指针位置改变卡片倾角，表面高光跟随移动，移出后回到平面。
+154	lp2	鼠标与输入交互	聚光灯悬停 (Spotlight hover)	spotlight,hover,glow,cursor,radial-gradient,dark-mode,card	以指针为圆心照亮局部，周边保持深色，光圈经过卡片边缘时出现辉光。
+155	lp2	鼠标与输入交互	悬停切换图片 (Image swap on hover)	image-swap,hover,crossfade,product-card,ecommerce,thumbnail	默认展示商品正面，悬停时交叉淡化到背面，移出后恢复正面。
+156	lp2	鼠标与输入交互	悬停文字翻滚 (Text roll on hover)	text-roll,hover,menu,link,stagger,typography	菜单文字逐字向上滚出，橙色副本从下方补入，指针离开时反向滚回。
+157	lp2	鼠标与输入交互	悬停图片预览 (Hover image reveal)	hover,image-reveal,list,cursor-follow,preview,portfolio	悬停在文字列表某行，在指针旁淡入对应照片，让预览图跟随指针。
+158	lp2	鼠标与输入交互	浮动标签 (Floating label)	floating-label,form,input,label,focus,material-design	聚焦输入框，标签缩小并移到上边框，空值且失焦时回到框内。
+159	lp2	鼠标与输入交互	实时校验 (Inline validation)	validation,form,inline-validation,error-message,input,feedback	输入邮箱地址时检查格式，有误时显示红框和文字，正确时立即换成绿色对勾。
+160	lp2	鼠标与输入交互	加载按钮 (Loading button)	loading-button,button,spinner,submit,success-state,microinteraction	提交按钮收缩为圆形，内部显示旋转指示器，完成时展开为绿色确认按钮。
+161	lp2	亮点展示	视图过渡 (View transition (shared element))	view-transition,shared-element,page-transition,morph,gallery,navigation	点击列表照片，同一张图放大并移至详情页顶部，返回时缩回列表原位。
+162	lp2	亮点展示	灯箱 (Lightbox)	lightbox,modal,gallery,image,overlay,zoom	点击缩略图并压暗背景，在中央放大展示照片，关闭时缩回原来的位置。
+163	lp2	亮点展示	图片热点 (Hotspots)	hotspots,image,tooltip,pulse,product,interactive-image	在商品关键位置放置脉冲圆点，点击圆点显示该部位说明，点击另一点切换说明。
+164	lp2	亮点展示	倒计时 (Countdown timer)	countdown,timer,deadline,campaign,flip,urgency	以时分秒展示剩余时间，每秒更新一次，仅变化的数字向上滚动替换。
+165	lp2	亮点展示	动态形状分隔线 (Animated shape divider)	shape-divider,wave,section-divider,svg,ambient,loop	在两个色块间放两层波浪，让波形缓慢摆动，错开两层的起伏节奏。
+166	lp2	亮点展示	点赞动画 (Like button animation)	like-button,heart,microinteraction,burst,favorite,counter	点击爱心时填红并弹起，周围粒子散开，计数加一，再次点击撤销。
+167	lp2	亮点展示	向下滚动提示 (Scroll-down cue)	scroll-cue,scroll-indicator,scroll-down,hero,arrow,loop	在首屏下方放滚动字样，鼠标轮廓内的圆点向下滑，两侧箭头重复下移。
+168	lp2	亮点展示	背景视频 (Background video)	background-video,hero,video,autoplay,loop,first-view	云朵和海浪在背景持续运动，前景标题和按钮保持静止，保持文字与背景对比。
+169	camera2	镜头运动	垂直升降镜头 (Pedestal)	pedestal,boom,vertical move,rise,elevate,camera move,no tilt	机位垂直升高，保持镜头朝向和地平线不变，人物与建筑向画面下方移动。
+170	camera2	镜头运动	横滚镜头 (Barrel roll)	barrel roll,roll,360,rotate,spin,aerial,camera move	绕光轴连续旋转，让地平线转过 360°，完整一圈后恢复水平。
+171	camera2	镜头运动	移动延时 (Hyperlapse)	hyperlapse,time-lapse,moving timelapse,fast forward,travel,city,camera move	机位沿街道向前移动，云层和太阳快速变化，行人同步加速。
+172	camera2	镜头运动	长镜头 (Long take)	long take,oner,one shot,continuous,no cut,sequence shot,camera move	镜头持续跟随人物行走，中间不切镜，下方时间线保持连续。
+173	camera2	镜头运动	斯坦尼康 (Steadicam)	steadicam,gimbal,stabilizer,smooth,glide,floating,camera move	镜头平稳跟随步行者，只保留缓慢的轻微起伏，消除高频抖动。
+174	camera2	镜头运动	背后跟拍 (Follow shot)	follow shot,follow,behind,third person,trail,walk,camera move	相机位于人物身后数米，沿同一路线跟随转弯，让背影保持在画面中心附近。
+175	camera2	镜头运动	固定镜头 (Locked-off shot)	locked-off,locked off,static shot,fixed camera,tripod,static,still camera	锁定三脚架机位，让行人从镜头前经过，后方车辆运动，构图始终不动。
+176	camera2	镜头运动	穿越镜头 (Fly-through)	fly-through,flythrough,through the window,pass through,drone,interior,camera move	朝窗户飞近，沿开口中心穿过墙体，保持方向展示窗后空间。
+177	camera2	角度与构图	低角度镜头 (Low angle)	low angle,worm's eye,look up,from below,power,heroic,angle	把相机降到近地位置，镜头朝上仰拍，突出人物和建筑的高度。
+178	camera2	角度与构图	高角度镜头 (High angle)	high angle,look down,from above,overhead,vulnerable,angle	抬高机位并俯拍，让地面占据大部分画面，缩小人物在画面中的比例。
+179	camera2	角度与构图	POV 镜头 (POV shot)	pov,point of view,first person,subjective,eyes,hands,angle	相机放在角色视点，随步伐摇动，下缘露出双手，前方人物朝镜头招手。
+180	camera2	角度与构图	过肩镜头 (Over-the-shoulder)	over-the-shoulder,ots,dialogue,conversation,shoulder,two shot,angle	前景留出头部和肩膀，越过肩膀看向对话对象，虚化前景并对焦对方。
+181	camera2	角度与构图	鸟瞰镜头 (Bird's-eye view)	bird's-eye,birds eye,top-down,overhead,straight down,aerial,angle	镜头从正上方垂直向下，道路和行人呈平面轮廓，持续升高扩大视野。
+182	camera2	角度与构图	深焦镜头 (Deep focus)	deep focus,depth of field,everything sharp,f/16,small aperture,pan focus,focus	将近处花朵纳入焦内，保留中景人物细节，远处建筑同样清晰。
+183	camera2	角度与构图	定场镜头 (Establishing shot)	establishing shot,wide shot,location,opening,scene setting,aerial,framing	从高处拍摄城镇全景，缓慢向前推进，左下角出现地点字幕。
+184	camera2	角度与构图	大特写 (Extreme close-up)	extreme close-up,ecu,close-up,eye,detail,macro,framing	从脸部近景起步，逐渐缩小取景范围，最后只让双眼占满画面。
+185	camera2	转场与剪辑	插入镜头 (Insert shot)	insert shot,insert,detail,close-up,cut in,prop,edit	从主镜头切到腕表特写，保持 1.3 秒，切回同一主镜头。
+186	camera2	转场与剪辑	变形剪切 (Morph cut)	morph cut,morph,seamless,interview,talking head,edit,transition	对齐同一人物的两次拍摄，平滑插值位置与姿态，让剪辑点看不到突跳。
+187	camera2	转场与剪辑	淡出到黑场 (Fade to black)	fade to black,fade out,fade in,black,ending,transition	当前画面逐渐变暗，完全变黑后换景，新画面从黑场渐亮。
+188	camera2	转场与剪辑	圈出 (Iris out)	iris out,iris in,iris wipe,circle,old film,cartoon,transition	以人物为中心收缩圆形窗口，画面完全变黑时换景，重新扩大圆窗显出下一幕。
+189	camera2	转场与剪辑	切出镜头 (Cutaway)	cutaway,reaction shot,b-roll,cut away,audience,edit	从说话者切换到听众，短暂展示另一个主体的反应，再回到说话者。
+190	camera2	转场与剪辑	交叉剪辑 (Cross-cutting)	cross-cutting,parallel editing,intercut,parallel action,chase,edit	交替展示跑者和车辆，两条行动线同时推进，逐渐缩短每个镜头的时长。
+191	camera2	转场与剪辑	子弹时间 (Bullet time)	bullet time,time slice,frozen moment,orbit,slow motion,matrix,effect	在跳跃顶点让时间近乎静止，镜头继续围绕人物移动，从不同角度观察同一姿势。
+192	camera2	转场与剪辑	蒙太奇 (Montage)	montage,sequence,training montage,time passing,quick cuts,edit	用七个短镜头概括三十天训练，直接硬切衔接，右上角日期随镜头跳进。
+193	artstyle	绘画与版画	水彩画 (Watercolor)	watercolor,painting,soft,bleed,hand-painted,paper	用透明浅色铺底，边缘自然洇开并积色，保留纸张的白色高光。
+194	artstyle	绘画与版画	厚涂油画 (Impasto oil painting)	impasto,oil painting,thick paint,brush strokes,palette knife,painting	使用饱满浓重的颜色，堆叠厚实颜料，突出笔触和刮刀留下的凸起。
+195	artstyle	绘画与版画	水墨画 (Ink wash painting (sumi-e))	ink wash,sumi-e,monochrome,japanese,brush,black ink	只用黑墨表现深浅，在纸面形成浓淡晕染，保留大片留白。
+196	artstyle	绘画与版画	浮世绘木版画 (Ukiyo-e woodblock print)	ukiyo-e,woodblock,japanese print,flat color,edo,printmaking	将房屋和树改为瓦房与松树，太阳画成红色圆盘，从画面上方晕开靛蓝色天空。
+197	artstyle	绘画与版画	点彩画 (Pointillism)	pointillism,dots,stipple,painting,texture,colorful	用可见的独立色点铺满物体，相邻颜色并置而非涂匀，靠疏密和色差塑造形体。
+198	artstyle	绘画与版画	彩色铅笔画 (Colored pencil drawing)	colored pencil,pencil drawing,hand-drawn,paper texture,sketch,crayon	用细密彩铅笔触描绘，多层叠色形成明暗，露出白纸纹理。
+199	artstyle	绘画与版画	麻胶版画 (Linocut print)	linocut,block print,black and white,printmaking,carved,woodcut	以粗线条和大块黑白分区，模拟刻刀切出的边缘，避免灰阶和模糊。
+200	artstyle	绘画与版画	彩绘玻璃 (Stained glass)	stained glass,glass,lead lines,mosaic,window,glowing	用粗黑铅条分割轮廓，各区域填入不同颜色的玻璃，让背光穿过玻璃。
+201	artstyle	平面设计风格	波普艺术 (Pop art)	pop art,halftone,comic,primary colors,bold outline,silkscreen	用鲜艳原色平涂，加粗黑色外轮廓，局部覆盖半色调网点。
+202	artstyle	平面设计风格	霓虹灯招牌 (Neon sign)	neon,neon sign,glow,night,tube light,sign	以深色砖墙为背景，用霓虹灯管描出轮廓，在灯管周围叠加柔和辉光。
+203	artstyle	平面设计风格	装饰艺术（Art Deco） (Art Deco)	art deco,1920s,gold,geometric,symmetry,poster	黑色背景配金色线条，从太阳向外放射直线，用近似对称的几何纹样装饰。
+204	artstyle	平面设计风格	新艺术运动（Art Nouveau） (Art Nouveau)	art nouveau,1900s,floral,ornament,curves,poster	用流畅粗曲线勾勒外形，叶片和藤蔓向四周延展，将花卉与光芒编入边框。
+205	artstyle	平面设计风格	Risograph 孔版印刷 (Risograph print)	risograph,riso,print,misregistration,grain,zine	仅用黄色与青绿色两种油墨，让套印图层轻微错位，保留油墨颗粒和纸纹。
+206	artstyle	平面设计风格	层叠纸雕 (Layered paper art)	paper cut,layered paper,papercut,shadow box,depth,craft	把轮廓拆成多层彩纸，按前后关系叠放，在层与层的边缘添加投影。
+207	artstyle	平面设计风格	扁平插画 (Flat illustration)	flat,flat design,vector,minimal,illustration,no outline	以纯色色块区分物体，省略描边和投影，用简洁轮廓表现层次。
+208	artstyle	平面设计风格	线稿 (Line art)	line art,pen drawing,ink,outline,monoline,drawing	用深蓝色单线在米白纸上绘制，逐片勾勒瓦片、树叶与草地，靠线条疏密表现细节。
+209	artstyle	数字、立体与材质	像素画 (Pixel art)	pixel art,dot art,8-bit,retro game,sprite,low resolution	将画面限制在方格内，保留明显的方形像素，使用平面色块和阶梯轮廓。
+210	artstyle	数字、立体与材质	体素艺术 (Voxel art)	voxel,voxel art,cubes,blocks,3d,diorama	用小立方体堆出全部景物，顶面受光，侧面较暗，保留立体方块的棱角。
+211	artstyle	数字、立体与材质	低多边形（Low poly） (Low poly)	low poly,polygon,faceted,triangles,3d,geometric	将曲面简化成三角面，每个面单独着色，用明暗差形成清晰折面。
+212	artstyle	数字、立体与材质	纸模型 (Papercraft)	papercraft,paper model,folded paper,origami,craft,3d	把房屋折成纸盒，用多面体表示树木和太阳，展示纸张折痕、粘贴边与切口。
+213	artstyle	数字、立体与材质	黏土动画风 (Clay animation style)	claymation,clay,plasticine,stop motion,handmade,3d	把景物捏成立体泥塑，让边角略显圆润，保留指纹与黏土质感。
+214	artstyle	数字、立体与材质	刺绣 (Embroidery)	embroidery,stitch,thread,fabric,textile,handmade	在织物上用彩线填充轮廓，沿形体改变针脚方向，保留布纹和线的起伏。
+215	artstyle	数字、立体与材质	合成器浪潮（Synthwave） (Synthwave)	synthwave,retrowave,80s,neon grid,outrun,retro	铺设紫青色发光网格，加入条纹落日，用霓虹轮廓勾出房屋和树。
+216	artstyle	数字、立体与材质	蓝图 (Blueprint)	blueprint,technical drawing,schematic,plan,engineering,white lines	以蓝色为底，用细白线勾勒结构，补充尺寸标注与辅助线。
+217	diagram	整理思路的图	维恩图 (Venn diagram)	venn,venn diagram,overlap,intersection,compare,common ground,circles	两个圆从两侧滑入，在中间形成重叠区域，仅用深蓝强调交集。
+218	diagram	整理思路的图	四象限矩阵（2×2） (2x2 matrix)	2x2 matrix,quadrant,four quadrants,prioritization,positioning,axes,strategy	从中心向外延伸两条轴，展示四个区域并放置数据点，突出右上象限及其数据点。
+219	diagram	整理思路的图	逻辑树 (Logic tree (issue tree))	logic tree,issue tree,tree diagram,breakdown,mece,problem solving,branches	从左侧核心问题开始，向右按 1、2、4 逐层展开，用折线连接父子节点。
+220	diagram	整理思路的图	金字塔图 (Pyramid diagram)	pyramid,pyramid diagram,hierarchy,layers,levels,triangle,stack	自下而上堆叠四层，每层向下落到对应位置，深蓝色突出顶层。
+221	diagram	整理思路的图	思维导图 (Mind map)	mind map,brainstorm,ideas,radial,branches,central topic,mindmap	从中心主题向两侧展开，绘制六条弧形主干，细分支连接关键词节点。
+222	diagram	整理思路的图	流程图 (Flowchart)	flowchart,flow chart,process,decision,diamond,steps,procedure,yes no	依次展示起点、步骤、判断和终点，从判断节点画回路，圆点沿路径回退一次再到终点。
+223	diagram	整理思路的图	循环图 (Cycle diagram)	cycle,cycle diagram,loop,pdca,circular process,ring,iteration	把四个步骤沿圆环排列，逐个绘制箭头形成闭环，让蓝色高亮绕行一周。
+224	diagram	整理思路的图	鱼骨图 (Fishbone diagram)	fishbone,fishbone diagram,ishikawa,cause and effect,root cause,causes,quality	用水平主干指向右侧结果，从上下两侧接入斜线，细分支列出具体原因。
+225	diagram	展示数字的图表	散点图 (Scatter plot)	scatter plot,scatter chart,correlation,dots,trend line,xy chart,data	画出横纵坐标轴，从左到右依次出现蓝色散点，最后绘制虚线趋势。
+226	diagram	展示数字的图表	气泡图 (Bubble chart)	bubble chart,bubble,three variables,circle size,portfolio,xy chart,data	用横纵位置表示两个变量，依次放大五个半透明圆，用面积表示第三个变量。
+227	diagram	展示数字的图表	热力图 (Heatmap)	heatmap,heat map,matrix,color scale,table,density,calendar heatmap	排列 12 列 5 行单元格，从左上向右下依次数值着色，用蓝色深浅表示强弱。
+228	diagram	展示数字的图表	雷达图 (Radar chart)	radar chart,spider chart,web chart,polygon,compare,skills,balance	建立六轴网格，灰色多边形从中心展开，蓝色多边形略微过冲后停稳。
+229	diagram	展示数字的图表	仪表图 (Gauge chart)	gauge,gauge chart,speedometer,dial,kpi,progress,needle	绘制半圆仪表盘，指针越过目标后回摆，色带和读数同步停在 72%。
+230	diagram	展示数字的图表	组合图（柱形图＋折线图） (Combo chart (bar + line))	combo chart,combination chart,bar and line,dual axis,secondary axis,chart,data	按左轴生长六根柱子，沿右轴刻度绘制折线，用蓝色区分第二组指标。
+231	diagram	展示数字的图表	象形图（图标阵列） (Pictogram chart (icon array))	pictogram,pictograph,icon array,isotype,people icons,percentage,infographic	横排十个人形图标，前三个依次变蓝，数字同步增长至 30%。
+232	diagram	展示数字的图表	百分比堆积条形图 (100% stacked bar chart)	100% stacked bar,stacked bar chart,percentage bar,breakdown,composition,share,proportion	四根等长条从左向右填充，用虚线连接相邻分段边界，标出首段百分比。
+233	diagram	展示流程与全局的图	甘特图 (Gantt chart)	gantt,gantt chart,schedule,project plan,timeline bars,tasks,roadmap	横轴标日期，纵轴列任务，各任务条从对应日期开始，向右延伸表示工期。
+234	diagram	展示流程与全局的图	时间轴 (Timeline)	timeline,history,chronology,milestones,events,roadmap,time line	从左向右画一条时间线，经过节点时交替在上下方显示月份，最后一个节点用蓝色强调。
+235	diagram	展示流程与全局的图	漏斗图 (Funnel chart)	funnel,funnel chart,conversion,sales funnel,drop-off,stages,marketing	依次从中心展开四根横条，从上到下逐层缩短，用浅灰梯形连接相邻步骤。
+236	diagram	展示流程与全局的图	客户旅程地图 (Customer journey map)	customer journey map,journey map,user journey,customer experience,touchpoints,emotions,ux	横向排列五个阶段和行动卡片，绘制起伏的体验曲线，每个节点标记情绪。
+237	diagram	展示流程与全局的图	矩形树图 (Treemap)	treemap,tree map,part to whole,breakdown,rectangles,hierarchy,share	先显示整体虚线框，按从大到小放入七个矩形，矩形面积表示各项份额。
+238	diagram	展示流程与全局的图	泳道图 (Swimlane diagram)	swimlane,swimlane diagram,cross-functional flowchart,lanes,process,responsibilities,workflow	分出客户、销售、制作三条泳道，步骤框按责任人依次出现，跨泳道用折线箭头连接。
+239	diagram	展示流程与全局的图	V 形流程图 (Chevron process)	chevron,chevron process,process arrows,steps,phases,smartart,roadmap	五个箭头形步骤依次滑入，向右逐步加深蓝色，每一步下方补充短说明。
+240	diagram	展示流程与全局的图	同心圆图 (Concentric circle diagram)	concentric circles,tam sam som,market size,nested circles,onion diagram,target market,layers	从同一圆心依次展开三层圆，内圆完全包含在外圆中，从外向内标记 TAM、SAM、SOM。
+241	lp3	滚动与拖拽效果	滚动叙事 (Scrollytelling)	scrollytelling,scroll,sticky,storytelling,scroll-driven,pinned-graphic	左侧滚动分段文字，右侧固定天空插图，跟随章节从清晨切换到正午和夜晚。
+242	lp3	滚动与拖拽效果	滚动序列帧动画 (Image sequence on scroll)	image-sequence,scroll,frames,product,360,scrub,canvas	准备 36 帧商品旋转图，将滚动进度映射到帧号，反向滚动时倒序播放。
+243	lp3	滚动与拖拽效果	滚动速度倾斜 (Velocity skew)	velocity,skew,scroll,gallery,gsap,speed	三列图片随页面上移，滚动越快，倾斜角越大，停止滚动时恢复竖直。
+244	lp3	滚动与拖拽效果	分屏反向滚动 (Multi-scroll (split scrolling))	multiscroll,split-scrolling,opposite,columns,scroll,fullpage	页面左右分栏，左边标题上移，右边图片下移，依次对齐三组标题与配图。
+245	lp3	滚动与拖拽效果	收缩式页眉 (Shrinking header)	header,shrink,navbar,scroll,sticky,pill,floating-nav	向下滚动时收窄白色页头，变成悬浮黑色圆角栏，购物车只留图标，向上滚动复原。
+246	lp3	滚动与拖拽效果	揭示式页脚 (Reveal footer)	footer,reveal,sticky-footer,curtain,scroll,parallax	把蓝色页脚固定在正文下方，滚到末尾让正文带阴影上移，露出的页脚内容也略微上滑。
+247	lp3	滚动与拖拽效果	封面流（Cover Flow） (Cover Flow)	cover-flow,carousel,3d,gallery,album,reflection,coverflow	让中央封面正对观众，两侧封面倾斜并部分重叠，切换时新封面转正，标题同步变化。
+248	lp3	滚动与拖拽效果	无限画布 (Infinite canvas)	infinite-canvas,drag,pan,grid,portfolio,explore	项目卡片铺成网格，拖动时整面网格同步位移，循环衔接边界，保持内容连续。
+249	lp3	指针交互	Dock 放大效果 (Dock magnification)	dock,magnification,macos,hover,menu,icons	横排七个图标，离指针越近，图标越大且越高，底座随之伸展并显示当前名称。
+250	lp3	指针交互	全息卡片 (Holographic card)	holographic,holo,foil,card,tilt,rainbow,hover	卡片朝指针方向倾斜，细斜纹和白色反光随指针移动，随角度改变箔面色彩。
+251	lp3	指针交互	图片拖尾 (Image trail)	image-trail,cursor,mouse-trail,portfolio,hover,gallery	记录指针经过的位置，沿轨迹依次放出不同照片，旧照片先缩小消失。
+252	lp3	指针交互	流体模拟 (Fluid simulation)	fluid,simulation,webgl,cursor,smoke,ink,interactive-background	从指针轨迹释放多层蓝色烟雾，让烟雾旋转扩散，随时间逐渐消散。
+253	lp3	指针交互	刮刮卡 (Scratch to reveal)	scratch-card,reveal,coupon,canvas,drag,gamification	用硬币沿折线擦除涂层，只在划过的位置显示奖品，结束后淡出剩余涂层并轻弹文字。
+254	lp3	指针交互	滑动卡片 (Swipe cards)	swipe,cards,tinder,drag,stack,mobile,gesture	拖动最上方卡片，按方向显示喜欢或跳过印章，卡片倾斜飞出，下张上移。
+255	lp3	指针交互	翻牌显示（Split-flap） (Split-flap display)	split-flap,solari,flip,departure-board,text,retro	将每个字符分成上下两半，依次翻过几个中间字符，停在新的城市和时间上。
+256	lp3	指针交互	FLIP 动画 (FLIP animation)	flip,layout-animation,filter,shuffle,grid,transition	先记录卡片筛选前后的位置，隐藏未选项，将其余项反向偏移至原位，播放到新位置以填补空隙。
+257	lp3	背景与质感	液态玻璃 (Liquid glass)	liquid-glass,glass,refraction,lens,navbar,apple	让圆角玻璃条滑过文字，边缘处的底图放大和弯曲更明显，在上边缘保留白色高光。
+258	lp3	背景与质感	长虹玻璃效果 (Fluted glass)	fluted-glass,reeded-glass,ribbed,glass,distortion,background	将玻璃面板划分为竖向棱条，每条单独压缩背后的图形，让面板缓慢左右漂移。
+259	lp3	背景与质感	液态金属 (Liquid metal)	liquid-metal,chrome,metallic,shader,reflection,typography	将反射限制在文字和球体内部，让黑蓝白三色反光连续流动，表面叠加波纹起伏。
+260	lp3	背景与质感	焦散 (Caustics)	caustics,water,shader,webgl,pool,light,background	铺设蓝色渐变水底，让网状亮线随水波闪动，浮标和阴影轻轻起伏。
+261	lp3	背景与质感	树影光斑 (Dappled light)	dappled-light,leaf-shadow,komorebi,sunlight,shadow-overlay,background	在浅色墙面投下斜向窗光，叠加虚化的树叶影子，叶影缓慢摇摆，前景保持稳定。
+262	lp3	背景与质感	等高线纹理 (Topographic contour lines)	topographic,contour-lines,terrain,pattern,background,map	用多圈蓝色曲线描绘地形，让山丘位置缓慢漂移，等高线随之变形，标题固定。
+263	lp3	背景与质感	半色调 (Halftone)	halftone,dots,print,screen,retro,pop-art	用蓝色网点铺出太阳和海浪，通过圆点大小表现明暗，动态改变点径模拟波浪运动。
+264	lp3	背景与质感	CRT 显像管效果 (CRT effect)	crt,scanlines,retro,vhs,arcade,chromatic-aberration	在深色圆角屏幕上显示发光文字，叠加水平扫描线和细竖纹，亮带向下滚动并压暗四角。

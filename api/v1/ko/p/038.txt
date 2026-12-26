@@ -1,0 +1,12 @@
+Motion Prompt #038의 「스피드 램프」(Speed ramp) 효과를 내 프로젝트에 적용해 주세요.
+효과: 한 컷 안에서 재생 속도를 부드럽게 변화시키는 기법
+구현 단계:
+- 한 컷을 빠른 재생 속도로 시작
+- 속도를 곡선으로 부드럽게 낮춰 슬로 모션으로 전환
+- 왼쪽 하단 속도 그래프로 실시간 배속 변화를 표시
+활용 장면: 도입부는 빠르게 넘기고 동작의 핵심 순간만 임팩트 있게 느리게 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#038
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/038.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

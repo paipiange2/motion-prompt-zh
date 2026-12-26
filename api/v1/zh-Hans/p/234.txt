@@ -1,0 +1,12 @@
+请参考 Motion Prompt #234，为我的项目制作「时间轴」（Timeline）。
+效果：在一条线上按时间顺序排列事件
+参考示例的实现步骤：
+- 从左向右画一条时间线
+- 经过节点时交替在上下方显示月份
+- 最后一个节点用蓝色强调
+适用场景：阶段进展、重要事件。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#234
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/234.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

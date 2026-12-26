@@ -1,0 +1,12 @@
+Motion Prompt #208의 「라인 아트」(Line art) 효과를 내 프로젝트에 적용해 주세요.
+효과: 채색 없이 한 가지 색의 선만으로 세밀하게 그린 그림
+구현 단계:
+- 미색 종이 위에 진한 남색 단색 선으로만 그린다
+- 기와, 나뭇잎, 풀잎 같은 세부 요소까지 선으로 꼼꼼히 묘사한다
+- 면 채색 없이 선의 굵기와 밀도로 명암을 표현한다
+활용 장면: 컬러링북, 도감, 선의 아름다움을 살리는 패키지나 건축 스케치.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#208
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/208.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

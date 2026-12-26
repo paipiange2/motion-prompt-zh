@@ -1,0 +1,12 @@
+Motion Prompt #134의 「리피터」(Repeater) 효과를 내 프로젝트에 적용해 주세요.
+효과: 하나의 도형을 복제해 규칙적으로 배열하고 회전시키는 효과
+구현 단계:
+- 단일 도형을 중심 기준 원형으로 여러 개 복제
+- 복제본을 바깥 방향으로 배치하고 전체를 일정 속도로 회전
+- 각 복제본에 시차를 둔 크기 맥동을 더해 물결 패턴 완성
+활용 장면: 로딩 애니메이션, 배경 패턴, 꽃이나 빛살처럼 반복 도형으로 장식을 만들 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#134
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/134.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

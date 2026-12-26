@@ -1,0 +1,12 @@
+请参考 Motion Prompt #165，为我的项目制作「动态形状分隔线」（Animated shape divider）。
+效果：持续摆动的波浪形区块分隔线
+参考示例的实现步骤：
+- 在两个色块间放两层波浪
+- 让波形缓慢摆动
+- 错开两层的起伏节奏
+适用场景：柔化页面分区。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#165
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/165.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #264，为我的项目制作「CRT 显像管效果」（CRT effect）。
+效果：用扫描线和光晕做出老式显像管的感觉
+参考示例的实现步骤：
+- 在深色圆角屏幕上显示发光文字
+- 叠加水平扫描线和细竖纹
+- 亮带向下滚动并压暗四角
+适用场景：复古电视、街机画面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#264
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/264.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

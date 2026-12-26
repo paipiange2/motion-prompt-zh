@@ -1,0 +1,29 @@
+// Motion Prompt #028 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#028
+//
+// 줌 인 / Zoom in
+// 팩: camera (카메라 워크와 전환) · element 04 · 카테고리: 카메라 움직임
+// 효과: 카메라는 멈춘 채 렌즈 배율로 화면을 확대하는 기법
+// 효과 단계:
+//   - 카메라 위치를 완전히 고정
+//   - 렌즈 초점 거리를 점차 길게 확대
+//   - 화면의 모든 요소가 동일한 비율로 확대
+// 원본 기술 파라미터 (영어):
+//   - Camera: position and direction fixed (height 1.5 m); only the focal length changes, 330 px → 1200 px (shown as 24mm → 87mm, about 3.6×)
+//   - Exponential interpolation: f = 330 × (8/2.2)^p, where p is a cubic ease-in-out from 0.5 s to 3.4 s (2.9 s)
+//   - Subject: a person stands still 8 m ahead; the final size matches 03 Dolly in (about 3.6×)
+//   - No parallax: the foreground post and rock, the person, buildings and mountains all scale by the same ratio (overlaps do not change)
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - Top-right readout shows the focal length in mm (24mm → 87mm)
+// 활용 장면: 카메라 이동 없이 특정 지점에 시선을 모으거나 관찰자적인 느낌을 줄 때
+// 태그: zoom, zoom in, focal length, lens, magnify, telephoto, camera move
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#028
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 04
+// 04 ズームイン: 位置は固定・焦点距離だけ伸びる（全体が同じ比率で拡大）
+CELLS[3] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ f: F0 * Math.pow(8 / 2.2, p) }), { person: { z: 8 }, fg: [[-1.5, 3.6], [1.6, 4.8, 'rock']] }),
+  p => mm(F0 * Math.pow(8 / 2.2, p))));

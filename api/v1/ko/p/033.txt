@@ -1,0 +1,12 @@
+Motion Prompt #033의 「랙 포커스」(Rack focus) 효과를 내 프로젝트에 적용해 주세요.
+효과: 가까운 물체와 먼 물체 사이로 초점을 부드럽게 옮기는 기법
+구현 단계:
+- 카메라 구도를 움직이지 않고 고정
+- 전경의 꽃에서 배경 인물로 초점 거리를 이동
+- 전경이 서서히 흐려지고 뒤쪽 인물이 선명해짐
+활용 장면: 컷 전환 없이 관객의 시선을 전경에서 배경으로(또는 반대로) 자연스럽게 유도할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#033
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/033.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

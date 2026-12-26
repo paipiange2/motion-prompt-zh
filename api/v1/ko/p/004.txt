@@ -1,0 +1,12 @@
+Motion Prompt #004의 「라인 드로우」(Line draw) 효과를 내 프로젝트에 적용해 주세요.
+효과: 선을 직접 그려 나가듯 경로를 따라 점차 길어지는 효과
+구현 단계:
+- 시작점에서 경로를 따라 선을 점차 그림
+- 화살표가 선의 끝부분을 따라 이동
+- 시작점에서 뒤따라오며 선을 지워 나감
+활용 장면: 차트, 이동 경로, 밑줄, 손그림 원처럼 선 자체가 주인공일 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#004
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/004.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

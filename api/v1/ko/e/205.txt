@@ -1,0 +1,26 @@
+// Motion Prompt #205 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#205
+//
+// 리소그래프 / Risograph print
+// 팩: artstyle (이미지 생성용 화풍) · element 13 · 카테고리: 그래픽 스타일
+// 효과: 두세 가지 잉크가 살짝 어긋나 겹쳐 찍힌 공판 인쇄 스타일
+// 효과 단계:
+//   - 노란색과 청록색 등 2~3가지 한정된 잉크 색만 사용한다
+//   - 인쇄 레이어를 의도적으로 미세하게 어긋나게 겹친다
+//   - 거친 잉크 입자와 종이 질감을 그대로 드러낸다
+// 원본 기술 파라미터 (영어):
+//   - Medium: stencil printing with two or three inks (Risograph)
+//   - Look: misregistration between layers, ink grain and paper texture stand out; the sample uses yellow and teal
+//   - Note: two colors blended smoothly look like a duotone (#116); keep the offset and grain
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 활용 장면: 독립 출판물(진), 전시 전단지, 인디 감성 포스터.
+// 태그: risograph, riso, print, misregistration, grain, zine
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#205
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 13
+// リソグラフ: 2〜3色のインクがずれて重なる
+CELLS[12] = (k, w, h, u) => gafu(k, w, h, u, '13');

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #017，为我的项目制作「遮罩转场」（Mask transition）。
+效果：扩大的形状内部显现下一场景
+参考示例的实现步骤：
+- 在当前画面上开一个形状窗口
+- 窗口内显示下一幕
+- 放大圆形或星形直至铺满
+适用场景：突出下一幕的中心主体。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#017
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/017.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

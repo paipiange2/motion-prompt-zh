@@ -1,0 +1,12 @@
+Motion Prompt #214의 「자수」(Embroidery) 효과를 내 프로젝트에 적용해 주세요.
+효과: 천 위에 색실로 한 땀 한 땀 수놓은 그림 스타일
+구현 단계:
+- 직물 바탕 위에 색실로 형태와 면을 채워 수놓는다
+- 사물의 결을 따라 바늘땀 방향을 자연스럽게 바꾼다
+- 천의 직조 무늬와 실의 도톰한 입체감을 살린다
+활용 장면: 따뜻한 수공예 감성의 굿즈, 패키지, 계절 인사 카드.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#214
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/214.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

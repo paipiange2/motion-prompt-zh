@@ -1,0 +1,12 @@
+Motion Prompt #096의 「플로팅 애니메이션」(Floating animation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 요소가 공중에 떠 있는 듯 위아래로 잔잔하게 흔들리는 효과
+구현 단계:
+- 스마트폰, 하트 배지, 평점 칩을 각각 상하로 부드럽게 부유
+- 요소마다 위상과 주기를 달리해 자연스럽게 엇박자 구성
+- 스마트폰 높이에 연동해 하단 그림자 크기를 함께 변화
+활용 장면: 제품 이미지, 앱 목업, 장식용 아이콘에 과하지 않은 생동감을 더할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#096
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/096.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

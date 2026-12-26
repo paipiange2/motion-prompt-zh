@@ -1,0 +1,12 @@
+请参考 Motion Prompt #251，为我的项目制作「图片拖尾」（Image trail）。
+效果：光标经过的地方排出一串照片
+参考示例的实现步骤：
+- 记录指针经过的位置
+- 沿轨迹依次放出不同照片
+- 旧照片先缩小消失
+适用场景：交互式作品预览。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#251
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/251.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

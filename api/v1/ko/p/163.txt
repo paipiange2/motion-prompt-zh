@@ -1,0 +1,12 @@
+Motion Prompt #163의 「이미지 핫스팟」(Hotspots) 효과를 내 프로젝트에 적용해 주세요.
+효과: 이미지 위 맥동하는 점을 누르면 해당 부위 설명이 열리는 기능
+구현 단계:
+- 제품 주요 부위에 파동이 퍼지는 원형 핫스팟 핀 배치
+- 핀 클릭 시 해당 부위를 가리키는 설명 툴팁을 위로 부드럽게 표시
+- 다른 핀을 클릭하면 기존 툴팁을 닫고 새 위치의 툴팁으로 교체
+활용 장면: 제품 상세, 평면도, 지도처럼 한 장의 이미지에서 부위별 특징을 설명할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#163
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/163.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

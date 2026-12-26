@@ -1,0 +1,12 @@
+请参考 Motion Prompt #006，为我的项目制作「打字机效果」（Typewriter）。
+效果：文字像打字一样逐字出现
+参考示例的实现步骤：
+- 输入框内逐字显示
+- 光标紧跟最后一个字
+- 输入完成后点亮并按下发送键
+适用场景：聊天、搜索演示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#006
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/006.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

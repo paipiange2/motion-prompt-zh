@@ -1,0 +1,12 @@
+Motion Prompt #147의 「스태킹 카드」(Stacking cards) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤할 때마다 카드가 차례로 겹쳐 쌓이는 연출
+구현 단계:
+- 스크롤에 맞춰 다음 카드가 아래에서 위로 올라오도록 구성
+- 각 카드를 12px 간격으로 sticky 고정해 순서대로 겹치게 배치
+- 위에 새 카드가 겹칠수록 아래 카드는 소폭 축소하고 어둡게 처리
+활용 장면: 진행 단계, 핵심 기능, 요금제처럼 한 장씩 순서대로 집중해서 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#147
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/147.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

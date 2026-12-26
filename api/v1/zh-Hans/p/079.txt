@@ -1,0 +1,12 @@
+请参考 Motion Prompt #079，为我的项目制作「滚动进度条」（Scroll progress bar）。
+效果：顶部条显示阅读进度
+参考示例的实现步骤：
+- 在页面顶部放一条细线
+- 阅读时从左向右延长
+- 到达文末时刚好铺满
+适用场景：长文章阅读进度。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#079
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/079.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

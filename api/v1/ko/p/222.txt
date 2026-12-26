@@ -1,0 +1,12 @@
+Motion Prompt #222의 「플로우차트 (순서도)」(Flowchart) 효과를 내 프로젝트에 적용해 주세요.
+효과: 마름모 조건 분기를 따라 단계별로 진행하는 도표
+구현 단계:
+- 시작, 처리 단계, 마름모 판단, 종료 노드를 가로 한 줄로 배치한다
+- 판단 노드에서 이전 단계로 되돌아가는 회귀 화살표를 추가한다
+- 진행 마커 점이 회귀 경로를 한 번 거친 뒤 최종 종료까지 이동하게 한다
+활용 장면: 조건 분기가 포함된 업무 절차나 알고리즘을 단계별로 설명할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#222
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/222.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

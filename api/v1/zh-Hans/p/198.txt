@@ -1,0 +1,12 @@
+请参考 Motion Prompt #198，为我的项目制作「彩色铅笔画」（Colored pencil drawing）。
+效果：细笔触层层叠加，可见纸纹
+参考示例的实现步骤：
+- 用细密彩铅笔触描绘
+- 多层叠色形成明暗
+- 露出白纸纹理
+适用场景：儿童绘本、手绘记录。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#198
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/198.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

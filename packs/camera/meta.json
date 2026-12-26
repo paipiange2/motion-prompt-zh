@@ -1,0 +1,1909 @@
+{
+  "pack": "camera",
+  "order": 2,
+  "title": {
+    "ja": "カメラワークと切り替え",
+    "en": "Camera moves & transitions",
+    "zh-Hant": "運鏡與轉場",
+    "es": "Movimientos de cámara y transiciones",
+    "zh-Hans": "运镜与转场",
+    "ko": "카메라 워크와 전환"
+  },
+  "categories": [
+    {
+      "slug": "camera-movement",
+      "ja": "カメラの動き",
+      "en": "Camera Movement",
+      "zh-Hant": "鏡頭運動",
+      "es": "Movimientos de cámara",
+      "zh-Hans": "镜头运动",
+      "ko": "카메라 움직임"
+    },
+    {
+      "slug": "shooting-style-time",
+      "ja": "撮り方・時間の演出",
+      "en": "Shooting Style & Time",
+      "zh-Hant": "拍攝手法與時間效果",
+      "es": "Estilo de toma y tiempo",
+      "zh-Hans": "拍摄方式与时间效果",
+      "ko": "촬영 기법 및 시간 연출"
+    },
+    {
+      "slug": "transitions",
+      "ja": "切り替え（トランジション）",
+      "en": "Transitions",
+      "zh-Hant": "轉場",
+      "es": "Transiciones",
+      "zh-Hans": "转场",
+      "ko": "전환 (트랜지션)"
+    }
+  ],
+  "elements": [
+    {
+      "no": "01",
+      "slug": "pan",
+      "category": "camera-movement",
+      "name": {
+        "ja": "パン",
+        "en": "Pan",
+        "zh-Hant": "橫搖",
+        "es": "Paneo (pan)",
+        "zh-Hans": "水平摇镜头",
+        "ko": "팬"
+      },
+      "meaning": {
+        "ja": "カメラを横に振る",
+        "en": "Pivot the camera left or right",
+        "zh-Hant": "攝影機原地左右轉動",
+        "es": "Girar la cámara a la izquierda o a la derecha",
+        "zh-Hans": "机位固定，向左或右转动镜头",
+        "ko": "카메라 위치는 고정한 채 좌우로 회전하는 움직임"
+      },
+      "ask": {
+        "ja": "カメラの位置は固定で、街並みを左から右へゆっくりパン。5秒かけて。",
+        "en": "Slow pan from left to right across the skyline, camera fixed in place, over 5 seconds.",
+        "zh-Hant": "攝影機位置固定，由左往右慢慢橫搖，掃過整片街景，整段花 5 秒。",
+        "es": "Paneo lento de izquierda a derecha por el horizonte de la ciudad, con la cámara fija, en 5 segundos.",
+        "zh-Hans": "固定机位，用 5 s 从左向右缓慢摇摄城市天际线。",
+        "ko": "카메라 위치는 고정하고 5초 동안 도시 스카이라인을 왼쪽에서 오른쪽으로 천천히 팬해 줘."
+      },
+      "summary": {
+        "ja": "カメラの位置は変えず、首を左から右へ振る。回転なので手前も奥も同じ量だけ横に流れる。",
+        "en": "The camera stays in place and pivots from left to right; because it is a rotation, near and far layers slide sideways by the same amount.",
+        "zh-Hans": "固定机位和焦距，镜头由左向右水平转动，远近景物一起横向滑过。",
+        "ko": "카메라가 제자리에서 왼쪽에서 오른쪽으로 회전하며, 원경과 근경이 같은 비율로 옆으로 흐른다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置固定（高さ1.5m）、ヨーだけ -0.32rad → +0.32rad（-18° → +18°、計約37°）",
+          "時間: 0.5秒から3.4秒まで2.9秒かけて回す。イージングは3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物（身長約1.8m）は正面8m先で動かない。画面上では右から左へ流れる",
+          "視差なし: 山・建物・木・人物が同じ角度ぶん動く（焦点距離330px、539×208のカード）",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）",
+          "右上に角度を整数の度で表示（-18° → +18°）"
+        ],
+        "en": [
+          "Camera: position fixed (height 1.5 m); yaw only, -0.32 rad → +0.32 rad (-18° → +18°, about 37° in total)",
+          "Timing: rotate from 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: a person (about 1.8 m tall) stands still 8 m ahead and slides right-to-left in frame",
+          "No parallax: mountains, buildings, trees and the person all shift by the same angle (focal length 330 px on a 539×208 card)",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+          "Top-right readout shows the angle in whole degrees (-18° → +18°)"
+        ],
+        "zh-Hans": [
+          "固定机位和焦距",
+          "镜头由左向右水平转动",
+          "远近景物一起横向滑过"
+        ],
+        "ko": [
+          "카메라 위치와 초점 거리를 고정",
+          "렌즈를 왼쪽에서 오른쪽으로 수평 회전",
+          "가까운 풍경과 먼 풍경이 함께 옆으로 이동"
+        ]
+      },
+      "use": {
+        "ja": "横に広い場所を見せるとき、または視線を左右の別の対象へ移すとき。",
+        "en": "To reveal a wide location or to shift attention from one side of the scene to the other.",
+        "zh-Hans": "展示横向环境。",
+        "ko": "넓은 공간을 훑어 보여 주거나 시선을 한쪽에서 다른 쪽으로 옮길 때"
+      },
+      "tags": [
+        "pan",
+        "panning",
+        "yaw",
+        "rotate",
+        "horizontal",
+        "camera move",
+        "reveal"
+      ]
+    },
+    {
+      "no": "02",
+      "slug": "tilt",
+      "category": "camera-movement",
+      "name": {
+        "ja": "ティルト",
+        "en": "Tilt",
+        "zh-Hant": "直搖",
+        "es": "Tilt",
+        "zh-Hans": "垂直摇镜头",
+        "ko": "틸트"
+      },
+      "meaning": {
+        "ja": "カメラを縦に振る",
+        "en": "Pivot the camera up or down",
+        "zh-Hant": "攝影機原地上下轉動",
+        "es": "Girar la cámara hacia arriba o hacia abajo",
+        "zh-Hans": "机位固定，向上或下转动镜头",
+        "ko": "카메라 위치는 고정한 채 위아래로 각도를 움직이는 기법"
+      },
+      "ask": {
+        "ja": "人物の足元から塔の先まで、ゆっくりティルトアップ。",
+        "en": "Slow tilt up from the person's feet to the top of the tower.",
+        "zh-Hant": "攝影機原地不動，從人物的腳部慢慢往上直搖，一路搖到塔頂。",
+        "es": "Tilt lento hacia arriba, de los pies de la persona hasta la punta de la torre.",
+        "zh-Hans": "从人物脚边缓慢向上摇镜头，直到塔顶。",
+        "ko": "인물의 발끝에서 시작해 탑 꼭대기까지 천천히 위로 틸트해 줘."
+      },
+      "summary": {
+        "ja": "カメラの位置は変えず、首を下から上へ振る。足元の人物から塔の先端まで見上げていく。",
+        "en": "The camera stays in place and pivots upward, from a person at ground level up to the top of a tower.",
+        "zh-Hans": "固定机位，从地面人物向上仰拍，视线最后落在塔顶。",
+        "ko": "카메라가 제자리에서 땅에 선 인물부터 탑 꼭대기까지 위로 시선을 올린다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置固定（高さ1.4m）、ピッチだけ -0.06rad → +0.36rad（-3° → +21°、計約24°）",
+          "時間: 0.5秒から3.4秒まで2.9秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は7m先で動かない。その奥26mに高さ9.5mの塔（先端のアンテナは11.8mまで）",
+          "画面上は全体が上から下へ流れ、人物は下へ切れていき、塔の上部と先端のアンテナが入ってくる",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）",
+          "右上に角度を整数の度で表示（-3° → +21°）"
+        ],
+        "en": [
+          "Camera: position fixed (height 1.4 m); pitch only, -0.06 rad → +0.36 rad (-3° → +21°, about 24° in total)",
+          "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: a person stands still 7 m ahead; a 9.5 m tower (antenna tip at 11.8 m) stands 26 m away behind",
+          "On screen everything slides downward: the person leaves at the bottom while the tower top and its antenna enter",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+          "Top-right readout shows the angle in whole degrees (-3° → +21°)"
+        ],
+        "zh-Hans": [
+          "固定机位",
+          "从地面人物向上仰拍",
+          "视线最后落在塔顶"
+        ],
+        "ko": [
+          "카메라 위치를 제자리에 고정",
+          "지면에 선 인물에서 위쪽으로 카메라 각도를 상승",
+          "시선이 탑 꼭대기에 닿도록 마무리"
+        ]
+      },
+      "use": {
+        "ja": "建物や人物の高さ・大きさを見せるとき。",
+        "en": "To show the height or scale of a building or a person.",
+        "zh-Hans": "高楼、人物出场。",
+        "ko": "고층 건물이나 인물의 높이감과 웅장한 스케일을 보여 줄 때"
+      },
+      "tags": [
+        "tilt",
+        "tilt up",
+        "pitch",
+        "vertical",
+        "look up",
+        "camera move"
+      ]
+    },
+    {
+      "no": "03",
+      "slug": "dolly-in",
+      "category": "camera-movement",
+      "name": {
+        "ja": "ドリーイン",
+        "en": "Dolly in",
+        "zh-Hant": "Dolly in",
+        "es": "Dolly in",
+        "zh-Hans": "推镜头",
+        "ko": "돌리 인"
+      },
+      "meaning": {
+        "ja": "カメラごと被写体に近づく",
+        "en": "Move the camera toward the subject",
+        "zh-Hant": "攝影機本身朝被攝體前進",
+        "es": "Acercar la cámara al sujeto",
+        "zh-Hans": "相机整体向主体靠近",
+        "ko": "카메라 자체를 피사체 쪽으로 물리적으로 가까이 이동시키는 기법"
+      },
+      "ask": {
+        "ja": "人物の顔へゆっくりドリーイン。ズームではなく、カメラごと近づく。",
+        "en": "Slow dolly in toward her face; move the camera, do not zoom.",
+        "zh-Hant": "用 Dolly in 讓攝影機慢慢朝她的臉前進。要實際移動攝影機，不要用變焦。",
+        "es": "Dolly in lento hacia su cara; que se mueva la cámara, sin zoom.",
+        "zh-Hans": "缓慢推镜头靠近她的脸，移动相机，不要变焦。",
+        "ko": "줌하지 말고 카메라를 직접 움직여서 그녀의 얼굴 쪽으로 천천히 돌리 인 해 줘."
+      },
+      "summary": {
+        "ja": "カメラそのものが被写体へ前進する。手前の物ほど大きく速く流れ、奥の山はほとんど変わらない。",
+        "en": "The camera itself moves toward the subject; near objects grow and pass quickly while the distant mountains barely change.",
+        "zh-Hans": "保持焦距不变，让相机向主体推进，近景迅速放大，远山变化很小。",
+        "ko": "카메라가 직접 앞으로 다가가며 가까운 물체는 빠르게 커지고 멀리 있는 산은 거의 변하지 않는다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 前（奥行き方向）へ 0m → 5.8m 進む。高さ1.5m、向きと焦点距離（330px＝24mm表示）は固定",
+          "時間: 0.5秒から3.4秒まで2.9秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は8m先で動かない。距離が8m → 2.2mになり、画面上の大きさは約3.6倍",
+          "視差あり: 手前の杭（左1.5m・奥3.6m）と岩（右1.6m・奥4.8m）は途中で画面外へ抜ける。120m以上先の山はほぼ同じ大きさ",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）",
+          "右上の表示は 24mm のまま変わらない（04 ズームインとの違い）"
+        ],
+        "en": [
+          "Camera: moves forward (in depth) 0 m → 5.8 m; height 1.5 m, direction and focal length (330 px, shown as 24mm) fixed",
+          "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: a person stands still 8 m ahead; distance goes 8 m → 2.2 m, so they appear about 3.6× larger",
+          "Parallax: a foreground post (1.5 m left, 3.6 m deep) and a rock (1.6 m right, 4.8 m deep) pass out of frame; mountains 120 m+ away stay almost the same size",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+          "The top-right readout stays at 24mm (the difference from 04 Zoom in)"
+        ],
+        "zh-Hans": [
+          "保持焦距不变",
+          "让相机向主体推进",
+          "近景迅速放大，远山变化很小"
+        ],
+        "ko": [
+          "렌즈 초점 거리를 일정하게 유지",
+          "카메라 본체를 피사체 방향으로 전진",
+          "근경은 빠르게 커지고 원경의 산은 미세하게만 변화"
+        ]
+      },
+      "use": {
+        "ja": "人物の感情や一点へ、空間の奥行きを感じさせながら寄るとき。",
+        "en": "To move in on a person or detail while keeping a sense of depth.",
+        "zh-Hans": "靠近人物、增强纵深。",
+        "ko": "깊이감을 살리면서 인물이나 디테일에 몰입감 있게 다가갈 때"
+      },
+      "tags": [
+        "dolly",
+        "dolly in",
+        "push in",
+        "track in",
+        "move forward",
+        "parallax",
+        "camera move"
+      ]
+    },
+    {
+      "no": "04",
+      "slug": "zoom-in",
+      "category": "camera-movement",
+      "name": {
+        "ja": "ズームイン",
+        "en": "Zoom in",
+        "zh-Hant": "Zoom in",
+        "es": "Zoom in",
+        "zh-Hans": "变焦推近",
+        "ko": "줌 인"
+      },
+      "meaning": {
+        "ja": "レンズで寄る（位置は動かない）",
+        "en": "Magnify with the lens (camera stays put)",
+        "zh-Hant": "攝影機不動，只用鏡頭放大",
+        "es": "Acercar con el lente (la cámara no se mueve)",
+        "zh-Hans": "相机不动，通过镜头变焦放大",
+        "ko": "카메라는 멈춘 채 렌즈 배율로 화면을 확대하는 기법"
+      },
+      "ask": {
+        "ja": "カメラは動かさず、窓辺の人物へ3秒でズームイン。",
+        "en": "The camera stays still; zoom in on the person at the window over 3 seconds.",
+        "zh-Hant": "攝影機不動，用 3 秒對窗邊的人物做 Zoom in。",
+        "es": "La cámara queda quieta; zoom in a la persona en la ventana durante 3 segundos.",
+        "zh-Hans": "相机保持不动，用 3 s 变焦推近窗边的人物。",
+        "ko": "카메라는 움직이지 말고 3초 동안 창가의 인물을 향해 줌 인 해 줘."
+      },
+      "summary": {
+        "ja": "カメラの位置は動かさず、レンズの焦点距離だけを伸ばす。画面全体が同じ比率で拡大する。",
+        "en": "The camera does not move; only the focal length gets longer, so the whole picture enlarges by the same ratio.",
+        "zh-Hans": "锁定机位，逐渐增大镜头焦距，画面各部分等比例放大。",
+        "ko": "카메라는 고정된 채 초점 거리만 길어져 화면 전체가 동일한 비율로 확대된다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置・向きは固定（高さ1.5m）。焦点距離だけ 330px → 1200px（24mm → 87mm表示、約3.6倍）",
+          "倍率は指数補間: f = 330 × (8/2.2)^p。p は 0.5秒〜3.4秒（2.9秒）の3次イーズインアウト",
+          "被写体: 人物は8m先で動かない。最終の大きさは 03 ドリーインと同じ約3.6倍",
+          "視差なし: 手前の杭・岩、人物、建物、山がすべて同じ比率で大きくなる（重なり方が変わらない）",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）",
+          "右上に焦点距離を mm で表示（24mm → 87mm）"
+        ],
+        "en": [
+          "Camera: position and direction fixed (height 1.5 m); only the focal length changes, 330 px → 1200 px (shown as 24mm → 87mm, about 3.6×)",
+          "Exponential interpolation: f = 330 × (8/2.2)^p, where p is a cubic ease-in-out from 0.5 s to 3.4 s (2.9 s)",
+          "Subject: a person stands still 8 m ahead; the final size matches 03 Dolly in (about 3.6×)",
+          "No parallax: the foreground post and rock, the person, buildings and mountains all scale by the same ratio (overlaps do not change)",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+          "Top-right readout shows the focal length in mm (24mm → 87mm)"
+        ],
+        "zh-Hans": [
+          "锁定机位",
+          "逐渐增大镜头焦距",
+          "画面各部分等比例放大"
+        ],
+        "ko": [
+          "카메라 위치를 완전히 고정",
+          "렌즈 초점 거리를 점차 길게 확대",
+          "화면의 모든 요소가 동일한 비율로 확대"
+        ]
+      },
+      "use": {
+        "ja": "その場から動かずに一点へ注目を集めるとき。ドリーインより平面的で観察する印象になる。",
+        "en": "To direct attention to one point without moving the camera; it looks flatter and more observational than a dolly in.",
+        "zh-Hans": "突出远处细节。",
+        "ko": "카메라 이동 없이 특정 지점에 시선을 모으거나 관찰자적인 느낌을 줄 때"
+      },
+      "tags": [
+        "zoom",
+        "zoom in",
+        "focal length",
+        "lens",
+        "magnify",
+        "telephoto",
+        "camera move"
+      ]
+    },
+    {
+      "no": "05",
+      "slug": "tracking-shot",
+      "category": "camera-movement",
+      "name": {
+        "ja": "トラッキング",
+        "en": "Tracking shot",
+        "zh-Hant": "跟拍",
+        "es": "Travelling (tracking shot)",
+        "zh-Hans": "跟拍",
+        "ko": "트래킹 샷"
+      },
+      "meaning": {
+        "ja": "被写体と並んで動く",
+        "en": "Move along with the subject",
+        "zh-Hant": "攝影機跟著被攝體一起移動",
+        "es": "Moverse junto con el sujeto",
+        "zh-Hans": "相机随主体一起移动",
+        "ko": "움직이는 피사체와 함께 카메라도 나란히 이동하며 촬영하는 기법"
+      },
+      "ask": {
+        "ja": "歩く人物を真横からトラッキング。同じ速さで並んで動く。",
+        "en": "Tracking shot from the side, moving along with the walking person at the same speed.",
+        "zh-Hant": "攝影機從正側面跟拍走路的人物，以相同速度與他並排移動。",
+        "es": "Travelling lateral, moviéndose junto a la persona que camina a su misma velocidad.",
+        "zh-Hans": "从正侧方跟拍行走的人物，相机与人物同速移动。",
+        "ko": "걷고 있는 인물의 옆모습을 같은 속도로 따라가며 트래킹 샷으로 찍어 줘."
+      },
+      "summary": {
+        "ja": "歩く人物と同じ速さでカメラが真横に並走する。人物は画面中央のまま、手前の杭ほど速く後ろへ流れる。",
+        "en": "The camera moves sideways at the same speed as a walking person; the person stays centred while nearer posts sweep past faster.",
+        "zh-Hans": "相机与行走的人同速横移，让人物保持在画面中央，近处立柱更快掠过。",
+        "ko": "카메라가 걷는 인물과 같은 속도로 옆으로 이동해 인물은 중앙에 머물고 가까운 기둥이 빠르게 스쳐 지나간다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 右へ等速 1.7m/s で横移動（x = -4.0m → +4.0m、4.7秒）。高さ1.3m、向きは正面のまま。イージングなし",
+          "被写体: 人物はカメラと同じ x を歩く（奥7.5m）。画面中央から動かない。脚と腕は sin(u×7)×0.42rad で振る",
+          "視差: 奥4mに1.6m間隔で並ぶ杭が最も速く左へ流れ、木、建物（48m先）の順に遅くなり、山はほぼ動かない",
+          "右上に「→ 1.7m/s」を表示",
+          "くり返し: 4.7秒ごとに開始位置へ戻る（杭と地面の格子は継ぎ目が合うが、背景の建物と木は位置が飛ぶ）"
+        ],
+        "en": [
+          "Camera: moves right at a constant 1.7 m/s (x = -4.0 m → +4.0 m in 4.7 s); height 1.3 m, facing straight ahead; no easing",
+          "Subject: a person walks at the same x as the camera (7.5 m away) and stays in the centre of frame; legs and arms swing by sin(u×7)×0.42 rad",
+          "Parallax: posts every 1.6 m at 4 m depth sweep left fastest, then trees, then buildings (48 m away); mountains hardly move",
+          "Top-right readout shows \"→ 1.7m/s\"",
+          "Repeat: jumps back to the start every 4.7 s (posts and ground grid line up at the seam; background buildings and trees jump)"
+        ],
+        "zh-Hans": [
+          "相机与行走的人同速横移",
+          "让人物保持在画面中央",
+          "近处立柱更快掠过"
+        ],
+        "ko": [
+          "카메라를 걷는 인물과 동일한 속도로 수평 이동",
+          "인물을 프레임 중앙에 일정하게 유지",
+          "가까운 기둥과 전경이 배경보다 빠르게 지나감"
+        ]
+      },
+      "use": {
+        "ja": "歩く・走る人物に付いていき、移動している感じを保ったまま表情や動作を見せるとき。",
+        "en": "To follow a walking or running subject and keep the sense of movement while showing their action.",
+        "zh-Hans": "行走、运动跟随。",
+        "ko": "걷거나 달리는 피사체의 동작과 생동감 있는 이동감을 함께 담을 때"
+      },
+      "tags": [
+        "tracking",
+        "tracking shot",
+        "follow",
+        "truck",
+        "lateral",
+        "sideways",
+        "parallax",
+        "walk"
+      ]
+    },
+    {
+      "no": "06",
+      "slug": "orbit-arc-shot",
+      "category": "camera-movement",
+      "name": {
+        "ja": "オービット",
+        "en": "Orbit (Arc shot)",
+        "zh-Hant": "環繞運鏡",
+        "es": "Órbita (plano en arco)",
+        "zh-Hans": "环绕镜头",
+        "ko": "오빗 (아크 샷)"
+      },
+      "meaning": {
+        "ja": "被写体の周りを回り込む",
+        "en": "Circle around the subject",
+        "zh-Hant": "攝影機繞著被攝體轉",
+        "es": "Rodear al sujeto",
+        "zh-Hans": "相机绕主体移动",
+        "ko": "카메라가 피사체 주위를 원형 궤도로 돌며 촬영하는 기법"
+      },
+      "ask": {
+        "ja": "立っている人物の周りを半周オービット。人物は画面の中央のまま。",
+        "en": "Half orbit around the standing person, keeping them in the center of the frame.",
+        "zh-Hant": "用環繞運鏡讓攝影機繞著站立的人物走半圈，人物始終保持在畫面中央。",
+        "es": "Media órbita alrededor de la persona de pie, manteniéndola en el centro del cuadro.",
+        "zh-Hans": "用环绕镜头绕静立的人物拍摄半圈，始终保持人物居中。",
+        "ko": "서 있는 인물을 화면 가운데에 두고 주위를 반 바퀴 도는 오빗 샷으로 찍어 줘."
+      },
+      "summary": {
+        "ja": "被写体を中心に、カメラが円を描いて回り込む。人物は中央のまま、背景の木と建物が横に大きく流れる。",
+        "en": "The camera travels on a circle around the subject; the person stays centred while the trees and buildings behind sweep sideways.",
+        "zh-Hans": "围绕主体沿圆弧移动，镜头始终朝向主体，人物居中，背景从侧面掠过。",
+        "ko": "카메라가 피사체 둘레를 원호로 회전해 인물은 중앙에 고정되고 뒤쪽 배경이 옆으로 빠르게 돌아간다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 人物（正面9m先）を中心とする半径6mの円周上を -0.95rad → +0.95rad（-54° → +54°、計約109°）移動",
+          "向き: 常に中心を向く（ヨー = -角度）。高さ1.7m、ピッチ -0.07rad（約4°下向き）で固定",
+          "時間: 0.5秒から3.6秒まで3.1秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は動かない。顔の白い点が角度に応じて横へずれ、回り込みが分かる。足元に半径1.3mの点線の円",
+          "背景: 半径10mに12本の木を等間隔で並べ、回り込むと人物の後ろを横切る",
+          "戻り: 3.6〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード。右上に角度（-54° → +54°）"
+        ],
+        "en": [
+          "Camera: travels on a circle of radius 6 m centred on the person (9 m ahead), from -0.95 rad → +0.95 rad (-54° → +54°, about 109° in total)",
+          "Direction: always faces the centre (yaw = -angle); height 1.7 m, pitch fixed at -0.07 rad (about 4° down)",
+          "Timing: 0.5 s to 3.6 s (3.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: the person does not move; a white dot on the face shifts sideways with the angle; a dashed circle of radius 1.3 m marks the ground",
+          "Background: 12 trees evenly spaced on a 10 m radius cross behind the person as the camera moves round",
+          "Return: hold 3.6–4.2 s, then cross-fade back over the last 0.5 s; top-right readout shows the angle (-54° → +54°)"
+        ],
+        "zh-Hans": [
+          "围绕主体沿圆弧移动",
+          "镜头始终朝向主体",
+          "人物居中，背景从侧面掠过"
+        ],
+        "ko": [
+          "피사체를 중심으로 원호 궤도를 따라 카메라 이동",
+          "렌즈가 항상 피사체를 향하도록 유지",
+          "인물은 중앙에 두고 배경 나무와 건물이 옆으로 회전"
+        ]
+      },
+      "use": {
+        "ja": "人物や商品を立体的に見せたいとき、登場や決めの場面を強調するとき。",
+        "en": "To show a person or product in three dimensions, or to emphasise an entrance or a key moment.",
+        "zh-Hans": "人物、商品多角度展示。",
+        "ko": "인물이나 제품을 입체적으로 보여 주거나 결정적인 등장 장면을 강조할 때"
+      },
+      "tags": [
+        "orbit",
+        "arc shot",
+        "circle",
+        "360",
+        "rotate around",
+        "revolve",
+        "camera move"
+      ]
+    },
+    {
+      "no": "07",
+      "slug": "crane-up",
+      "category": "camera-movement",
+      "name": {
+        "ja": "クレーンアップ",
+        "en": "Crane up",
+        "zh-Hant": "升鏡",
+        "es": "Grúa ascendente (crane up)",
+        "zh-Hans": "升镜头",
+        "ko": "크레인 업"
+      },
+      "meaning": {
+        "ja": "カメラが上へ昇っていく",
+        "en": "Lift the camera up",
+        "zh-Hant": "攝影機往上升起",
+        "es": "Elevar la cámara",
+        "zh-Hans": "相机整体向上升起",
+        "ko": "카메라 자체를 높은 곳으로 들어 올리는 움직임"
+      },
+      "ask": {
+        "ja": "人物の目の高さから、街全体が見える高さまでクレーンアップ。",
+        "en": "Crane up from eye level until the whole town comes into view.",
+        "zh-Hant": "攝影機從人物的視線高度垂直往上升鏡，一路升到整個小鎮都入鏡為止。",
+        "es": "Grúa ascendente desde la altura de los ojos hasta que se vea todo el pueblo.",
+        "zh-Hans": "让相机从人物眼睛高度升起，直到看见整座城镇。",
+        "ko": "눈높이에서 시작해 마을 전체가 내려다보일 때까지 카메라를 크레인 업 해 줘."
+      },
+      "summary": {
+        "ja": "カメラが真上へ上昇しながら下を向き、人物を見下ろす構図になる。",
+        "en": "The camera rises while tilting down until it looks down on the person.",
+        "zh-Hans": "相机向上升起，同时向下调整俯仰角，由平视过渡到俯视。",
+        "ko": "카메라가 위로 올라가면서 동시에 아래로 틸트해 눈높이에서 부감 시점으로 전환된다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 高さ 1.4m → 9m へ上昇。同時に前へ 0m → 1.5m 進む",
+          "向き: 人物（8m先）を画面に収めるよう下へ振る。ピッチ = -0.86 × atan2(高さ-1.0, 8-前進量)。約 -2.5° → -44°",
+          "時間: 0.5秒から3.4秒まで2.9秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は動かない。上昇につれて小さくなり、地面の格子が画面いっぱいに広がって地平線は上へ抜ける",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）",
+          "右上に高さを表示（↑ 1.4m → ↑ 9.0m）"
+        ],
+        "en": [
+          "Camera: rises from 1.4 m to 9 m while moving forward 0 m → 1.5 m",
+          "Direction: tilts down to keep the person (8 m ahead) in frame; pitch = -0.86 × atan2(height - 1.0, 8 - forward), about -2.5° → -44°",
+          "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: the person does not move; they get smaller as the camera rises, the ground grid fills the frame and the horizon leaves at the top",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)",
+          "Top-right readout shows the height (↑ 1.4m → ↑ 9.0m)"
+        ],
+        "zh-Hans": [
+          "相机向上升起",
+          "同时向下调整俯仰角",
+          "由平视过渡到俯视"
+        ],
+        "ko": [
+          "카메라 위치를 수직 위로 상승",
+          "상승과 동시에 카메라 각도를 아래로 틸트",
+          "눈높이 시점에서 인물과 주변을 내려다보는 구도로 전환"
+        ]
+      },
+      "use": {
+        "ja": "場面の終わりに人物から離れて全体を見せるとき、場所の広さを明かすとき。",
+        "en": "To pull away from a person at the end of a scene or to reveal how large the location is.",
+        "zh-Hans": "揭示人物周围的空间。",
+        "ko": "장면 끝에서 인물로부터 멀어지며 주변 공간의 전체 규모를 드러낼 때"
+      },
+      "tags": [
+        "crane",
+        "crane up",
+        "jib",
+        "boom up",
+        "rise",
+        "high angle",
+        "camera move"
+      ]
+    },
+    {
+      "no": "08",
+      "slug": "dolly-zoom-vertigo",
+      "category": "camera-movement",
+      "name": {
+        "ja": "ドリーズーム",
+        "en": "Dolly zoom (Vertigo)",
+        "zh-Hant": "希區考克變焦",
+        "es": "Dolly zoom (efecto vértigo)",
+        "zh-Hans": "滑动变焦",
+        "ko": "돌리 줌 (버티고)"
+      },
+      "meaning": {
+        "ja": "人物はそのまま背景だけ伸び縮み",
+        "en": "Subject stays, background warps",
+        "zh-Hant": "主體大小不變，背景被拉扯變形",
+        "es": "El sujeto se queda igual y el fondo se deforma",
+        "zh-Hans": "主体大小不变，背景发生透视变化",
+        "ko": "피사체 크기는 유지하면서 배경의 원근감만 왜곡시키는 기법"
+      },
+      "ask": {
+        "ja": "気づいた瞬間の顔にドリーズーム。人物の大きさは変えず、背景だけが遠ざかる。",
+        "en": "Dolly zoom on his face at the moment he realizes: he stays the same size while the background stretches away.",
+        "zh-Hant": "在他意識到的瞬間，對他的臉用希區考克變焦：人物大小維持不變，只有背景往後拉遠。",
+        "es": "Dolly zoom sobre su cara en el momento en que se da cuenta: él queda del mismo tamaño y el fondo se estira.",
+        "zh-Hans": "在人物顿悟时做滑动变焦：保持脸的大小，让背景拉远。",
+        "ko": "그가 진실을 깨닫는 순간 얼굴에 돌리 줌을 걸어 줘. 얼굴 크기는 그대로 두고 배경만 멀어지게 해 줘."
+      },
+      "summary": {
+        "ja": "カメラを引きながら同じ比率でズームする。人物の大きさは変わらず、背景だけが迫ってくる。",
+        "en": "The camera pulls back while zooming in by the same ratio; the person keeps the same size and only the background closes in.",
+        "zh-Hans": "相机向后拉远，按相同比例增加焦距，人物大小不变，背景向前挤压。",
+        "ko": "카메라가 뒤로 물러나면서 같은 비율로 줌 인 해 인물 크기는 같지만 배경만 앞으로 확 다가온다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 人物（8m先）との距離 d を 3.2m → 8m に広げる（4.8m後退）。高さ1.3m",
+          "焦点距離: f = 330 × d/8 px。132px → 330px（10mm → 24mm表示）。距離と焦点距離の比を一定に保つ",
+          "時間: 0.5秒から3.4秒まで2.9秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は動かず、画面上の高さも一定。頭（1.8m）と足元に幅160pxの青い点線を引き、大きさが変わらないことを示す",
+          "背景: 建物（48m先）は約2.2倍、山は約2.4倍に拡大して人物の後ろに迫る。人物より手前の地面は逆に縮む",
+          "戻り: 3.4〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード（1周4.7秒）"
+        ],
+        "en": [
+          "Camera: distance d to the person (8 m ahead) widens from 3.2 m → 8 m (a 4.8 m pull-back); height 1.3 m",
+          "Focal length: f = 330 × d/8 px, i.e. 132 px → 330 px (shown as 10mm → 24mm), keeping distance ÷ focal length constant",
+          "Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: the person does not move and keeps the same height in frame; blue dashed lines 160 px wide at head (1.8 m) and feet show the size is constant",
+          "Background: buildings (48 m away) grow about 2.2× and mountains about 2.4×, closing in behind the person, while the ground in front of the person shrinks",
+          "Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)"
+        ],
+        "zh-Hans": [
+          "相机向后拉远",
+          "按相同比例增加焦距",
+          "人物大小不变，背景向前挤压"
+        ],
+        "ko": [
+          "카메라를 피사체에서 뒤로 후진",
+          "후진과 같은 비율로 렌즈 초점 거리를 확대",
+          "인물 크기는 유지하고 배경 원근감만 급격히 압축"
+        ]
+      },
+      "use": {
+        "ja": "人物が何かに気づいた瞬間や、不安・動揺を映像で表すとき。",
+        "en": "For a moment of realisation, or to show unease or shock visually.",
+        "zh-Hans": "希区柯克变焦、眩晕感。",
+        "ko": "충격적인 깨달음, 불안감, 현기증 같은 심리 상태를 시각적으로 표현할 때"
+      },
+      "tags": [
+        "dolly zoom",
+        "vertigo",
+        "zolly",
+        "push pull",
+        "background stretch",
+        "unease",
+        "camera move"
+      ]
+    },
+    {
+      "no": "09",
+      "slug": "rack-focus",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "ラックフォーカス",
+        "en": "Rack focus",
+        "zh-Hant": "焦點轉移",
+        "es": "Cambio de foco (rack focus)",
+        "zh-Hans": "焦点转移",
+        "ko": "랙 포커스"
+      },
+      "meaning": {
+        "ja": "ピントを手前と奥のあいだで送る",
+        "en": "Shift focus between near and far",
+        "zh-Hant": "焦點在前景與後景之間轉移",
+        "es": "Pasar el foco de cerca a lejos",
+        "zh-Hans": "在近处与远处之间切换对焦",
+        "ko": "가까운 물체와 먼 물체 사이로 초점을 부드럽게 옮기는 기법"
+      },
+      "ask": {
+        "ja": "手前のカップから奥の人物へ、1秒でラックフォーカス。",
+        "en": "Rack focus from the cup in the foreground to the person behind it, in 1 second.",
+        "zh-Hant": "用 1 秒做焦點轉移，把對焦點從前景的杯子移到後方的人物。",
+        "es": "Cambio de foco de la taza en primer plano a la persona detrás, en 1 segundo.",
+        "zh-Hans": "用 1 s 将焦点从前景杯子转移到后方人物。",
+        "ko": "1초 동안 앞쪽 컵에서 뒤쪽 인물로 랙 포커스해 줘."
+      },
+      "summary": {
+        "ja": "カメラは動かさず、ピントを手前の花から奥の人物へ送る。ぼけている側が入れ替わる。",
+        "en": "The camera does not move; focus shifts from a flower in the foreground to a person behind it, swapping which one is blurred.",
+        "zh-Hans": "固定相机，从近处花朵转焦到远处人物，前景逐渐模糊，人物变清晰。",
+        "ko": "카메라는 멈춘 채 전경의 꽃에서 뒤쪽 인물로 초점이 옮겨가며 흐림 영역이 뒤바뀐다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置・向き・焦点距離すべて固定（高さ1.1m）。変わるのはぼかしの量だけ",
+          "ぼかし: 手前の花（左0.75m・奥2m）を 0px → 7px、人物と背景（人物は右0.9m・奥9m）を 6px → 0px。地面の格子は背景の0.6倍",
+          "時間: 1.0秒から2.6秒まで1.6秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "ピント枠: 青い四隅の枠が花から人物へ直線移動し、一辺の半分が 46px → 30px に縮む",
+          "被写体: 花も人物も動かない",
+          "戻り: 2.6〜4.2秒は止め、最後の0.5秒で開始状態へクロスフェード。右上にピント距離（◎ 2m → ◎ 9m）"
+        ],
+        "en": [
+          "Camera: position, direction and focal length all fixed (height 1.1 m); only the blur amounts change",
+          "Blur: the foreground flower (0.75 m left, 2 m away) goes 0 px → 7 px; the person and background (person 0.9 m right, 9 m away) go 6 px → 0 px; the ground grid uses 0.6× the background blur",
+          "Timing: 1.0 s to 2.6 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Focus marker: blue corner brackets travel in a straight line from the flower to the person, half-width shrinking 46 px → 30 px",
+          "Subject: neither the flower nor the person moves",
+          "Return: hold 2.6–4.2 s, then cross-fade back over the last 0.5 s; top-right readout shows focus distance (◎ 2m → ◎ 9m)"
+        ],
+        "zh-Hans": [
+          "固定相机",
+          "从近处花朵转焦到远处人物",
+          "前景逐渐模糊，人物变清晰"
+        ],
+        "ko": [
+          "카메라 구도를 움직이지 않고 고정",
+          "전경의 꽃에서 배경 인물로 초점 거리를 이동",
+          "전경이 서서히 흐려지고 뒤쪽 인물이 선명해짐"
+        ]
+      },
+      "use": {
+        "ja": "カットを割らずに、見てほしい対象を手前から奥（または逆）へ移すとき。",
+        "en": "To move attention from foreground to background (or back) without cutting.",
+        "zh-Hans": "引导注意力、揭示人物。",
+        "ko": "컷 전환 없이 관객의 시선을 전경에서 배경으로(또는 반대로) 자연스럽게 유도할 때"
+      },
+      "tags": [
+        "rack focus",
+        "focus pull",
+        "pull focus",
+        "depth of field",
+        "blur",
+        "bokeh",
+        "foreground"
+      ]
+    },
+    {
+      "no": "10",
+      "slug": "handheld",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "手持ち",
+        "en": "Handheld",
+        "zh-Hant": "手持",
+        "es": "Cámara en mano",
+        "zh-Hans": "手持镜头",
+        "ko": "핸드헬드"
+      },
+      "meaning": {
+        "ja": "手で持って撮ったように小さく揺らす（ハンドヘルド）",
+        "en": "A slight shake, as if the camera were held by hand",
+        "zh-Hant": "像用手拿著拍的輕微晃動",
+        "es": "Un leve temblor, como si alguien sostuviera la cámara",
+        "zh-Hans": "像手持相机一样轻微晃动",
+        "ko": "카메라를 손으로 들고 찍은 듯 미세하고 불규칙한 흔들림을 주는 기법"
+      },
+      "ask": {
+        "ja": "手持ちで、歩く人物の後ろをついていく。揺れは弱めに。",
+        "en": "Handheld shot following behind the walking person, with only a slight shake.",
+        "zh-Hant": "用手持攝影從後方跟著走路的人物拍攝，晃動要輕微。",
+        "es": "Toma con cámara en mano siguiendo por detrás a la persona que camina, con apenas un leve temblor.",
+        "zh-Hans": "从后方手持跟拍步行人物，只保留轻微晃动。",
+        "ko": "걷는 인물 뒤를 따라가는 핸드헬드 샷으로 해 줘. 흔들림은 살짝만 넣어 줘."
+      },
+      "summary": {
+        "ja": "三脚を使わず手で持ったような、小さく不規則な揺れを画面全体に加える。",
+        "en": "Adds a small, irregular shake to the whole frame, as if the camera were held by hand instead of on a tripod.",
+        "zh-Hans": "保持主体构图，叠加不同频率的轻微晃动，控制位移和转角，避免规律抖动。",
+        "ko": "삼각대 없이 손으로 들고 찍은 것처럼 화면 전체에 작고 불규칙한 흔들림이 더해진다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置はほぼ固定。ヨー・ピッチ・ロール・高さに、周期の違う正弦波を重ねた揺れを足す（T = 2π×u/4.7）",
+          "ヨー(rad) = 0.016·sin(3T) + 0.008·sin(7T+1) + 0.004·sin(13T+2)。最大で約±1.6°",
+          "ピッチ(rad) = 0.012·sin(4T+2) + 0.006·sin(9T+0.5) + 0.003·sin(17T+1.2)。最大で約±1.2°",
+          "ロール(rad) = 0.02·sin(5T+1) + 0.008·sin(11T+3)。最大で約±1.6°。高さ = 1.5 + 0.03·sin(6T) m",
+          "被写体: 人物は6.5m先で動かない。イージングや止めはなく揺れ続ける",
+          "係数がすべて整数倍なので4.7秒で継ぎ目なく戻る。右上に「HANDHELD」"
+        ],
+        "en": [
+          "Camera: position almost fixed; yaw, pitch, roll and height each get a sum of sine waves with different periods (T = 2π×u/4.7)",
+          "Yaw (rad) = 0.016·sin(3T) + 0.008·sin(7T+1) + 0.004·sin(13T+2), at most about ±1.6°",
+          "Pitch (rad) = 0.012·sin(4T+2) + 0.006·sin(9T+0.5) + 0.003·sin(17T+1.2), at most about ±1.2°",
+          "Roll (rad) = 0.02·sin(5T+1) + 0.008·sin(11T+3), at most about ±1.6°; height = 1.5 + 0.03·sin(6T) m",
+          "Subject: a person stands still 6.5 m ahead; the shake runs continuously with no easing or hold",
+          "All multipliers are integers, so it loops seamlessly every 4.7 s; top-right readout shows \"HANDHELD\""
+        ],
+        "zh-Hans": [
+          "保持主体构图",
+          "叠加不同频率的轻微晃动",
+          "控制位移和转角，避免规律抖动"
+        ],
+        "ko": [
+          "피사체 중심 구도를 기본으로 유지",
+          "서로 다른 주기의 미세한 흔들림을 중첩",
+          "이동 폭과 회전각을 제어해 인위적인 규칙성을 제거"
+        ]
+      },
+      "use": {
+        "ja": "ドキュメンタリーのような臨場感や、その場にいる感じを出すとき。",
+        "en": "To give a documentary feel or the sense of being present in the scene.",
+        "zh-Hans": "纪实、临场感。",
+        "ko": "다큐멘터리 같은 사실감이나 현장에 함께 있는 듯한 생생한 몰입감을 줄 때"
+      },
+      "tags": [
+        "handheld",
+        "camera shake",
+        "shaky",
+        "documentary",
+        "wobble",
+        "noise",
+        "realism"
+      ]
+    },
+    {
+      "no": "11",
+      "slug": "fpv-drone-shot",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "FPV",
+        "en": "FPV drone shot",
+        "zh-Hant": "FPV 穿越機",
+        "es": "Toma FPV con dron",
+        "zh-Hans": "FPV 穿越机镜头",
+        "ko": "FPV 드론 샷"
+      },
+      "meaning": {
+        "ja": "ドローンで突き進む疾走感",
+        "en": "Fast, immersive fly-through",
+        "zh-Hant": "高速、身歷其境的穿梭飛行",
+        "es": "Un vuelo rápido e inmersivo",
+        "zh-Hans": "以第一人称快速穿越场景",
+        "ko": "1인칭 시점으로 공간을 빠르고 역동적으로 날아 통과하는 기법"
+      },
+      "ask": {
+        "ja": "FPVドローンで、森の木々の間をすり抜けて川の上へ出る。",
+        "en": "FPV drone shot weaving between the trees and out over the river.",
+        "zh-Hant": "用 FPV 穿越機鏡頭在樹林間高速穿梭，再飛出樹林、來到河面上方。",
+        "es": "Toma FPV con dron zigzagueando entre los árboles y saliendo sobre el río.",
+        "zh-Hans": "用 FPV 穿越机镜头从树林间穿过，飞向河面。",
+        "ko": "나무 사이를 빠져나와 강 위로 날아가는 FPV 드론 샷으로 만들어 줘."
+      },
+      "summary": {
+        "ja": "並木の間を低空・高速で前進しながら、機体を左右に傾けて蛇行する一人称視点。",
+        "en": "A first-person view flying low and fast between two rows of trees, banking from side to side.",
+        "zh-Hans": "贴近地面快速向前飞行，穿过两排树木，左右转向时同步侧倾。",
+        "ko": "1인칭 시점으로 지면 가까이 낮고 빠르게 비행하며 두 줄의 나무 사이를 좌우로 기울어져 통과한다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 前へ等速 14m/s（50km/h表示）。イージングなしで進み続ける。ピッチは -0.05rad で固定",
+          "蛇行（T = 2π×u/4.7、4.7秒に2往復）: 横位置 0.6·sin(2T-0.4) m、高さ 1.4 + 0.5·sin(2T) m",
+          "傾き: ロール 0.22·sin(2T+0.6) rad（約±12.6°）、ヨー 0.05·sin(2T) rad（約±2.9°）",
+          "被写体なし。左右3.6mの位置に高さ4.2mの木を8m間隔で並べ、左右は4mずらす。次々に手前へ流れる",
+          "スピード線: 中心から放射状に10本、長さ約32〜76px（横方向ほど長い）、半透明の灰色。外側へ流れて循環する",
+          "止め・戻りのクロスフェードなし（4.7秒ごとに木の並びの位相がずれて切り替わる）"
+        ],
+        "en": [
+          "Camera: flies forward at a constant 14 m/s (shown as 50km/h) with no easing; pitch fixed at -0.05 rad",
+          "Weave (T = 2π×u/4.7, two swings per 4.7 s): sideways 0.6·sin(2T-0.4) m, height 1.4 + 0.5·sin(2T) m",
+          "Bank: roll 0.22·sin(2T+0.6) rad (about ±12.6°), yaw 0.05·sin(2T) rad (about ±2.9°)",
+          "No subject. Trees 4.2 m tall stand 3.6 m to each side, every 8 m, the two rows offset by 4 m, and rush toward the camera",
+          "Speed lines: 10 radial strokes about 32–76 px long (longer toward the sides) in translucent grey, flowing outward and recycling",
+          "No hold and no cross-fade reset (the tree rows shift phase when it restarts every 4.7 s)"
+        ],
+        "zh-Hans": [
+          "贴近地面快速向前飞行",
+          "穿过两排树木",
+          "左右转向时同步侧倾"
+        ],
+        "ko": [
+          "지면에 가깝게 낮고 빠른 속도로 전진 비행",
+          "양옆으로 늘어선 나무 사이를 통과",
+          "좌우로 선회할 때 화면을 방향에 맞춰 롤(기울임) 처리"
+        ]
+      },
+      "use": {
+        "ja": "スピード感と没入感を出すとき。場所の中を一気に通り抜けて見せるとき。",
+        "en": "For speed and immersion, or to fly through a location in one continuous move.",
+        "zh-Hans": "竞速、沉浸式航拍。",
+        "ko": "압도적인 속도감과 몰입감으로 넓은 공간을 하나의 연속 동작으로 훑을 때"
+      },
+      "tags": [
+        "fpv",
+        "drone",
+        "fly through",
+        "first person",
+        "banking",
+        "speed",
+        "aerial"
+      ]
+    },
+    {
+      "no": "12",
+      "slug": "dutch-angle",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "ダッチアングル",
+        "en": "Dutch angle",
+        "zh-Hant": "荷蘭角",
+        "es": "Plano holandés (dutch angle)",
+        "zh-Hans": "荷兰角",
+        "ko": "더치 앵글"
+      },
+      "meaning": {
+        "ja": "画面を斜めに傾ける",
+        "en": "Tilt the frame diagonally",
+        "zh-Hant": "讓畫面沿鏡頭軸向歪斜一邊",
+        "es": "Inclinar el cuadro en diagonal",
+        "zh-Hans": "倾斜相机，使地平线呈对角线",
+        "ko": "카메라를 옆으로 기울여 수평선이 대각선이 되게 만드는 구도"
+      },
+      "ask": {
+        "ja": "不安な場面なので、ダッチアングルで15度ほど傾けて。",
+        "en": "Use a Dutch angle of about 15 degrees for this uneasy scene.",
+        "zh-Hant": "這場戲氣氛不安，請用荷蘭角，讓畫面歪斜約 15 度。",
+        "es": "Usa un plano holandés de unos 15 grados para esta escena inquietante.",
+        "zh-Hans": "给这个不安的场景使用约 15° 的荷兰角。",
+        "ko": "불안한 분위기가 느껴지도록 약 15도 기울인 더치 앵글을 써 줘."
+      },
+      "summary": {
+        "ja": "水平だったカメラを光軸まわりに傾け、地平線を斜めにしたまま止める。",
+        "en": "A level camera rolls around its lens axis and holds with the horizon on a diagonal.",
+        "zh-Hans": "从水平构图开始，绕镜头光轴旋转，停在地平线倾斜的位置。",
+        "ko": "수평이 맞던 카메라가 렌즈 축을 기준으로 기울어져 수평선이 사선으로 유지된다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 位置固定（高さ1.5m）。ロールだけ 0 → 0.36rad（約21°）。画面中央を軸に全体が回る",
+          "時間: 0.6秒から2.2秒まで1.6秒。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "被写体: 人物は7m先で動かない。地平線・建物・人物がそろって同じ角度だけ傾く",
+          "止め: 2.2〜4.2秒は傾いたまま保つ（傾けた構図そのものを見せる時間）",
+          "戻り: 最後の0.5秒で水平の開始状態へクロスフェード（1周4.7秒）",
+          "右上に角度を表示（∠ 0° → ∠ 21°）"
+        ],
+        "en": [
+          "Camera: position fixed (height 1.5 m); roll only, 0 → 0.36 rad (about 21°); the whole picture turns around the frame centre",
+          "Timing: 0.6 s to 2.2 s (1.6 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Subject: a person stands still 7 m ahead; horizon, buildings and person all tilt by the same angle",
+          "Hold: stays tilted from 2.2 s to 4.2 s (time to read the tilted composition itself)",
+          "Return: cross-fade back to the level start over the last 0.5 s (one pass = 4.7 s)",
+          "Top-right readout shows the angle (∠ 0° → ∠ 21°)"
+        ],
+        "zh-Hans": [
+          "从水平构图开始",
+          "绕镜头光轴旋转",
+          "停在地平线倾斜的位置"
+        ],
+        "ko": [
+          "수평 구도에서 촬영을 시작",
+          "렌즈 광축을 중심으로 카메라를 회전",
+          "수평선이 대각선으로 기운 상태에 고정"
+        ]
+      },
+      "use": {
+        "ja": "不安・緊張・違和感を画面で表すとき。",
+        "en": "To express unease, tension or the feeling that something is wrong.",
+        "zh-Hans": "不安、失衡感。",
+        "ko": "불안감, 긴장감, 균형이 무너진 위화감을 시각적으로 전달할 때"
+      },
+      "tags": [
+        "dutch angle",
+        "dutch tilt",
+        "canted angle",
+        "oblique",
+        "roll",
+        "tension",
+        "tilted horizon"
+      ]
+    },
+    {
+      "no": "13",
+      "slug": "slow-motion",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "スローモーション",
+        "en": "Slow motion",
+        "zh-Hant": "慢動作",
+        "es": "Cámara lenta",
+        "zh-Hans": "慢动作",
+        "ko": "슬로 모션"
+      },
+      "meaning": {
+        "ja": "動きをゆっくり見せる",
+        "en": "Play the action slower",
+        "zh-Hant": "把動作放慢播放",
+        "es": "Reproducir la acción más despacio",
+        "zh-Hans": "放慢动作的播放速度",
+        "ko": "움직임을 실제보다 느린 속도로 재생하는 기법"
+      },
+      "ask": {
+        "ja": "水しぶきが上がる瞬間を、スローモーションで。",
+        "en": "Show the moment of the splash in slow motion.",
+        "zh-Hant": "用慢動作呈現水花濺起的瞬間。",
+        "es": "Muestra el momento del salpicón en cámara lenta.",
+        "zh-Hans": "用慢动作展示水花溅起的瞬间。",
+        "ko": "물보라가 튀는 순간을 슬로 모션으로 보여 줘."
+      },
+      "summary": {
+        "ja": "固定カメラの前で人物がゆっくり跳び上がり、葉もゆっくり落ちる。動き全体を引き伸ばして見せる。",
+        "en": "In front of a fixed camera a person rises and falls slowly through a jump while leaves drift down slowly; the whole action is stretched out.",
+        "zh-Hans": "固定机位，同步放慢人物跳跃和落叶，保持动作轨迹连续。",
+        "ko": "고정된 카메라 앞에서 점프하는 인물과 떨어지는 나뭇잎이 모두 느리게 늘어나 재생된다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 完全に固定（高さ1.3m）。動くのは被写体だけ",
+          "被写体: 人物（7m先）が1回の跳躍に3.8秒かける（0.5秒〜4.3秒）。高さ = 4q(1-q)×1.1m の放物線、頂点1.1m。q は等速",
+          "跳んでいる間は両腕を上げる。跳ぶ前の0.5秒と着地後の0.4秒は立ったまま",
+          "葉: 9枚が高さ3.4mから地面まで4.7秒かけて落ち、回転する。位相を1/9ずつずらして循環",
+          "右上に「120fps ×0.25」を表示（4倍に引き伸ばした再生という設定）",
+          "止め・クロスフェードなし。4.7秒で継ぎ目なくくり返す"
+        ],
+        "en": [
+          "Camera: completely fixed (height 1.3 m); only the subject moves",
+          "Subject: a person 7 m away takes 3.8 s for one jump (0.5 s to 4.3 s); height = 4q(1-q)×1.1 m, a parabola peaking at 1.1 m, with q linear in time",
+          "Both arms are raised while airborne; the person stands still for 0.5 s before the jump and 0.4 s after landing",
+          "Leaves: 9 leaves fall from 3.4 m to the ground over 4.7 s while rotating, each offset by 1/9 of the cycle",
+          "Top-right readout shows \"120fps ×0.25\" (playback stretched 4×)",
+          "No hold and no cross-fade; loops seamlessly every 4.7 s"
+        ],
+        "zh-Hans": [
+          "固定机位",
+          "同步放慢人物跳跃和落叶",
+          "保持动作轨迹连续"
+        ],
+        "ko": [
+          "카메라 위치를 고정",
+          "인물의 점프와 낙엽의 움직임을 함께 감속",
+          "동작의 궤적이 끊기지 않도록 매끄럽게 유지"
+        ]
+      },
+      "use": {
+        "ja": "一瞬の動きや表情をじっくり見せたいとき、感情の山場を強調するとき。",
+        "en": "To let viewers study a brief action or expression, or to emphasise an emotional peak.",
+        "zh-Hans": "体育动作、情绪特写。",
+        "ko": "찰나의 동작이나 표정을 자세히 보여 주거나 감정의 절정을 강조할 때"
+      },
+      "tags": [
+        "slow motion",
+        "slow-mo",
+        "slomo",
+        "high frame rate",
+        "120fps",
+        "time stretch",
+        "jump"
+      ]
+    },
+    {
+      "no": "14",
+      "slug": "speed-ramp",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "スピードランプ",
+        "en": "Speed ramp",
+        "zh-Hant": "速度漸變",
+        "es": "Rampa de velocidad (speed ramp)",
+        "zh-Hans": "速度渐变",
+        "ko": "스피드 램프"
+      },
+      "meaning": {
+        "ja": "速い→遅いと速さを変える",
+        "en": "Change speed mid-shot",
+        "zh-Hant": "同一個鏡頭中途改變速度",
+        "es": "Cambiar la velocidad en medio de la toma",
+        "zh-Hans": "在同一镜头中改变播放速度",
+        "ko": "한 컷 안에서 재생 속도를 부드럽게 변화시키는 기법"
+      },
+      "ask": {
+        "ja": "ジャンプの頂点だけ遅くなるスピードランプ。前後は通常の速さで。",
+        "en": "Speed ramp: normal speed, slowing at the top of the jump, then back to normal.",
+        "zh-Hant": "速度漸變：跳躍前後維持正常速度，只在跳到最高點時平順放慢。",
+        "es": "Rampa de velocidad: velocidad normal, frena en lo más alto del salto y vuelve a la normal.",
+        "zh-Hans": "给跳跃加速度渐变：先正常速度，到最高点放慢，再恢复正常。",
+        "ko": "점프 장면에 스피드 램프를 넣어 줘. 일반 속도로 가다가 정점에서 느려지고 다시 원래 속도로 돌아오게 해 줘."
+      },
+      "summary": {
+        "ja": "1つのショットの途中で再生速度を速い状態から遅い状態へ滑らかに変える。左下のグラフが速度を示す。",
+        "en": "Within one shot the playback speed changes smoothly from fast to slow; a graph at bottom left shows the speed.",
+        "zh-Hans": "同一镜头从快速播放开始，平滑降到慢速，左下角曲线同步显示速度。",
+        "ko": "단일 샷 안에서 빠른 재생이 부드럽게 슬로 모션으로 바뀌며 왼쪽 아래 그래프가 속도를 표시한다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 完全に固定（高さ1.3m）。変わるのは再生速度だけ",
+          "再生速度: 2.4倍 → 0.25倍。切り替えは1.2秒から1.9秒までの0.7秒、2次のイーズインアウト（cubic-bezier(0.45,0,0.55,1) 相当）",
+          "被写体: 人物（8m先）が左6mから右へ走る。位置 x = -6 + 映像時間×2.0 m。速い区間で一気に近づく",
+          "跳躍: x が -1.5m〜2.5m の間で放物線、頂点0.99m、両腕を上げる。約0.94秒で踏み切り、滞空の大半をスローで見せて約3.68秒で着地",
+          "グラフ: 左下に幅120×高さ40pxの速度曲線と現在位置の青い点（半径5px）",
+          "戻り: 4.2秒で止め、最後の0.5秒で開始状態へクロスフェード。右上に倍率（×2.4 → ×0.3）"
+        ],
+        "en": [
+          "Camera: completely fixed (height 1.3 m); only the playback speed changes",
+          "Playback speed: 2.4× → 0.25×; the change takes 0.7 s (1.2 s to 1.9 s) with a quadratic ease-in-out (about cubic-bezier(0.45,0,0.55,1))",
+          "Subject: a person 8 m away runs from 6 m left toward the right; x = -6 + footage time × 2.0 m; they close in quickly during the fast section",
+          "Jump: a parabola while x is between -1.5 m and 2.5 m, peak 0.99 m, arms raised; take-off at about 0.94 s, most of the airtime plays in slow motion, landing at about 3.68 s",
+          "Graph: a 120×40 px speed curve at bottom left with a blue dot (radius 5 px) at the current time",
+          "Return: stops at 4.2 s, then cross-fades back over the last 0.5 s; top-right readout shows the rate (×2.4 → ×0.3)"
+        ],
+        "zh-Hans": [
+          "同一镜头从快速播放开始",
+          "平滑降到慢速",
+          "左下角曲线同步显示速度"
+        ],
+        "ko": [
+          "한 컷을 빠른 재생 속도로 시작",
+          "속도를 곡선으로 부드럽게 낮춰 슬로 모션으로 전환",
+          "왼쪽 하단 속도 그래프로 실시간 배속 변화를 표시"
+        ]
+      },
+      "use": {
+        "ja": "動きの見せ場だけをスローにして、前後はテンポよく進めたいとき。",
+        "en": "To slow down only the key part of an action while keeping the lead-in quick.",
+        "zh-Hans": "曲线变速、动作高潮。",
+        "ko": "도입부는 빠르게 넘기고 동작의 핵심 순간만 임팩트 있게 느리게 보여 줄 때"
+      },
+      "tags": [
+        "speed ramp",
+        "time remap",
+        "ramping",
+        "fast to slow",
+        "variable speed",
+        "velocity"
+      ]
+    },
+    {
+      "no": "15",
+      "slug": "time-lapse",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "タイムラプス",
+        "en": "Time-lapse",
+        "zh-Hant": "縮時攝影",
+        "es": "Time-lapse",
+        "zh-Hans": "延时摄影",
+        "ko": "타임랩스"
+      },
+      "meaning": {
+        "ja": "長い時間を早送りで見せる",
+        "en": "Compress hours into seconds",
+        "zh-Hant": "把幾個小時壓縮成幾秒",
+        "es": "Comprimir horas en segundos",
+        "zh-Hans": "把数小时压缩成几秒",
+        "ko": "몇 시간에 걸친 변화를 몇 초로 압축해 빠르게 보여 주는 기법"
+      },
+      "ask": {
+        "ja": "夕方から夜まで、街の灯りがともっていくタイムラプス。",
+        "en": "Time-lapse of the city from dusk to night as the lights come on.",
+        "zh-Hant": "用縮時攝影拍城市從黃昏到入夜、燈一盞盞亮起來。",
+        "es": "Time-lapse de la ciudad del atardecer a la noche mientras se encienden las luces.",
+        "zh-Hans": "用延时摄影展示城市从黄昏到夜晚亮灯的过程。",
+        "ko": "도시가 해 질 녘에서 밤으로 넘어가며 불빛이 켜지는 모습을 타임랩스로 보여 줘."
+      },
+      "summary": {
+        "ja": "固定カメラのまま、朝6時から夕方18時までを数秒に縮める。太陽・雲・人・影が早送りで動く。",
+        "en": "With a fixed camera, 06:00 to 18:00 is compressed into a few seconds; sun, clouds, people and shadows move in fast forward.",
+        "zh-Hans": "固定机位拍摄同一场景，把早上 6 点到傍晚 6 点压缩到几秒，日照、行人与阴影一起加速。",
+        "ko": "고정 카메라로 오전 6시부터 오후 6시까지를 몇 초로 압축해 해, 구름, 사람, 그림자가 빠르게 흐른다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 完全に固定（高さ1.6m、ピッチ +0.08rad＝約5°上向き）",
+          "時間: 0.4秒から4.1秒まで3.7秒で12時間ぶん進める。3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "太陽: 角度 a = -1.25rad → +1.25rad の弧を左から右へ。位置は (sin a×120, cos a×60 - 8) m、奥170m",
+          "雲3つ: 右へ合計140m流れ、80mごとに循環。人影7つ: 左右18mの幅をそれぞれ6回横切る（奇数番と偶数番は逆向き）",
+          "建物の影: 太陽と反対側へ伸び、太陽の動きに合わせて向きが振れる（半透明の灰色）",
+          "戻り: 最後の0.5秒で開始状態へクロスフェード。右上の時計は 06:00 → 18:00 を10分刻みで表示"
+        ],
+        "en": [
+          "Camera: completely fixed (height 1.6 m, pitch +0.08 rad, about 5° up)",
+          "Timing: 12 hours pass in 3.7 s (0.4 s to 4.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "Sun: travels left to right along an arc, angle a = -1.25 rad → +1.25 rad; position (sin a×120, cos a×60 - 8) m at 170 m depth",
+          "Three clouds drift 140 m to the right in total, wrapping every 80 m; seven small figures each cross an 18 m width 6 times (odd and even ones in opposite directions)",
+          "Building shadows fall away from the sun and swing as it moves (translucent grey)",
+          "Return: cross-fade back to the start over the last 0.5 s; the top-right clock runs 06:00 → 18:00 in 10-minute steps"
+        ],
+        "zh-Hans": [
+          "固定机位拍摄同一场景",
+          "把早上 6 点到傍晚 6 点压缩到几秒",
+          "日照、行人与阴影一起加速"
+        ],
+        "ko": [
+          "고정된 위치에서 동일한 장면을 장시간 촬영",
+          "오전 6시부터 오후 6시까지의 시간을 몇 초로 압축",
+          "햇빛, 구름, 행인, 그림자가 함께 고속으로 이동"
+        ]
+      },
+      "use": {
+        "ja": "長い時間の経過や、街・空・作業の変化を短く見せるとき。",
+        "en": "To show a long stretch of time, or how a city, sky or task changes, in a short clip.",
+        "zh-Hans": "城市、自然光变化。",
+        "ko": "긴 시간의 흐름이나 도시, 하늘, 작업 과정의 변화를 짧게 압축해 보여 줄 때"
+      },
+      "tags": [
+        "time-lapse",
+        "timelapse",
+        "fast forward",
+        "time compression",
+        "sun",
+        "clouds",
+        "day to night"
+      ]
+    },
+    {
+      "no": "16",
+      "slug": "freeze-frame",
+      "category": "shooting-style-time",
+      "name": {
+        "ja": "フリーズフレーム",
+        "en": "Freeze frame",
+        "zh-Hant": "定格",
+        "es": "Congelado (freeze frame)",
+        "zh-Hans": "定格",
+        "ko": "프리즈 프레임"
+      },
+      "meaning": {
+        "ja": "動きを一瞬止める",
+        "en": "Pause the action for a beat",
+        "zh-Hant": "讓動作停住一拍",
+        "es": "Detener la acción un momento",
+        "zh-Hans": "让动作暂停片刻",
+        "ko": "움직이던 화면을 특정 순간에 정지시켜 잠시 멈추는 기법"
+      },
+      "ask": {
+        "ja": "振り向いた瞬間でフリーズフレーム。1秒止めて、名前を出す。",
+        "en": "Freeze frame at the moment she turns around; hold for 1 second and show her name.",
+        "zh-Hant": "在她轉身的瞬間定格，停住 1 秒，並顯示她的名字字幕。",
+        "es": "Congela el cuadro cuando ella se da vuelta; sostenlo 1 segundo y muestra su nombre.",
+        "zh-Hans": "她转身时定格 1 s，并显示姓名。",
+        "ko": "그녀가 뒤돌아보는 순간 1초 동안 프리즈 프레임으로 멈추고 이름을 띄워 줘."
+      },
+      "summary": {
+        "ja": "跳び上がった人物が頂点に来た瞬間に映像を止め、1.4秒後に続きから再開する。",
+        "en": "The picture stops at the moment a jumping person reaches the top, then resumes from the same frame 1.4 s later.",
+        "zh-Hans": "在跳跃最高点停住画面，保持同一帧 1.4 秒，从原位置恢复播放。",
+        "ko": "점프하던 인물이 최고점에 도달한 순간 1.4초 동안 화면이 정지했다가 그 자리에서 다시 재생된다."
+      },
+      "spec": {
+        "ja": [
+          "カメラ: 完全に固定（高さ1.3m）。止まるのは映像の時間",
+          "停止: 1.6秒で止め、3.0秒で再開（1.4秒間）。映像時間は 0〜1.6秒は等速、停止中は1.6秒のまま、再開後は u-1.4",
+          "被写体: 人物（7m先）の跳躍は映像時間0.6〜2.6秒の放物線、頂点1.1m。停止位置は頂点ちょうど（進み50%）",
+          "停止中は落ち葉9枚も止まる。葉の速さは 13 スローモーションの1.5倍",
+          "停止の印: 太さ5pxの青い枠と、下中央の一時停止マーク（68×40pxの白い角丸に青い縦棒2本）。出入りは0.12秒のフェード",
+          "右上に停止中だけ「FREEZE」を表示。戻りのクロスフェードなし"
+        ],
+        "en": [
+          "Camera: completely fixed (height 1.3 m); what stops is the footage time",
+          "Freeze: stops at 1.6 s and resumes at 3.0 s (1.4 s); footage time runs normally for 0–1.6 s, stays at 1.6 s while frozen, then continues as u-1.4",
+          "Subject: the jump of a person 7 m away is a parabola over footage time 0.6–2.6 s, peak 1.1 m; the freeze lands exactly on the peak (50% through)",
+          "Nine falling leaves also stop during the freeze; they fall 1.5× as fast as in 13 Slow motion",
+          "Freeze markers: a 5 px blue border and a pause icon at bottom centre (two blue bars on a 68×40 px white rounded box), fading in and out over 0.12 s",
+          "Top-right readout shows \"FREEZE\" only while frozen; no cross-fade reset"
+        ],
+        "zh-Hans": [
+          "在跳跃最高点停住画面",
+          "保持同一帧 1.4 秒",
+          "从原位置恢复播放"
+        ],
+        "ko": [
+          "점프의 최고점 프레임에서 화면을 정지",
+          "동일한 정지 프레임을 1.4초 동안 유지",
+          "멈췄던 지점에서 자연스럽게 재생을 재개"
+        ]
+      },
+      "use": {
+        "ja": "決定的な瞬間を強調するとき、止めた画に名前や説明のテロップを載せるとき。",
+        "en": "To emphasise a decisive moment, or to pause so a name or caption can be placed over the frame.",
+        "zh-Hans": "强调瞬间、人物介绍。",
+        "ko": "결정적 순간을 강조하거나 화면을 멈춰 인물 이름과 자막을 띄울 때"
+      },
+      "tags": [
+        "freeze frame",
+        "still frame",
+        "pause",
+        "hold",
+        "stop motion",
+        "highlight"
+      ]
+    },
+    {
+      "no": "17",
+      "slug": "jump-cut",
+      "category": "transitions",
+      "name": {
+        "ja": "ジャンプカット",
+        "en": "Jump cut",
+        "zh-Hant": "跳接",
+        "es": "Jump cut",
+        "zh-Hans": "跳切",
+        "ko": "점프 컷"
+      },
+      "meaning": {
+        "ja": "同じ画角のまま時間を飛ばす",
+        "en": "Same framing, skip ahead in time",
+        "zh-Hant": "同樣的構圖，時間往前跳",
+        "es": "Mismo encuadre, saltando adelante en el tiempo",
+        "zh-Hans": "构图不变，跳过一段时间",
+        "ko": "같은 구도를 유지한 채 중간 시간을 과감히 잘라 건너뛰는 편집"
+      },
+      "ask": {
+        "ja": "同じ画角のままジャンプカットでつないで、準備の様子をテンポよく見せる。",
+        "en": "Use jump cuts from the same framing to move quickly through the preparation.",
+        "zh-Hant": "維持同一個構圖，用跳接節奏明快地帶過準備的過程。",
+        "es": "Usa jump cuts con el mismo encuadre para pasar rápido por la preparación.",
+        "zh-Hans": "用相同构图的跳切快速略过准备过程。",
+        "ko": "같은 구도의 점프 컷으로 준비 과정을 빠르게 건너뛰어 줘."
+      },
+      "summary": {
+        "ja": "カメラの位置も画角も同じまま、人物の位置と時刻だけが飛ぶ。同じ場面の中で時間を省く切り方。",
+        "en": "Camera position and framing stay the same while the person's position and the clock jump; time is skipped inside one scene.",
+        "zh-Hans": "保持机位和景别，剪掉中间一段时间，人物位置和时钟突然跳变。",
+        "ko": "카메라 구도는 그대로인 채 인물의 위치와 시계 바늘이 툭툭 건너뛰며 시간이 압축된다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: つなぎの効果なしの直結（0フレーム）。5ショットを0.94秒ずつ（4.7秒÷5）",
+          "カメラ: 全ショット同じ位置・同じ画角（高さ1.4m、正面向き）。背景は1pxも動かない",
+          "変わるもの: 人物（7m先）の横位置が -2.2m → 1.4m → -0.4m → 2.4m → 0.6m と飛ぶ。2・4番目は両腕を上げた姿勢",
+          "各ショットの中では人物は動かない（位置と姿勢の差だけで飛びを見せる）",
+          "右上の時計: 10:02 → 10:17 → 10:41 → 11:06 → 11:30。同じ場所で時間が飛んだことを示す",
+          "5番目から1番目へも直結で戻る"
+        ],
+        "en": [
+          "Join: a straight cut with no effect (0 frames); 5 shots of 0.94 s each (4.7 s ÷ 5)",
+          "Camera: identical position and framing in every shot (height 1.4 m, facing forward); the background does not move by a pixel",
+          "What changes: the person (7 m away) jumps in sideways position, -2.2 m → 1.4 m → -0.4 m → 2.4 m → 0.6 m; in shots 2 and 4 both arms are raised",
+          "Within each shot the person is still (the jump is shown only by the difference in position and pose)",
+          "Top-right clock: 10:02 → 10:17 → 10:41 → 11:06 → 11:30, showing that time was skipped in the same place",
+          "Shot 5 cuts straight back to shot 1"
+        ],
+        "zh-Hans": [
+          "保持机位和景别",
+          "剪掉中间一段时间",
+          "人物位置和时钟突然跳变"
+        ],
+        "ko": [
+          "카메라 위치와 프레이밍을 동일하게 유지",
+          "중간 구간을 잘라내 시간을 건너뜀",
+          "인물 위치와 시계 시간이 순간적으로 점프하며 변화"
+        ]
+      },
+      "use": {
+        "ja": "話や作業の間を詰めてテンポを上げるとき、時間の経過を短く示すとき。",
+        "en": "To tighten pauses in talk or work and raise the pace, or to show time passing quickly.",
+        "zh-Hans": "压缩重复动作、口播剪辑。",
+        "ko": "말 사이의 공백이나 반복 작업을 덜어 템포를 높이거나 시간 경과를 경쾌하게 표현할 때"
+      },
+      "tags": [
+        "jump cut",
+        "cut",
+        "time skip",
+        "same framing",
+        "vlog",
+        "ellipsis",
+        "edit"
+      ]
+    },
+    {
+      "no": "18",
+      "slug": "match-cut",
+      "category": "transitions",
+      "name": {
+        "ja": "マッチカット",
+        "en": "Match cut",
+        "zh-Hant": "匹配剪接",
+        "es": "Match cut (corte por coincidencia)",
+        "zh-Hans": "匹配剪辑",
+        "ko": "매치 컷"
+      },
+      "meaning": {
+        "ja": "形や動きをそろえて場面を変える",
+        "en": "Cut on a matching shape or motion",
+        "zh-Hant": "用相同的形狀或動作接到下一個鏡頭",
+        "es": "Cortar sobre una forma o movimiento que coincide",
+        "zh-Hans": "利用相似形状或动作衔接镜头",
+        "ko": "닮은 모양이나 동작을 연결 고리로 삼아 두 장면을 이어 붙이는 편집"
+      },
+      "ask": {
+        "ja": "丸いコーヒーカップから、同じ位置にある満月へマッチカット。",
+        "en": "Match cut from the round coffee cup to a full moon in the same position.",
+        "zh-Hant": "用匹配剪接，從圓形的咖啡杯接到滿月，兩者在畫面中的位置相同。",
+        "es": "Match cut de la taza de café redonda a una luna llena en la misma posición.",
+        "zh-Hans": "从圆咖啡杯匹配剪辑到相同位置的满月。",
+        "ko": "둥근 커피잔에서 같은 위치의 보름달로 매치 컷 전환해 줘."
+      },
+      "summary": {
+        "ja": "投げ上げたボールが、次のカットでは同じ位置・同じ大きさの太陽になる。形をそろえて別の場面へつなぐ。",
+        "en": "A thrown ball becomes, in the next shot, a sun at the same position and size; two different scenes are joined on a matching shape.",
+        "zh-Hans": "让抛出的球到达预定位置，切到另一场景的太阳，切点前后圆形位置与大小一致。",
+        "ko": "던진 공이 다음 컷에서 같은 위치와 크기의 태양으로 이어지며 서로 다른 두 장면이 하나로 연결된다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 2.3秒で直結（0フレーム）。前後で青い円の位置（中心から右120px・上46px）と半径17pxを一致させる",
+          "前の絵（0〜2.3秒）: 固定カメラ（高さ1.4m）。人物（左1.2m・奥7m）が0.5秒から両腕を上げてボールを投げる。3次のイーズアウト（cubic-bezier(0.33,1,0.68,1) 相当）",
+          "ボール: 人物の頭上（高さ2.3m）から一致点へ移動。半径 5px → 17px、途中は最大30px上へふくらむ弧",
+          "後の絵（2.3〜4.7秒）: 別の場所（建物なし・高さ1.2m）。同じ位置の青い円が太陽になり、2.4秒かけて14px下がる",
+          "目印: 半径26pxの青い点線の円を、カットの前後0.7秒だけフェードで表示",
+          "右上に「SHOT 1」→「SHOT 2」。4.7秒でSHOT 1へ直結で戻る"
+        ],
+        "en": [
+          "Join: a straight cut at 2.3 s (0 frames); the blue circle has the same position (120 px right, 46 px above centre) and radius 17 px on both sides",
+          "Outgoing shot (0–2.3 s): fixed camera (height 1.4 m); a person (1.2 m left, 7 m away) throws a ball from 0.5 s, cubic ease-out (about cubic-bezier(0.33,1,0.68,1))",
+          "Ball: travels from above the person's head (2.3 m high) to the match point; radius 5 px → 17 px, on an arc bulging up to 30 px",
+          "Incoming shot (2.3–4.7 s): a different place (no buildings, height 1.2 m); the blue circle in the same spot is now the sun and sinks 14 px over 2.4 s",
+          "Marker: a blue dashed circle of radius 26 px fades in and out within 0.7 s either side of the cut",
+          "Top-right readout shows \"SHOT 1\" → \"SHOT 2\"; at 4.7 s it cuts straight back to SHOT 1"
+        ],
+        "zh-Hans": [
+          "让抛出的球到达预定位置",
+          "切到另一场景的太阳",
+          "切点前后圆形位置与大小一致"
+        ],
+        "ko": [
+          "던져진 공이 목표 위치에 도달하도록 연출",
+          "다른 장면의 태양 컷으로 즉시 전환",
+          "전환 전후 원형 피사체의 위치와 크기를 일치"
+        ]
+      },
+      "use": {
+        "ja": "時間や場所が大きく離れた2つの場面を、形や動きの共通点で意味を持たせてつなぐとき。",
+        "en": "To link two scenes far apart in time or place through a shared shape or motion.",
+        "zh-Hans": "用相似形状连接场景。",
+        "ko": "시간이나 공간이 떨어진 두 장면을 공통된 형태나 움직임으로 감각적으로 연결할 때"
+      },
+      "tags": [
+        "match cut",
+        "graphic match",
+        "shape match",
+        "cut",
+        "transition",
+        "edit"
+      ]
+    },
+    {
+      "no": "19",
+      "slug": "whip-pan",
+      "category": "transitions",
+      "name": {
+        "ja": "ホイップパン",
+        "en": "Whip pan",
+        "zh-Hant": "甩鏡",
+        "es": "Whip pan (barrido rápido)",
+        "zh-Hans": "甩镜头转场",
+        "ko": "휩 팬"
+      },
+      "meaning": {
+        "ja": "素早く振ってブレで次へ",
+        "en": "Fast pan blur into the next shot",
+        "zh-Hant": "快速橫搖，在動態模糊中接到下一個鏡頭",
+        "es": "Un paneo rápido con desenfoque hacia la toma siguiente",
+        "zh-Hans": "快速横摇形成模糊并切入下一镜头",
+        "ko": "카메라를 아주 빠르게 옆으로 휘둘러 모션 블러 속에서 다음 컷으로 넘기는 전환"
+      },
+      "ask": {
+        "ja": "ホイップパンで右へ素早く振って、次の場所へつなぐ。",
+        "en": "Whip pan to the right and land in the next location.",
+        "zh-Hant": "攝影機原地快速往右甩鏡，在動態模糊中接到下一個地點。",
+        "es": "Whip pan hacia la derecha y caer en la siguiente locación.",
+        "zh-Hans": "向右甩镜头，落到下一个地点。",
+        "ko": "오른쪽으로 휩 팬해서 다음 장소에 착지하게 연결해 줘."
+      },
+      "summary": {
+        "ja": "カメラを素早く横に振り、流れてぼけた映像の中で次の場面に入れ替える。",
+        "en": "The camera swings sideways very fast and the next scene is swapped in during the streaked blur.",
+        "zh-Hans": "快速横向甩动镜头，在运动模糊最强处换景，顺着原方向减速停稳。",
+        "ko": "카메라가 좌우로 맹렬히 회전하며 생기는 강한 잔상 블러 속에서 다음 장면으로 자연스럽게 바뀐다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 1.7秒から2.5秒までの0.8秒。前半0.4秒は前の絵を振り出し、後半0.4秒は次の絵が振り込んで止まる",
+          "前半: 前の絵のヨーを 0 → +0.45rad（約26°）、2次のイーズインアウト。後半: 次の絵のヨーを -0.45rad → 0、同じイージング",
+          "入れ替え: 進み50%の瞬間に直結で差し替える。ぶれが最大なので切れ目は見えない",
+          "ぶれ: 前後1.6フレームぶん（30fps）の範囲を9枚描いて平均する",
+          "カメラ: 高さ1.4m。振っている間以外は固定。被写体（Aは人物、Bは車と街）は動かない",
+          "4.7秒ごとに A→B、B→A を交互に行う（往復で9.4秒）。右上に「A → B」「B → A」"
+        ],
+        "en": [
+          "Join: 0.8 s, from 1.7 s to 2.5 s; in the first 0.4 s the outgoing shot swings away, in the last 0.4 s the incoming shot swings in and settles",
+          "First half: outgoing yaw 0 → +0.45 rad (about 26°), quadratic ease-in-out; second half: incoming yaw -0.45 rad → 0, same easing",
+          "Swap: a straight replacement at the 50% point, hidden because the blur is at its strongest",
+          "Blur: 9 renders spread over ±1.6 frames (at 30 fps) are averaged",
+          "Camera: height 1.4 m, fixed except during the swing; the subjects (a person in A, a car and city in B) do not move",
+          "Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows \"A → B\" / \"B → A\""
+        ],
+        "zh-Hans": [
+          "快速横向甩动镜头",
+          "在运动模糊最强处换景",
+          "顺着原方向减速停稳"
+        ],
+        "ko": [
+          "카메라를 수평 방향으로 아주 빠르게 휘두름",
+          "모션 블러가 가장 강한 지점에서 다음 장면으로 교체",
+          "같은 회전 방향으로 감속하며 다음 구도에 안착"
+        ]
+      },
+      "use": {
+        "ja": "勢いを保ったまま場所や話題を切り替えるとき。",
+        "en": "To change location or topic while keeping the energy up.",
+        "zh-Hans": "快速衔接两段动作。",
+        "ko": "텐션과 에너지감을 유지한 채 장소나 화제를 속도감 있게 전환할 때"
+      },
+      "tags": [
+        "whip pan",
+        "swish pan",
+        "motion blur",
+        "fast pan",
+        "transition",
+        "energy"
+      ]
+    },
+    {
+      "no": "20",
+      "slug": "cross-dissolve",
+      "category": "transitions",
+      "name": {
+        "ja": "クロスディゾルブ",
+        "en": "Cross dissolve",
+        "zh-Hant": "交叉溶解",
+        "es": "Fundido encadenado",
+        "zh-Hans": "交叉溶解",
+        "ko": "크로스 디졸브"
+      },
+      "meaning": {
+        "ja": "前後の映像を重ねて溶かす",
+        "en": "Blend one shot into the next",
+        "zh-Hant": "一個鏡頭漸漸疊化成下一個",
+        "es": "Mezclar una toma con la siguiente",
+        "zh-Hans": "两个镜头逐渐叠化切换",
+        "ko": "앞 장면이 서서히 사라지며 다음 장면과 겹쳐 바뀌는 전환"
+      },
+      "ask": {
+        "ja": "朝の部屋から夜の同じ部屋へ、1秒のクロスディゾルブ。",
+        "en": "Cross dissolve from the room in the morning to the same room at night, 1 second.",
+        "zh-Hant": "用 1 秒的交叉溶解，從早晨的房間轉到同一個房間的夜晚。",
+        "es": "Fundido encadenado del cuarto en la mañana al mismo cuarto de noche, 1 segundo.",
+        "zh-Hans": "用 1 s 的交叉溶解，从清晨房间切换到同一房间的夜景。",
+        "ko": "아침 방에서 밤이 된 같은 방으로 1초 동안 크로스 디졸브로 넘어가 줘."
+      },
+      "summary": {
+        "ja": "前の絵に次の絵を重ね、不透明度を上げていって入れ替える。途中は2つの絵が透けて重なる。",
+        "en": "The next picture is laid over the current one and its opacity rises until it takes over; both show through each other midway.",
+        "zh-Hans": "把下一镜叠在当前画面上，逐渐提高下一镜的不透明度，中段两幅画面同时可见。",
+        "ko": "다음 장면이 현재 장면 위에 겹쳐지며 불투명도가 서서히 올라가 중간에 두 장면이 함께 비친다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 1.5秒から3.0秒までの1.5秒。次の絵の不透明度を 0 → 100%",
+          "イージング: 2次のイーズインアウト（cubic-bezier(0.45,0,0.55,1) 相当）。中間の2.25秒で50%",
+          "前の絵は不透明のまま下に置き、その上に次の絵を重ねる（前の絵を先に消さない）",
+          "カメラ: 両方の絵とも固定（Aは高さ1.4m、Bは高さ1.6m・ピッチ+0.1rad）。被写体も動かない",
+          "0〜1.5秒は前の絵だけ、3.0〜4.7秒は次の絵だけを見せる",
+          "4.7秒ごとに A→B、B→A を交互に行う（往復で9.4秒）。右上に「A → B」「B → A」"
+        ],
+        "en": [
+          "Join: 1.5 s, from 1.5 s to 3.0 s; the incoming picture's opacity goes 0 → 100%",
+          "Easing: quadratic ease-in-out (about cubic-bezier(0.45,0,0.55,1)); 50% at 2.25 s",
+          "The outgoing picture stays fully opaque underneath and the incoming one is drawn on top (the outgoing one is not faded out first)",
+          "Camera: fixed in both pictures (A at height 1.4 m; B at height 1.6 m, pitch +0.1 rad); the subjects do not move either",
+          "Only the outgoing picture shows for 0–1.5 s, only the incoming one for 3.0–4.7 s",
+          "Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows \"A → B\" / \"B → A\""
+        ],
+        "zh-Hans": [
+          "把下一镜叠在当前画面上",
+          "逐渐提高下一镜的不透明度",
+          "中段两幅画面同时可见"
+        ],
+        "ko": [
+          "다음 컷을 현재 화면 위에 중첩 배치",
+          "다음 컷의 불투명도를 0에서 100%로 서서히 증가",
+          "중간 구간에서 두 장면이 반투명하게 겹쳐 보임"
+        ]
+      },
+      "use": {
+        "ja": "時間の経過や場所の移動を穏やかに伝えるとき、回想へ入るとき。",
+        "en": "To convey a gentle passage of time or change of place, or to move into a memory.",
+        "zh-Hans": "回忆、柔和时间过渡。",
+        "ko": "부드러운 시간 경과나 공간 이동, 회상 장면으로 넘어갈 때"
+      },
+      "tags": [
+        "cross dissolve",
+        "dissolve",
+        "crossfade",
+        "fade",
+        "opacity",
+        "blend",
+        "transition"
+      ]
+    },
+    {
+      "no": "21",
+      "slug": "wipe",
+      "category": "transitions",
+      "name": {
+        "ja": "ワイプ",
+        "en": "Wipe",
+        "zh-Hant": "擦除轉場",
+        "es": "Cortinilla (wipe)",
+        "zh-Hans": "划像转场",
+        "ko": "와이프"
+      },
+      "meaning": {
+        "ja": "境目が横切って画面が入れ替わる",
+        "en": "A moving edge replaces the shot",
+        "zh-Hant": "一條移動的邊界把畫面換掉",
+        "es": "Un borde que avanza reemplaza la toma",
+        "zh-Hans": "移动的边界逐步替换画面",
+        "ko": "움직이는 경계선이 화면을 밀어내며 다음 장면으로 교체하는 전환"
+      },
+      "ask": {
+        "ja": "左から右へのワイプで、次の場面に入れ替える。",
+        "en": "Wipe from left to right into the next scene.",
+        "zh-Hant": "用由左往右的擦除轉場，讓畫面換成下一個場景。",
+        "es": "Cortinilla de izquierda a derecha hacia la siguiente escena.",
+        "zh-Hans": "从左向右划像，切换到下一场景。",
+        "ko": "왼쪽에서 오른쪽으로 와이프해서 다음 장면으로 전환해 줘."
+      },
+      "summary": {
+        "ja": "縦の境界線が左から右へ動き、通過した側から次の絵に置き換わる。",
+        "en": "A vertical edge moves from left to right and the next picture replaces the current one behind it.",
+        "zh-Hans": "从左侧引入一条垂直边界，让边界向右移动，边界后方替换为下一镜。",
+        "ko": "세로 경계선이 왼쪽에서 오른쪽으로 지나가며 그 뒤로 다음 장면이 현재 화면을 대체한다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 1.7秒から2.8秒までの1.1秒。境界線が左端の外（x=-4px）から右端の外（x=543px）へ移動",
+          "イージング: 3次のイーズインアウト（cubic-bezier(0.65,0,0.35,1) 相当）",
+          "境界線の左側に次の絵、右側に前の絵を表示。どちらの絵も位置は動かさない（押し出しではなく切り抜き）",
+          "境界: 幅4pxの青い縦線を、移動中だけ表示",
+          "カメラ: 両方の絵とも固定。被写体も動かない",
+          "4.7秒ごとに A→B、B→A を交互に行う（往復で9.4秒）。右上に「A → B」「B → A」"
+        ],
+        "en": [
+          "Join: 1.1 s, from 1.7 s to 2.8 s; the edge travels from just outside the left side (x = -4 px) to just outside the right side (x = 543 px)",
+          "Easing: cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))",
+          "The incoming picture shows left of the edge and the outgoing one right of it; neither picture moves (a reveal by clipping, not a push)",
+          "Edge: a 4 px blue vertical line, visible only while it is moving",
+          "Camera: fixed in both pictures; the subjects do not move either",
+          "Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows \"A → B\" / \"B → A\""
+        ],
+        "zh-Hans": [
+          "从左侧引入一条垂直边界",
+          "让边界向右移动",
+          "边界后方替换为下一镜"
+        ],
+        "ko": [
+          "화면 왼쪽에서 세로 경계선을 등장",
+          "경계선을 오른쪽 끝까지 일정하게 이동",
+          "경계선이 지나간 영역을 다음 장면으로 교체"
+        ]
+      },
+      "use": {
+        "ja": "場面や話題の区切りをはっきり見せたいとき、比較の前後を切り替えるとき。",
+        "en": "To mark a clear change of scene or topic, or to switch between the two sides of a comparison.",
+        "zh-Hans": "前后对比、分段叙事。",
+        "ko": "장면이나 주제의 명확한 전환을 보여 주거나 전후 비교를 나눌 때"
+      },
+      "tags": [
+        "wipe",
+        "linear wipe",
+        "reveal",
+        "clip",
+        "edge",
+        "left to right",
+        "transition"
+      ]
+    },
+    {
+      "no": "22",
+      "slug": "smash-cut",
+      "category": "transitions",
+      "name": {
+        "ja": "スマッシュカット",
+        "en": "Smash cut",
+        "zh-Hant": "Smash cut",
+        "es": "Smash cut (corte brusco)",
+        "zh-Hans": "突切",
+        "ko": "스매시 컷"
+      },
+      "meaning": {
+        "ja": "対照的な場面へ前触れなく切り替える",
+        "en": "Abrupt cut to a contrasting scene",
+        "zh-Hant": "突然切到反差很大的場景",
+        "es": "Corte abrupto a una escena que contrasta",
+        "zh-Hans": "突然切到反差强烈的场景",
+        "ko": "분위기가 정반대인 장면으로 예고 없이 뚝 잘라 전환하는 편집"
+      },
+      "ask": {
+        "ja": "静かな寝室から、騒がしい交差点へスマッシュカット。",
+        "en": "Smash cut from the quiet bedroom to a noisy intersection.",
+        "zh-Hant": "用 Smash cut 從安靜的臥室直接切到吵雜的十字路口。",
+        "es": "Smash cut del dormitorio silencioso a una intersección ruidosa.",
+        "zh-Hans": "从安静的卧室突切到嘈杂的路口。",
+        "ko": "조용한 침실에서 시끄러운 교차로로 스매시 컷으로 확 넘겨 줘."
+      },
+      "summary": {
+        "ja": "人物が寝ている静かな場面から、前触れなく激しい場面へ直結で切り替える。音量メーターも一気に上がる。",
+        "en": "A quiet scene of a person asleep cuts with no warning straight to an intense one; the volume meter jumps at the same moment.",
+        "zh-Hans": "先保持安静的睡眠场景，直接硬切到激烈画面，音量表同时跃升。",
+        "ko": "잠든 고요한 장면이 예고 없이 격렬한 장면으로 즉시 전환되며 음량 미터도 단번에 치솟는다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 2.4秒で直結（0フレーム）。つなぎの効果は入れず、前後の落差で見せる",
+          "前の絵（0〜2.4秒）: 固定カメラ（高さ1.2m、焦点距離330px）。7m先で横になった人物、「z」の文字が3つ浮かんで消える。音量メーターは8段中ほぼ0〜1段（0.08±0.04）",
+          "後の絵（2.4〜4.2秒）: 焦点距離を2.6倍（858px）にして寄り、ロール -0.12rad（約-7°）で傾ける。人物は両腕を上げ、放射状の青い線18本",
+          "後の絵の揺れ: ロール ±0.03rad（毎秒約6回）と ヨー ±0.006rad（毎秒約8回）で振る。音量メーターは0.85±0.15でほぼ満杯",
+          "戻り: 最後の0.5秒で静かな絵へクロスフェード（2次のイーズインアウト）",
+          "右上に「♪ 静か」→「♪ 大音量」"
+        ],
+        "en": [
+          "Join: a straight cut at 2.4 s (0 frames); no transition effect, the contrast does the work",
+          "Outgoing shot (0–2.4 s): fixed camera (height 1.2 m, focal length 330 px); a person lying down 7 m away, three \"z\" letters float up and fade; volume meter at about 0–1 of 8 bars (0.08±0.04)",
+          "Incoming shot (2.4–4.2 s): focal length 2.6× (858 px) for a tight framing, rolled -0.12 rad (about -7°); the person has both arms raised, with 18 radial blue lines",
+          "Shake in the incoming shot: roll ±0.03 rad (about 6 cycles per second) and yaw ±0.006 rad (about 8 per second); volume meter at 0.85±0.15, nearly full",
+          "Return: cross-fade back to the quiet shot over the last 0.5 s (quadratic ease-in-out)",
+          "Top-right readout shows \"♪ 静か\" (quiet) → \"♪ 大音量\" (loud)"
+        ],
+        "zh-Hans": [
+          "先保持安静的睡眠场景",
+          "直接硬切到激烈画面",
+          "音量表同时跃升"
+        ],
+        "ko": [
+          "조용하게 잠든 침실 장면을 잠시 유지",
+          "예고나 페이드 없이 격렬한 장면으로 하드 컷 전환",
+          "전환 순간 볼륨 미터가 급격히 상승"
+        ]
+      },
+      "use": {
+        "ja": "笑いや驚きを作るとき。静と動、予想と現実の落差を一瞬で見せるとき。",
+        "en": "For comedy or shock, showing in an instant the gap between calm and chaos or between expectation and reality.",
+        "zh-Hans": "反差突切、喜剧节奏。",
+        "ko": "고요함과 혼란, 기대와 현실의 극명한 대비로 코미디나 충격을 연출할 때"
+      },
+      "tags": [
+        "smash cut",
+        "hard cut",
+        "abrupt",
+        "contrast",
+        "quiet to loud",
+        "comedy",
+        "transition"
+      ]
+    },
+    {
+      "no": "23",
+      "slug": "j-cut",
+      "category": "transitions",
+      "name": {
+        "ja": "Jカット",
+        "en": "J-cut",
+        "zh-Hant": "J-cut",
+        "es": "Corte J (J-cut)",
+        "zh-Hans": "J 型剪辑",
+        "ko": "J-컷"
+      },
+      "meaning": {
+        "ja": "次の場面の音が先に聞こえる",
+        "en": "Next scene's audio starts first",
+        "zh-Hant": "下一場的聲音先進來",
+        "es": "El audio de la escena siguiente empieza antes",
+        "zh-Hans": "下一场景的声音先于画面进入",
+        "ko": "다음 장면의 소리가 화면보다 먼저 들리기 시작하는 편집 기법"
+      },
+      "ask": {
+        "ja": "Jカットで、次の場面の波の音を先に聞かせてから、海の映像に切り替える。",
+        "en": "J-cut: let the sound of waves from the next scene start before cutting to the sea.",
+        "zh-Hant": "J-cut：先讓下一場的海浪聲響起，再切到海的畫面。",
+        "es": "Corte J: que el sonido de las olas de la siguiente escena empiece antes de cortar al mar.",
+        "zh-Hans": "用 J 型剪辑先引入下一场景的海浪声，再切换到海面。",
+        "ko": "J-컷으로 바다 화면이 나오기 전에 다음 장면의 파도 소리를 먼저 들려 줘."
+      },
+      "summary": {
+        "ja": "映像が切り替わる前に、次の場面の音が先に入る。上に映像、下に映像と音のタイムラインを表示する。",
+        "en": "The next scene's audio starts before the picture changes; the picture is shown on top with video and audio timelines below.",
+        "zh-Hans": "下一场景的声音提前进入，短暂保留当前画面，随后再切换视频轨道。",
+        "ko": "화면이 바뀌기 전에 다음 장면의 소리가 먼저 시작되며, 하단 타임라인에 영상과 오디오 트랙이 표시된다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 映像は直結。音だけ映像より先に次の場面（B）へ切り替える。ずれはタイムライン全体の20%（0.72秒）",
+          "再生ヘッド: 0.4秒から4.0秒まで3.6秒かけて等速で左から右へ。音の切り替えは35%（約1.66秒）、映像の切り替えは55%（約2.38秒）",
+          "ずれている区間（35〜55%）は、映像がAのまま音だけBになる。区間を薄い青の帯と青い点線2本で強調",
+          "画面構成: 上134pxが映像（固定カメラ・被写体は動かない）、下74pxが「映像」「音」の2段のタイムライン（A＝灰色、B＝薄い青、音の段に波形）",
+          "表示: 映像の左下に「映像A / 映像B」、右下に今流れている音（「♪ Aの音」灰色 →「♪ Bの音」青）",
+          "戻り: 最後の0.5秒で開始状態へクロスフェード（1周4.7秒）"
+        ],
+        "en": [
+          "Join: the picture is a straight cut; only the audio switches to the next scene (B) before the picture does. The offset is 20% of the timeline (0.72 s)",
+          "Playhead: moves left to right at constant speed over 3.6 s (0.4 s to 4.0 s); audio switches at 35% (about 1.66 s), picture at 55% (about 2.38 s)",
+          "In the offset section (35–55%) the picture is still A while the audio is already B; the section is marked with a pale blue band and two blue dashed lines",
+          "Layout: the top 134 px is the picture (fixed camera, subjects do not move); the bottom 74 px holds two timeline rows, video and audio (A grey, B pale blue, waveform on the audio row)",
+          "Labels: \"映像A / 映像B\" (video A / B) at bottom left of the picture; the audio now playing at bottom right (\"♪ Aの音\" grey → \"♪ Bの音\" blue)",
+          "Return: cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)"
+        ],
+        "zh-Hans": [
+          "下一场景的声音提前进入",
+          "短暂保留当前画面",
+          "随后再切换视频轨道"
+        ],
+        "ko": [
+          "다음 장면의 오디오를 화면 전환보다 먼저 재생",
+          "짧은 시간 동안 이전 장면의 영상을 그대로 유지",
+          "오디오가 이어지는 가운데 비디오 트랙을 다음 장면으로 전환"
+        ]
+      },
+      "use": {
+        "ja": "次の場面への期待を先に作りたいとき、会話や場面転換を自然につなぐとき。",
+        "en": "To build anticipation for the next scene, or to make a change of scene or speaker feel natural.",
+        "zh-Hans": "声音先入、引出下一幕。",
+        "ko": "다음 장면에 대한 기대감을 높이거나 장면과 화자 전환을 자연스럽게 이어 줄 때"
+      },
+      "tags": [
+        "j-cut",
+        "j cut",
+        "split edit",
+        "audio lead",
+        "sound first",
+        "audio transition",
+        "edit"
+      ]
+    },
+    {
+      "no": "24",
+      "slug": "l-cut",
+      "category": "transitions",
+      "name": {
+        "ja": "Lカット",
+        "en": "L-cut",
+        "zh-Hant": "L-cut",
+        "es": "Corte L (L-cut)",
+        "zh-Hans": "L 型剪辑",
+        "ko": "L-컷"
+      },
+      "meaning": {
+        "ja": "前の場面の音が後まで残る",
+        "en": "Previous scene's audio carries over",
+        "zh-Hant": "上一場的聲音延續過來",
+        "es": "El audio de la escena anterior sigue sonando",
+        "zh-Hans": "前一场景的声音延续到下一画面",
+        "ko": "화면이 바뀐 뒤에도 이전 장면의 소리가 잠시 이어지는 편집 기법"
+      },
+      "ask": {
+        "ja": "Lカットで、彼女の話し声を残したまま、聞き手の顔に切り替える。",
+        "en": "L-cut: keep her voice going while cutting to the listener's face.",
+        "zh-Hant": "L-cut：切到聽她說話的人的臉，同時讓她的聲音繼續播放。",
+        "es": "Corte L: que su voz siga mientras cortamos a la cara de quien escucha.",
+        "zh-Hans": "用 L 型剪辑保留她的说话声，同时切到听者的脸。",
+        "ko": "L-컷으로 그녀의 목소리는 계속 들리게 두고 화면만 듣는 사람 얼굴로 넘겨 줘."
+      },
+      "summary": {
+        "ja": "映像が次の場面に切り替わったあとも、前の場面の音がしばらく残る。上に映像、下に映像と音のタイムラインを表示する。",
+        "en": "The previous scene's audio carries on for a while after the picture has changed; the picture is shown on top with video and audio timelines below.",
+        "zh-Hans": "先切换到下一镜画面，上一镜的声音继续播放，稍后再切换音频轨道。",
+        "ko": "화면이 다음 컷으로 바뀐 후에도 이전 장면의 소리가 잠시 이어지며, 하단에 타임라인이 함께 표시된다."
+      },
+      "spec": {
+        "ja": [
+          "つなぎ方: 映像は直結。音だけ映像より後に次の場面（B）へ切り替える。ずれはタイムライン全体の20%（0.72秒）",
+          "再生ヘッド: 0.4秒から4.0秒まで3.6秒かけて等速で左から右へ。映像の切り替えは55%（約2.38秒）、音の切り替えは75%（約3.10秒）",
+          "ずれている区間（55〜75%）は、映像がBになっても音はAのまま。区間を薄い青の帯と青い点線2本で強調",
+          "画面構成: 上134pxが映像（固定カメラ・被写体は動かない）、下74pxが「映像」「音」の2段のタイムライン（A＝灰色、B＝薄い青、音の段に波形）",
+          "表示: 映像の左下に「映像A / 映像B」、右下に今流れている音（「♪ Aの音」灰色 →「♪ Bの音」青）",
+          "戻り: 最後の0.5秒で開始状態へクロスフェード（1周4.7秒）"
+        ],
+        "en": [
+          "Join: the picture is a straight cut; only the audio switches to the next scene (B) after the picture does. The offset is 20% of the timeline (0.72 s)",
+          "Playhead: moves left to right at constant speed over 3.6 s (0.4 s to 4.0 s); picture switches at 55% (about 2.38 s), audio at 75% (about 3.10 s)",
+          "In the offset section (55–75%) the picture is already B while the audio is still A; the section is marked with a pale blue band and two blue dashed lines",
+          "Layout: the top 134 px is the picture (fixed camera, subjects do not move); the bottom 74 px holds two timeline rows, video and audio (A grey, B pale blue, waveform on the audio row)",
+          "Labels: \"映像A / 映像B\" (video A / B) at bottom left of the picture; the audio now playing at bottom right (\"♪ Aの音\" grey → \"♪ Bの音\" blue)",
+          "Return: cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)"
+        ],
+        "zh-Hans": [
+          "先切换到下一镜画面",
+          "上一镜的声音继续播放",
+          "稍后再切换音频轨道"
+        ],
+        "ko": [
+          "비디오 트랙을 먼저 다음 장면으로 전환",
+          "이전 장면의 오디오는 끊기지 않고 계속 재생",
+          "잠시 후 오디오 트랙을 다음 장면 소리로 전환"
+        ]
+      },
+      "use": {
+        "ja": "話している人の声を残したまま、聞き手の反応や関連する映像を見せるとき。",
+        "en": "To keep a speaker's voice running while showing the listener's reaction or related footage.",
+        "zh-Hans": "声音延续、对话反应镜头。",
+        "ko": "화자의 목소리를 유지한 채 듣는 사람의 표정이나 관련 인서트 화면을 보여 줄 때"
+      },
+      "tags": [
+        "l-cut",
+        "l cut",
+        "split edit",
+        "audio lag",
+        "sound carries over",
+        "audio transition",
+        "edit"
+      ]
+    }
+  ]
+}

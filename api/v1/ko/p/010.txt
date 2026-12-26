@@ -1,0 +1,12 @@
+Motion Prompt #010의 「오버슈트」(Overshoot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 목표 지점을 살짝 지나쳤다가 되돌아오며 안착하는 움직임
+구현 단계:
+- 바늘이 목표 눈금을 향해 빠르게 회전
+- 목표 지점을 살짝 지나친 뒤 반대 방향으로 복귀
+- 진폭을 점차 줄이며 목표 위치에 안착
+활용 장면: 도착하는 요소에 생동감과 탄력 있는 피드백을 더하고 싶을 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#010
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/010.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

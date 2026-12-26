@@ -1,0 +1,12 @@
+Motion Prompt #253의 「스크래치 카드」(Scratch to reveal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 문질러 코팅을 벗기면 아래 숨겨진 내용이 드러나는 효과
+구현 단계:
+- 오프스크린 레이어에 스크래치 코팅막을 얹고 아래에 당첨 화면을 배치한다
+- 드래그 경로를 따라 destination-out 합성으로 긁힌 부분만 투명하게 지운다
+- 일정 면적 이상 긁히면 남은 코팅을 페이드아웃하고 결과 문구를 탄성 강조한다
+활용 장면: 프로모션 캠페인, 쿠폰, 경품 추첨에서 사용자가 직접 결과를 열어 보게 할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#253
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/253.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

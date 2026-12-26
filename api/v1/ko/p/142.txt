@@ -1,0 +1,12 @@
+Motion Prompt #142의 「유리 깨짐」(Shatter) 효과를 내 프로젝트에 적용해 주세요.
+효과: 유리처럼 금이 가고 조각이 흩어지며 다음 화면이 드러나는 전환
+구현 단계:
+- 충격 지점을 중심으로 방사형 균열 선 먼저 생성
+- 균열을 따라 이전 화면을 여러 파편 조각으로 분할
+- 파편이 중력과 회전으로 흩어지며 아래쪽 다음 화면 공개
+활용 장면: 충격, 파괴, 반전처럼 강렬한 임팩트로 타이틀이나 결과를 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#142
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/142.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

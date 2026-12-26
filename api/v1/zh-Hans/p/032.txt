@@ -1,0 +1,12 @@
+请参考 Motion Prompt #032，为我的项目制作「滑动变焦」（Dolly zoom (Vertigo)）。
+效果：主体大小不变，背景发生透视变化
+参考示例的实现步骤：
+- 相机向后拉远
+- 按相同比例增加焦距
+- 人物大小不变，背景向前挤压
+适用场景：希区柯克变焦、眩晕感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#032
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/032.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

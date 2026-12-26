@@ -1,0 +1,29 @@
+// Motion Prompt #027 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#027
+//
+// 推镜头 / Dolly in
+// 专题: camera (运镜与转场) · element 03 · 分类: 镜头运动
+// 效果: 相机整体向主体靠近
+// 效果拆解:
+//   - 保持焦距不变
+//   - 让相机向主体推进
+//   - 近景迅速放大，远山变化很小
+// 原版技术参数（英文）：
+//   - Camera: moves forward (in depth) 0 m → 5.8 m; height 1.5 m, direction and focal length (330 px, shown as 24mm) fixed
+//   - Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person stands still 8 m ahead; distance goes 8 m → 2.2 m, so they appear about 3.6× larger
+//   - Parallax: a foreground post (1.5 m left, 3.6 m deep) and a rock (1.6 m right, 4.8 m deep) pass out of frame; mountains 120 m+ away stay almost the same size
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - The top-right readout stays at 24mm (the difference from 04 Zoom in)
+// 适用场景: 靠近人物、增强纵深。
+// 关键词: dolly, dolly in, push in, track in, move forward, parallax, camera move
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#027
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 03
+// 03 ドリーイン: カメラ位置が前へ（手前は大きく、奥はほぼそのまま）
+CELLS[2] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ z: lerp(0, 5.8, p) }), { person: { z: 8 }, fg: [[-1.5, 3.6], [1.6, 4.8, 'rock']] }),
+  p => mm(F0)));

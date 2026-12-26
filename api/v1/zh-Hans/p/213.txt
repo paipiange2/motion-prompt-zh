@@ -1,0 +1,12 @@
+请参考 Motion Prompt #213，为我的项目制作「黏土动画风」（Clay animation style）。
+效果：用黏土捏成、留着指纹的立体造型
+参考示例的实现步骤：
+- 把景物捏成立体泥塑
+- 让边角略显圆润
+- 保留指纹与黏土质感
+适用场景：定格动画、童趣造型。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#213
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/213.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

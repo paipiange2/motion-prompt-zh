@@ -1,0 +1,66 @@
+// Motion Prompt #224 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#224
+//
+// 피쉬본 다이어그램 (특성요인도) / Fishbone diagram
+// 팩: diagram (프레젠테이션 도표와 차트) · element 08 · 카테고리: 생각을 정리하는 도표
+// 효과: 생선 뼈 모양으로 결과의 원인을 분류하는 도표
+// 효과 단계:
+//   - 오른쪽 결과 박스를 향해 수평 중심 축을 그린다
+//   - 중심 축 위아래에서 대각선 대분류 뼈대를 연결한다
+//   - 각 대분류 뼈대에 세부 원인을 나타내는 가로 잔가지를 붙인다
+// 원본 기술 파라미터 (영어):
+//   - Spine: after the tail (0.35–0.6 s), a line from x = 52 to x = 404 (dark gray, 3 px, 14 px head) grows from 0.45 s to 1.0 s; the head, a 92×56 px blue box reading "結果" (result), pops in at 0.95 s
+//   - Bones: six bones from x = 150, 258 and 366 on the spine, slanting up-left and down-left (62 px across, 80 px up or down, mid blue, 3 px), drawn over 0.35 s from 1.1 s, 0.14 s per column, the lower ones 0.07 s later
+//   - Side bones: at 36% and 68% along each bone, a 26 px horizontal line to the left (gray, 2.5 px), growing over 0.22 s just after the bone, 0.08 s apart
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 하나의 문제나 결과에 대해 원인을 유형별로 체계화해 분석할 때.
+// 태그: fishbone, fishbone diagram, ishikawa, cause and effect, root cause, causes, quality
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#224
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 08
+// 08 フィッシュボーン図: a spine runs right to the head (the result); slanted bones join it from above
+// and below, each with small side bones (the causes)
+function fishbone(k, w, h, u) {
+  bg(k, w, h);
+  k.globalAlpha = fade(u);
+  const y = h / 2, x0 = 52, x1 = 404, hx = 452;
+  // tail
+  const ta = easeOut(P(u, 0.35, 0.6));
+  if (ta > 0) {
+    k.save(); k.globalAlpha *= ta; pen(k, C.mark, 3);
+    k.beginPath(); k.moveTo(x0 - 26, y - 22); k.lineTo(x0, y); k.lineTo(x0 - 26, y + 22); k.stroke(); k.restore();
+  }
+  // spine
+  const sp = easeInOut(P(u, 0.45, 1.0));
+  if (sp > 0) { pen(k, C.mark, 3); trace(k, [[x0, y], [x1, y]], sp, 14, C.mark); }
+  // head
+  const hs = pop(u, 0.95);
+  if (hs > 0.01) {
+    k.save(); k.translate(hx, y); k.scale(hs, hs);
+    k.fillStyle = C.blue; rr(k, -38, -28, 92, 56, 12); k.fill();
+    txt(k, '结果', 8, 1, `700 20px ${FONT}`, '#FFFFFF', 'center', 'middle');
+    k.restore();
+  }
+  // big bones: root on the spine at bx, tip up-left / down-left
+  const bones = [[150, -1], [258, -1], [366, -1], [150, 1], [258, 1], [366, 1]];
+  bones.forEach(([bx, sd], i) => {
+    const a = 1.1 + (i % 3) * 0.14 + (sd > 0 ? 0.07 : 0);
+    const t = easeInOut(P(u, a, a + 0.35));
+    if (t <= 0) return;
+    const tip = [bx - 62, y + sd * 80];
+    pen(k, C.blueM, 3); trace(k, [[bx, y], tip], t);
+    // small bones (horizontal, pointing left) at 1/3 and 2/3 of the bone
+    [0.36, 0.68].forEach((f, j) => {
+      const st = easeOut(P(u, a + 0.38 + j * 0.08, a + 0.6 + j * 0.08));
+      if (st <= 0) return;
+      const px = lerp(tip[0], bx, f), py = lerp(tip[1], y, f);
+      pen(k, C.g4, 2.5); k.beginPath(); k.moveTo(px, py); k.lineTo(px - 26 * st, py); k.stroke();
+    });
+  });
+  k.globalAlpha = 1;
+}
+CELLS[7] = fishbone;

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #071，为我的项目制作「徽标」（Badge）。
+效果：用小圆点或数字显示数量
+参考示例的实现步骤：
+- 在铃铛上叠加圆形徽标
+- 新消息到达时从 1 递增到 3
+- 点击铃铛清除数字
+适用场景：未读消息提醒。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#071
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/071.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

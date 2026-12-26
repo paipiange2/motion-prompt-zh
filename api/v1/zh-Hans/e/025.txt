@@ -1,0 +1,29 @@
+// Motion Prompt #025 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#025
+//
+// 水平摇镜头 / Pan
+// 专题: camera (运镜与转场) · element 01 · 分类: 镜头运动
+// 效果: 机位固定，向左或右转动镜头
+// 效果拆解:
+//   - 固定机位和焦距
+//   - 镜头由左向右水平转动
+//   - 远近景物一起横向滑过
+// 原版技术参数（英文）：
+//   - Camera: position fixed (height 1.5 m); yaw only, -0.32 rad → +0.32 rad (-18° → +18°, about 37° in total)
+//   - Timing: rotate from 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person (about 1.8 m tall) stands still 8 m ahead and slides right-to-left in frame
+//   - No parallax: mountains, buildings, trees and the person all shift by the same angle (focal length 330 px on a 539×208 card)
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - Top-right readout shows the angle in whole degrees (-18° → +18°)
+// 适用场景: 展示横向环境。
+// 关键词: pan, panning, yaw, rotate, horizontal, camera move, reveal
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#025
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 01
+// 01 パン: 回転なので全ての層が同じだけ横に流れる
+CELLS[0] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ yaw: lerp(-0.32, 0.32, p) }), { person: { x: 0, z: 8 } }),
+  p => `${Math.round(lerp(-0.32, 0.32, p) * 57.3)}°`.replace(/^(\d)/, '+$1')));

@@ -1,0 +1,12 @@
+Motion Prompt #128의 「스톱모션 스타일」(Stop-motion style) 효과를 내 프로젝트에 적용해 주세요.
+효과: 프레임을 줄여 뚝뚝 끊기듯 움직이게 하는 연출
+구현 단계:
+- 별의 점프 움직임을 이산적인 포즈로 분할
+- 보간 없이 초당 약 8프레임 간격으로 화면 갱신
+- 프레임마다 미세한 위치·각도 흔들림과 잔상 추가
+활용 장면: 수공예 느낌이나 클레이 애니메이션·콜라주 스타일의 투박한 감성을 낼 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#128
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/128.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

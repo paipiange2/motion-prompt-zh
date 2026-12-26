@@ -1,0 +1,12 @@
+Motion Prompt #064의 「페이지네이션」(Pagination) 효과를 내 프로젝트에 적용해 주세요.
+효과: 번호 버튼을 눌러 여러 페이지로 나뉜 목록을 이동하는 컴포넌트
+구현 단계:
+- 페이지 번호 2와 3을 순서대로 클릭
+- 파란 원형 마커가 현재 페이지 번호로 이동
+- 목록 콘텐츠를 갱신한 뒤 첫 페이지로 복귀
+활용 장면: 검색 결과나 게시글 같은 긴 목록을 페이지 번호로 나누어 탐색하게 할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#064
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/064.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

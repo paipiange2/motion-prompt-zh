@@ -1,0 +1,12 @@
+请参考 Motion Prompt #212，为我的项目制作「纸模型」（Papercraft）。
+效果：纸张折叠粘贴组成的立体模型
+参考示例的实现步骤：
+- 把房屋折成纸盒
+- 用多面体表示树木和太阳
+- 展示纸张折痕、粘贴边与切口
+适用场景：手工模型展示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#212
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/212.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

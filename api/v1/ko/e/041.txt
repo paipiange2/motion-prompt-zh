@@ -1,0 +1,35 @@
+// Motion Prompt #041 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#041
+//
+// 점프 컷 / Jump cut
+// 팩: camera (카메라 워크와 전환) · element 17 · 카테고리: 전환 (트랜지션)
+// 효과: 같은 구도를 유지한 채 중간 시간을 과감히 잘라 건너뛰는 편집
+// 효과 단계:
+//   - 카메라 위치와 프레이밍을 동일하게 유지
+//   - 중간 구간을 잘라내 시간을 건너뜀
+//   - 인물 위치와 시계 시간이 순간적으로 점프하며 변화
+// 원본 기술 파라미터 (영어):
+//   - Join: a straight cut with no effect (0 frames); 5 shots of 0.94 s each (4.7 s ÷ 5)
+//   - Camera: identical position and framing in every shot (height 1.4 m, facing forward); the background does not move by a pixel
+//   - What changes: the person (7 m away) jumps in sideways position, -2.2 m → 1.4 m → -0.4 m → 2.4 m → 0.6 m; in shots 2 and 4 both arms are raised
+//   - Within each shot the person is still (the jump is shown only by the difference in position and pose)
+//   - Top-right clock: 10:02 → 10:17 → 10:41 → 11:06 → 11:30, showing that time was skipped in the same place
+//   - Shot 5 cuts straight back to shot 1
+// 활용 장면: 말 사이의 공백이나 반복 작업을 덜어 템포를 높이거나 시간 경과를 경쾌하게 표현할 때
+// 태그: jump cut, cut, time skip, same framing, vlog, ellipsis, edit
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#041
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 17
+// 17 ジャンプカット（同じ画角で人物の位置と時刻だけ飛ぶ）
+CELLS[16] = shot((k, w, h, u) => {
+  const shots = [[-2.2, 0], [1.4, 1], [-0.4, 0], [2.4, 1], [0.6, 0]];
+  const times = ['10:02', '10:17', '10:41', '11:06', '11:30'];
+  const i = Math.min(4, Math.floor(u / (CYC / 5)));
+  const [x, arm] = shots[i];
+  world(k, w, h, cam({ y: 1.4 }), { person: { x, z: 7, armUp: !!arm } });
+  return times[i];
+});

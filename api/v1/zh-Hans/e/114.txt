@@ -1,0 +1,32 @@
+// Motion Prompt #114 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#114
+//
+// 低调 / Low-key
+// 专题: photo (摄影与布光) · element 18 · 分类: 色调与后期风格
+// 效果: 以暗色为主，只突出受光部分
+// 效果拆解:
+//   - 压暗大部分背景和人物
+//   - 保留一侧轮廓亮光
+//   - 直方图集中在左侧
+// 原版技术参数（英文）：
+//   - Scene 3: a bust on the left (head centre x 140, y 82, radius 28 px) and hills, a house, trees and the sun (x 432, y 54, radius 15 px) on the right. 
+//   - Colour: sky #FAF9F7 → #2B2D33, hills → #313339 and #36383E, ground → #24252A, figure → #25272E; the sun and its rings take the sky colour and disappear
+//   - The lit right edge of the bust stays, #FFC75A → #FFB547
+//   - Histogram: peak centre 0.56 → 0.14, width 0.2 → 0.08
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 适用场景: 神秘感、暗色肖像。
+// 关键词: low-key, low key, dark, black background, moody, dramatic, chiaroscuro
+// 尺寸: 539x208 px · 循环时长: 5 s
+// 依赖: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#114
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 18
+// ローキー: 画面の大半が暗く沈み、横からの光が当たる縁だけが浮かぶ
+CELLS[17] = cell((k, u) => {
+  const a = env(u);
+  const LOW = Object.assign({}, DARK, { sun: DARK.sky, glow: DARK.sky, person: '#25272E', lit: '#FFB547' });
+  stageLand(k, pal(BASE, LOW, a));
+  histo(k, lerp(0.56, 0.14, a), lerp(0.2, 0.08, a));
+});

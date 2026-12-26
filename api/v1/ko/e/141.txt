@@ -1,0 +1,35 @@
+// Motion Prompt #141 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#141
+//
+// 픽셀화 전환 / Pixelate
+// 팩: motion2 (모션 그래픽 연출 2) · element 21 · 카테고리: 전환 · 하이라이트
+// 효과: 화면이 굵은 모자이크로 깨졌다가 다음 화면으로 선명해지는 전환
+// 효과 단계:
+//   - 화면의 픽셀 블록 크기를 단계적으로 확대
+//   - 블록이 가장 커진 중간 시점에 다음 장면으로 교체
+//   - 블록 크기를 다시 줄여 새 장면을 선명하게 복원
+// 원본 기술 파라미터 (영어):
+//   - Field scene → city scene → field, 2.35 s each. At 0.2–1.9 s (1.7 s) the block size steps up and back down through 1, 2, 3, 4, 6, 8, 11, 15, 20, 27 and 36 px (coarsest at the midpoint, 1.05 s).
+//   - The first half shows the old scene and the second half the new one; the swap happens at the coarsest step.
+//   - Method: shrink the frame to width ÷ block size with smoothing on, then scale it back up with smoothing off.
+// 활용 장면: 게임풍, 레트로, 디지털 감성의 장면 전환에.
+// 태그: pixelate, mosaic, pixel, transition, retro, 8-bit, scene-change
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#141
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 21
+// 21 ピクセレート（画面がだんだん粗いモザイクになり、いちばん粗いところで切り替わって細かく戻る）
+const SMC = mkCanvas(CW, CH), SMK = SMC.getContext('2d');
+const BLV = [1, 2, 3, 4, 6, 8, 11, 15, 20, 27, 36];
+CELLS[20] = abCell((k, w, h, u, a, b) => {
+  const S = [scField, scCity], p = P(u, TA - 0.3, TB + 0.4), tri = 1 - Math.abs(2 * p - 1), bs = BLV[Math.round(tri * (BLV.length - 1))];
+  const scr = p < 0.5 ? a : b;
+  if (bs <= 1) return S[scr](k, w, h);
+  TK.setTransform(1, 0, 0, 1, 0, 0); TK.globalCompositeOperation = 'source-over'; TK.clearRect(0, 0, w, h); S[scr](TK, w, h);
+  const sw = Math.ceil(w / bs), sh = Math.ceil(h / bs);
+  SMK.setTransform(1, 0, 0, 1, 0, 0); SMK.clearRect(0, 0, CW, CH); SMK.imageSmoothingEnabled = true; SMK.imageSmoothingQuality = 'high'; SMK.drawImage(TMP, 0, 0, sw, sh);
+  k.imageSmoothingEnabled = false; k.drawImage(SMC, 0, 0, sw, sh, 0, 0, sw * bs, sh * bs); k.imageSmoothingEnabled = true;
+});

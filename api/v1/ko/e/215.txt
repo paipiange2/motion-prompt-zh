@@ -1,0 +1,26 @@
+// Motion Prompt #215 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#215
+//
+// 신스웨이브 / Synthwave
+// 팩: artstyle (이미지 생성용 화풍) · element 23 · 카테고리: 디지털·입체·소재
+// 효과: 1980년대풍 네온 격자와 줄무늬 석양이 어우러진 레트로 퓨처리즘
+// 효과 단계:
+//   - 보라·청록빛으로 빛나는 원근 네온 격자 바닥을 깐다
+//   - 배경에 가로 줄무늬가 새겨진 커다란 석양을 배치한다
+//   - 집과 나무 등 주요 형태를 네온 윤곽선으로 강조한다
+// 원본 기술 파라미터 (영어):
+//   - Color: purple, cyan and pink neon
+//   - Look: a neon grid for the ground, a big sunset with horizontal stripes, neon outlines
+//   - Feel: 1980s retro-futurism
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out) (this sample is cropped taller so the grid on the ground shows)
+// 활용 장면: 레트로 퓨처리즘 감성의 음악 앨범 커버, 게임, 이벤트 비주얼.
+// 태그: synthwave, retrowave, 80s, neon grid, outrun, retro
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#215
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 23
+// シンセウェイヴ: 80年代風のネオンの格子と縞の夕日（地面の格子を写すため、切り出し位置が違う下絵を使う）
+CELLS[22] = (k, w, h, u) => gafu(k, w, h, u, '23');

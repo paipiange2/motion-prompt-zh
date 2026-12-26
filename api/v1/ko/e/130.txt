@@ -1,0 +1,35 @@
+// Motion Prompt #130 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#130
+//
+// 웨이브 텍스트 / Wave text
+// 팩: motion2 (모션 그래픽 연출 2) · element 10 · 카테고리: 텍스트 · 도형 연출
+// 효과: 글자들이 파도처럼 차례대로 오르내리는 효과
+// 효과 단계:
+//   - 단어를 개별 글자 단위로 분리
+//   - 각 글자에 동일한 진폭의 상하 사인파 움직임 적용
+//   - 글자마다 위상을 조금씩 늦춰 연속적인 파도 리듬 형성
+// 원본 기술 파라미터 (영어):
+//   - "WAVE TEXT" (70 px, bold, 4 px letter spacing). Three waves per 4.7 s (1.567 s per wave).
+//   - Vertical offset of letter i = −28·sin(φ − 0.62i), with φ = 2π × 3 × time ÷ 4.7 (each letter lags the previous by 0.62 rad).
+//   - Rising letters stretch vertically (1 + 0.06·s) and shift from white towards yellow (s is the sine value, clamped to 0–1 for the colour).
+//   - A shadow ellipse under each letter shrinks as the letter rises.
+// 활용 장면: 로고, 짧은 제목, 음악 리듬에 맞춘 자막에 경쾌함과 생동감을 줄 때.
+// 태그: wave-text, wave, text, letters, stagger, bounce, kinetic-type
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#130
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 10
+// 10 ウェーブテキスト（1文字ずつ、波のように順に上下する）
+CELLS[9] = (k, w, h, u) => {
+  stage(k);
+  const f = `800 70px ${DISP}`, cs = chars(k, 'WAVE TEXT', f, 4), Y = h / 2 + 2, ph = 2 * Math.PI * 3 * u / CYC;
+  cs.forEach((c, i) => {
+    if (c.ch === ' ') return;
+    const s = Math.sin(ph - i * 0.62), y = -28 * s;
+    k.fillStyle = 'rgba(0,0,0,.3)'; k.beginPath(); k.ellipse(w / 2 + c.x, Y + 62, c.w * (0.42 - 0.12 * s), 4, 0, 0, 7); k.fill();
+    k.save(); k.translate(w / 2 + c.x, Y + y); k.scale(1, 1 + 0.06 * s); txt(k, c.ch, 0, 0, f, mix('#FFFFFF', C.yel, clamp(s)), 'center', 'middle'); k.restore();
+  });
+};

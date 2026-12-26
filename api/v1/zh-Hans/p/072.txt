@@ -1,0 +1,12 @@
+请参考 Motion Prompt #072，为我的项目制作「空状态」（Empty state）。
+效果：列表没有内容时显示的界面
+参考示例的实现步骤：
+- 删除列表里的两行内容
+- 显示空盒插图和说明文字
+- 提供添加按钮
+适用场景：首次使用、无数据页面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#072
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/072.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

@@ -1,0 +1,12 @@
+Motion Prompt #245의 「축소형 헤더」(Shrinking header) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤하면 상단 바가 슬림한 플로팅 알약 모양으로 줄어드는 효과
+구현 단계:
+- 초기 스크롤 구간(70px)에서 흰색 전체 너비 헤더의 폭과 높이를 줄인다
+- 둥근 검은색 플로팅 바 형태로 전환하고 장바구니 버튼은 아이콘만 남긴다
+- 맨 위로 다시 스크롤하면 원래의 전체 너비 헤더로 복원한다
+활용 장면: 첫 화면 히어로는 넓게 보여 주면서도 스크롤 내내 내비게이션을 콤팩트하게 유지할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#245
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/245.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

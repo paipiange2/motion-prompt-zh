@@ -1,0 +1,12 @@
+Motion Prompt #112의 「비네팅」(Vignette) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화면 네 모서리를 어둡게 눌러 시선을 중앙으로 모으는 효과
+구현 단계:
+- 화면 중앙의 인물과 주요 영역은 원래 밝기 유지
+- 네 모서리에서 안쪽 타원 경계까지 어두운 그라데이션 적용
+- 밝은 중심과 어두운 주변이 자연스럽게 이어지도록 부드럽게 처리
+활용 장면: 주인공에게 시선을 집중시키거나 오래된 렌즈의 분위기를 낼 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#112
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/112.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

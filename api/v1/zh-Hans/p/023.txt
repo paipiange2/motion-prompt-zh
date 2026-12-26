@@ -1,0 +1,12 @@
+请参考 Motion Prompt #023，为我的项目制作「故障效果」（Glitch）。
+效果：画面像发生故障一样错位和分色
+参考示例的实现步骤：
+- 将文字切成横条
+- 局部横移并分离颜色通道
+- 快速归位，避免整屏明暗闪烁
+适用场景：科技感标题、信号干扰。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#023
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/023.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

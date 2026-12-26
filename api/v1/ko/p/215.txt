@@ -1,0 +1,12 @@
+Motion Prompt #215의 「신스웨이브」(Synthwave) 효과를 내 프로젝트에 적용해 주세요.
+효과: 1980년대풍 네온 격자와 줄무늬 석양이 어우러진 레트로 퓨처리즘
+구현 단계:
+- 보라·청록빛으로 빛나는 원근 네온 격자 바닥을 깐다
+- 배경에 가로 줄무늬가 새겨진 커다란 석양을 배치한다
+- 집과 나무 등 주요 형태를 네온 윤곽선으로 강조한다
+활용 장면: 레트로 퓨처리즘 감성의 음악 앨범 커버, 게임, 이벤트 비주얼.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#215
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/215.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

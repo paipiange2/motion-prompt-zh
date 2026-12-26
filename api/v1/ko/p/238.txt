@@ -1,0 +1,12 @@
+Motion Prompt #238의 「스윔레인 다이어그램」(Swimlane diagram) 효과를 내 프로젝트에 적용해 주세요.
+효과: 담당자나 부서별 레인으로 나눠 업무 흐름을 보여주는 도표
+구현 단계:
+- 고객, 영업, 제작 등 담당 주체별 가로 레인 3개를 구획한다
+- 업무 순서에 따라 해당 담당 레인에 단계 박스를 순차 표시한다
+- 레인을 가로지르는 직각 화살표로 협업 흐름을 연결한다
+활용 장면: 여러 담당자나 부서가 함께 진행하는 업무에서 누가 언제 무엇을 하는지 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#238
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/238.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

@@ -1,0 +1,26 @@
+// Motion Prompt #203 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#203
+//
+// 아르데코 / Art Deco
+// 팩: artstyle (이미지 생성용 화풍) · element 11 · 카테고리: 그래픽 스타일
+// 효과: 금색과 검은색, 방사형 직선과 대칭 장식이 돋보이는 스타일
+// 효과 단계:
+//   - 검은색 바탕과 금색 라인을 주 색상으로 사용한다
+//   - 태양 중심에서 바깥으로 뻗는 방사형 직선을 배치한다
+//   - 좌우 대칭에 가까운 기하학적 직선 문양으로 장식한다
+// 원본 기술 파라미터 (영어):
+//   - Color: mostly gold and black
+//   - Look: radiating straight rays, geometric straight lines and near-symmetrical ornament
+//   - Feel: a 1920s poster (no text in the sample)
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 활용 장면: 고급스럽고 클래식하며 화려한 분위기의 패키지나 포스터.
+// 태그: art deco, 1920s, gold, geometric, symmetry, poster
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#203
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 11
+// アールデコ: 金と黒、放射する直線と左右対称
+CELLS[10] = (k, w, h, u) => gafu(k, w, h, u, '11');

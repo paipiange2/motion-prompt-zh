@@ -1,0 +1,12 @@
+Motion Prompt #250의 「홀로그램 카드」(Holographic card) 효과를 내 프로젝트에 적용해 주세요.
+효과: 기울일 때마다 표면 위로 무지갯빛 광택이 흐르는 카드 효과
+구현 단계:
+- 포인터 좌표에 맞춰 카드를 상하좌우 3D 각도로 기울인다
+- 미세 사선 패턴과 반사 하이라이트를 포인터 위치에 연동해 이동시킨다
+- 기울기 각도에 따라 호일 그라데이션 밴드의 색감과 빛 반사를 변화시킨다
+활용 장면: 멤버십 카드, 티켓, 한정판 굿즈처럼 소장 가치를 강조하고 싶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#250
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/250.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

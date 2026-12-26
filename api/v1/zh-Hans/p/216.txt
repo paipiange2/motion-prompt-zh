@@ -1,0 +1,12 @@
+请参考 Motion Prompt #216，为我的项目制作「蓝图」（Blueprint）。
+效果：蓝底白线的设计图
+参考示例的实现步骤：
+- 以蓝色为底
+- 用细白线勾勒结构
+- 补充尺寸标注与辅助线
+适用场景：工程图、产品概念展示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#216
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/216.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

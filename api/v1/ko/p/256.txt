@@ -1,0 +1,12 @@
+Motion Prompt #256의 「FLIP 애니메이션」(FLIP animation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 필터링 후 남은 카드가 기존 위치에서 새 자리로 부드럽게 이동하는 기법
+구현 단계:
+- 필터 적용 전(First)과 후(Last)의 각 카드 위치 좌표를 측정한다
+- 제외된 카드를 축소 페이드아웃하고 남은 카드는 transform으로 원래 위치에 되돌린다(Invert)
+- 역변환 값을 0으로 애니메이션해 새 자리로 부드럽게 이동시킨다(Play)
+활용 장면: 리스트 필터링, 정렬, 항목 추가·삭제 시 레이아웃 변화의 흐름을 명확히 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#256
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/256.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

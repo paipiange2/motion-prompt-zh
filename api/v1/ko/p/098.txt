@@ -1,0 +1,12 @@
+Motion Prompt #098의 「림 라이트」(Rim light) 효과를 내 프로젝트에 적용해 주세요.
+효과: 뒤쪽 빛으로 피사체의 윤곽만 밝히는 조명
+구현 단계:
+- 주변 배경과 인물 정면의 밝기를 어둡게 억제
+- 인물 뒤쪽 좌우 대각선 방향에 조명 두 대 배치
+- 머리와 어깨 양쪽 가장자리 윤곽에만 가는 빛줄기 표현
+활용 장면: 어두운 배경에서 인물이나 제품을 분리해 형태를 또렷하게 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#098
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/098.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

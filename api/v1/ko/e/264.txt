@@ -1,0 +1,65 @@
+// Motion Prompt #264 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#264
+//
+// CRT 효과 / CRT effect
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 24 · 카테고리: 배경·질감
+// 효과: 주사선과 색수차, 빛 번짐으로 옛 브라운관 화면을 재현하는 효과
+// 효과 단계:
+//   - 둥근 모서리 어두운 화면에 색수차와 글로우가 번지는 발광 텍스트를 띄운다
+//   - 3px 간격의 가로 주사선과 미세한 세로 스트라이프, 미세 깜빡임을 겹친다
+//   - 위에서 아래로 흐르는 밝은 스캔 띠와 네 모서리 비네팅을 추가한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport; the screen is 479 × 146 (radius 24). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - The text (PLAY, 64 px) is drawn in blue #2F6BEB shifted 1.6 px left and mid blue #9DB8F6 shifted 1.6 px right with lighter, then in white; glow blur 10. Overall brightness flickers between 0.93 and 1 at twelve times 2πt/4.7.
+//   - Stripes: 1 px lines every 3 px in three blues (#2F6BEB, #9DB8F6, #E4ECFE; opacity 0.05–0.1). Red, green and blue stripes are closer to a real tube. Scanlines: a 1 px line of 32% black every 3 px.
+//   - Rolling band: 48 px tall (8% white at its center), moving from above to below the screen over 4.7 s. Corners: 0 → 65% black between radii SH × 0.45 and SW × 0.62. "PRESS START" shows while sin(4 · 2πt/4.7) > −0.2.
+//   - #023 Glitch is a brief breakdown and #118 Film grain is film texture; the CRT effect overlays the look of the tube itself, all the time.
+// 활용 장면: 레트로하고 강렬한 분위기의 게임, 음악, 아케이드 이벤트 공개 페이지.
+// 태그: crt, scanlines, retro, vhs, arcade, chromatic-aberration
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#264
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 24
+// 24 CRTエフェクト（ブラウン管のように、横の走査線・赤緑青の細い縞・文字の色ずれとにじみ・上から下へ流れる明るい帯・四隅の暗さを重ねる）
+CELLS[23] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 2);
+  const ph = W1 * u;
+  view(k, () => {
+    k.fillStyle = C.desk; k.fillRect(0, 0, VW, VH);
+    const X = 16, Y = 12, SW = VW - 32, SH = VH - 24;
+    k.save(); rr(k, X, Y, SW, SH, 24); k.clip();
+    const sg = k.createRadialGradient(X + SW / 2, Y + SH / 2, 10, X + SW / 2, Y + SH / 2, SW * 0.6); sg.addColorStop(0, C.mark); sg.addColorStop(1, C.ink); k.fillStyle = sg; k.fillRect(X, Y, SW, SH);
+    // 中身（色ずれ: 赤みと青みを左右に1.6pxずらして重ねる）
+    const flick = 0.93 + 0.07 * (0.5 + 0.5 * Math.sin(12 * ph));
+    const draw = (dx, col, a) => {
+      k.save(); k.globalAlpha = a * flick; k.shadowColor = col; k.shadowBlur = 10;
+      txt(k, 'PLAY', X + SW / 2 + dx, Y + 74, `900 64px ${MONO}`, col, 'center', 'middle', '6px');
+      if (dx === 0) { k.shadowColor = C.blueM; k.shadowBlur = 4; txt(k, 'HI-SCORE 024100', X + SW / 2, Y + 26, `700 11px ${MONO}`, C.blueM, 'center', 'middle', '2px'); }
+      k.restore();
+    };
+    k.globalCompositeOperation = 'lighter';
+    draw(-1.6, C.blue, 0.9); draw(1.6, C.blueM, 0.8);
+    k.globalCompositeOperation = 'source-over';
+    draw(0, '#fff', 0.9);
+    if (Math.sin(4 * ph) > -0.2) txt(k, '▶ PRESS START', X + SW / 2, Y + 122, `700 12px ${MONO}`, C.blueL, 'center', 'middle', '2px');
+    // 赤緑青の縦の縞
+    const RGB = [rgba(C.blue, 0.1), rgba(C.blueM, 0.06), rgba(C.blueXL, 0.05)];
+    for (let x = X; x < X + SW; x += 3) for (let c = 0; c < 3; c++) { k.fillStyle = RGB[c]; k.fillRect(x + c, Y, 1, SH); }
+    // 走査線
+    k.fillStyle = 'rgba(0,0,0,.32)'; for (let y = Y; y < Y + SH; y += 3) k.fillRect(X, y + 2, SW, 1);
+    // 流れる明るい帯（4.7秒で上から下へ1回）
+    const by = Y - 40 + (SH + 80) * (u / CYC);
+    const bg2 = k.createLinearGradient(0, by - 24, 0, by + 24); bg2.addColorStop(0, 'rgba(255,255,255,0)'); bg2.addColorStop(0.5, 'rgba(255,255,255,.08)'); bg2.addColorStop(1, 'rgba(255,255,255,0)');
+    k.fillStyle = bg2; k.fillRect(X, by - 24, SW, 48);
+    // 四隅の暗さとガラスの反射
+    const vg = k.createRadialGradient(X + SW / 2, Y + SH / 2, SH * 0.45, X + SW / 2, Y + SH / 2, SW * 0.62); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.65)');
+    k.fillStyle = vg; k.fillRect(X, Y, SW, SH);
+    k.fillStyle = 'rgba(255,255,255,.05)'; k.beginPath(); k.ellipse(X + SW * 0.3, Y + 10, SW * 0.32, 20, -0.05, 0, 7); k.fill();
+    k.restore();
+    k.strokeStyle = C.g3; k.lineWidth = 2; rr(k, X, Y, SW, SH, 24); k.stroke();
+  });
+};

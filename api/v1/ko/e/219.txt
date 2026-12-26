@@ -1,0 +1,43 @@
+// Motion Prompt #219 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#219
+//
+// 로직 트리 / Logic tree (issue tree)
+// 팩: diagram (프레젠테이션 도표와 차트) · element 03 · 카테고리: 생각을 정리하는 도표
+// 효과: 하나의 질문을 가지치기로 세분화하는 도표
+// 효과 단계:
+//   - 왼쪽에 핵심 질문 노드를 먼저 표시한다
+//   - 오른쪽으로 1 → 2 → 4 구조로 하위 노드를 순차 전개한다
+//   - 부모와 자식 노드를 직각 꺾은선으로 연결한다
+// 원본 기술 파라미터 (영어):
+//   - Root: a 66×50 px blue box with a white "?" at the left (x = 82), popping in at 0.4 s over 0.3 s (ease-out-back)
+//   - Level 2: two 76×34 px mid-blue boxes at x = 248; their elbow lines draw from 0.75 s to 1.15 s and the boxes pop in at 1.05 s and 1.13 s
+//   - Level 3: four 92×26 px light-blue boxes at x = 426; their lines draw over 0.4 s starting at 1.35 s, 0.06 s apart, and the boxes pop in from 1.65 s, 0.08 s apart
+//   - Lines: gray, 3 px, from the right edge of the parent, bending halfway down or up, into the left edge of the child (drawn with cubic ease-in-out)
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 문제나 목표를 빠짐없이 분해해 원인과 해결책을 도출할 때.
+// 태그: logic tree, issue tree, tree diagram, breakdown, mece, problem solving, branches
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#219
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 03
+// 03 ロジックツリー: one box on the left branches to the right, 1 -> 2 -> 4, with elbow lines
+function tree(k, w, h, u) {
+  bg(k, w, h);
+  k.globalAlpha = fade(u);
+  const R = [82, h / 2], L2 = [[248, 56], [248, 152]], L3 = [[426, 28], [426, 84], [426, 124], [426, 180]];
+  const RW = 66, RH = 50, W2 = 76, H2 = 34, W3 = 92, H3 = 26;
+  const elbow = (p, c, pw, cw) => { const x0 = p[0] + pw / 2, x1 = c[0] - cw / 2, xm = (x0 + x1) / 2; return [[x0, p[1]], [xm, p[1]], [xm, c[1]], [x1, c[1]]]; };
+  pen(k, C.g4, 3);
+  L2.forEach(c => trace(k, elbow(R, c, RW, W2), easeInOut(P(u, 0.75, 1.15))));
+  L3.forEach((c, i) => trace(k, elbow(L2[i >> 1], c, W2, W3), easeInOut(P(u, 1.35 + i * 0.06, 1.75 + i * 0.06))));
+  const rs = pop(u, 0.4);
+  box(k, R[0], R[1], RW, RH, 10, rs, C.blue);
+  if (rs > 0.6) txt(k, '?', R[0], R[1] + 2, `700 30px ${FONT}`, '#FFFFFF', 'center', 'middle');
+  L2.forEach((c, i) => box(k, c[0], c[1], W2, H2, 9, pop(u, 1.05 + i * 0.08), C.blueM));
+  L3.forEach((c, i) => box(k, c[0], c[1], W3, H3, 8, pop(u, 1.65 + i * 0.08), C.blueL));
+  k.globalAlpha = 1;
+}
+CELLS[2] = tree;

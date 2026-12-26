@@ -1,0 +1,12 @@
+Motion Prompt #166의 「좋아요 버튼 애니메이션」(Like button animation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 클릭하면 하트가 채워지며 통통 튀고 입자가 터지는 마이크로인터랙션
+구현 단계:
+- 클릭 순간 하트를 빨간색으로 채우고 탄성 스케일 바운스 적용
+- 하트 주위로 퍼지는 링과 방사형 컬러 파티클 연출 및 카운트 +1 슬라이드
+- 다시 클릭하면 윤곽선 상태와 원래 숫자로 부드럽게 복원
+활용 장면: 좋아요, 즐겨찾기, 저장 버튼에 확실하고 기분 좋은 클릭 피드백을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#166
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/166.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

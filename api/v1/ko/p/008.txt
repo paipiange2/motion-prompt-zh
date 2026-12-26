@@ -1,0 +1,12 @@
+Motion Prompt #008의 「키네틱 타이포그래피」(Kinetic typography) 효과를 내 프로젝트에 적용해 주세요.
+효과: 말의 의미와 리듬에 맞춰 글자가 움직이고 커지며 회전하는 연출
+구현 단계:
+- 단어의 의미에 맞춰 글자 형태를 연출
+- 순서대로 늘리기, 바운스, 회전 동작을 적용
+- 마지막 단어를 강한 무게감으로 낙하
+활용 장면: 내레이션이나 가사의 핵심 단어를 움직임으로 강렬하게 각인시킬 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#008
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/008.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+Motion Prompt #161의 「뷰 트랜지션」(View transition (shared element)) 효과를 내 프로젝트에 적용해 주세요.
+효과: 목록의 사진이 끊김 없이 그대로 상세 페이지 상단으로 커지는 전환
+구현 단계:
+- 목록에서 클릭한 이미지의 위치와 크기를 상세 상단 영역까지 연속 보간
+- 이동 도중 기존 목록 요소는 페이드아웃하고 상세 제목·본문을 페이드인
+- 목록으로 돌아갈 때 동일한 모션을 역재생해 원래 썸네일 자리로 복귀
+활용 장면: 목록과 상세 화면을 오가는 갤러리나 상품 페이지에서 문맥을 자연스럽게 이을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#161
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/161.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

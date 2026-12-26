@@ -1,0 +1,12 @@
+Motion Prompt #213의 「클레이 애니메이션 스타일」(Clay animation style) 효과를 내 프로젝트에 적용해 주세요.
+효과: 손지문이 남아 있는 점토 인형 같은 입체 스타일
+구현 단계:
+- 모든 요소를 점토로 빚은 입체 조형물로 표현한다
+- 모서리를 부드럽고 둥글게 다듬는다
+- 표면에 미세한 손지문과 매트한 점토 질감을 남긴다
+활용 장면: 친근하고 아기자기한 캐릭터, 스톱모션 느낌의 장면.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#213
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/213.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

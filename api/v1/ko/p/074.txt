@@ -1,0 +1,12 @@
+Motion Prompt #074의 「스크롤 페이드인」(Fade-in on scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 요소가 화면 안으로 스크롤되어 들어올 때 서서히 나타나는 효과
+구현 단계:
+- 각 요소가 뷰포트에 진입하는 시점을 감지
+- 제목, 카드, 본문을 진입 순서대로 개별 트리거
+- 아래쪽에서 위로 이동하며 투명도를 높여 페이드인
+활용 장면: 긴 랜딩 페이지에서 사용자가 스크롤하는 리듬에 맞춰 콘텐츠를 차례대로 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#074
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/074.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

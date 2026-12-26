@@ -1,0 +1,12 @@
+请参考 Motion Prompt #226，为我的项目制作「气泡图」（Bubble chart）。
+效果：用圆的大小表示第三个数字
+参考示例的实现步骤：
+- 用横纵位置表示两个变量
+- 依次放大五个半透明圆
+- 用面积表示第三个变量
+适用场景：多维数据对照。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#226
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/226.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

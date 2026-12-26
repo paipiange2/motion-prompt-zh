@@ -1,0 +1,12 @@
+请参考 Motion Prompt #015，为我的项目制作「粒子效果」（Particles）。
+效果：大量小碎片喷出并散开
+参考示例的实现步骤：
+- 从同一发射点连续喷出粒子
+- 让方向和速度各不相同
+- 粒子散开后受重力下落
+适用场景：礼花、庆祝效果。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#015
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/015.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

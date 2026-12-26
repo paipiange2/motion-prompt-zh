@@ -1,0 +1,12 @@
+Motion Prompt #255의 「스플릿 플랩 디스플레이」(Split-flap display) 효과를 내 프로젝트에 적용해 주세요.
+효과: 공항 출발 안내판처럼 글자 판이 위아래로 팔락이며 바뀌는 연출
+구현 단계:
+- 각 글자 타일을 상단 반쪽과 하단 반쪽으로 나누어 구성한다
+- 글자마다 시차를 두고 중간 문자를 3~5회 거치며 위에서 아래로 접어 넘긴다
+- 목표 도시와 시각 글자에 도달하면 타일을 멈춰 정렬한다
+활용 장면: 여행, 이벤트, 카운트다운에서 아날로그 기계식 감성으로 문자와 숫자를 전환할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#255
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/255.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

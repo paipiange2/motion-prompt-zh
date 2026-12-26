@@ -1,0 +1,12 @@
+请参考 Motion Prompt #151，为我的项目制作「回到顶部按钮」（Back-to-top button）。
+效果：往下滚动后出现，点击回到顶部
+参考示例的实现步骤：
+- 页面下滑一段距离
+- 在右下角显示圆形箭头
+- 点击后回到页首
+适用场景：长页面快速返回。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#151
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/151.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

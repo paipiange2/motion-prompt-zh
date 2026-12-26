@@ -1,0 +1,12 @@
+Motion Prompt #169의 「페데스탈」(Pedestal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라 각도는 유지한 채 수직 위아래로 평행 이동
+구현 단계:
+- 카메라 전체를 수직 방향으로 일정하게 상승 이동
+- 렌즈 방향과 틸트 각도를 고정해 지평선 높이 유지
+- 프레임 안에서 인물과 건물이 아래쪽으로 자연스럽게 이동
+활용 장면: 선반이나 건물을 아래에서 위로 매끄럽게 훑거나 틸트 없이 눈높이만 바꿀 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#169
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/169.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

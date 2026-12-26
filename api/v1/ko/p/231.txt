@@ -1,0 +1,12 @@
+Motion Prompt #231의 「픽토그램 차트」(Pictogram chart (icon array)) 효과를 내 프로젝트에 적용해 주세요.
+효과: 사람이나 사물 아이콘 개수로 비율을 직관적으로 보여주는 차트
+구현 단계:
+- 사람 모양 아이콘 10개를 가로 한 줄로 배치한다
+- 앞쪽 3개 아이콘을 회색에서 파란색으로 순차 변경한다
+- 아이콘 강조에 맞춰 왼쪽 숫자를 0%에서 30%까지 카운트업한다
+활용 장면: 숫자에 익숙하지 않은 독자에게 비율을 인원수 감각으로 쉽게 전달할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#231
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/231.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

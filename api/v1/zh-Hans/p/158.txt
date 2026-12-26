@@ -1,0 +1,12 @@
+请参考 Motion Prompt #158，为我的项目制作「浮动标签」（Floating label）。
+效果：开始输入时标签上移
+参考示例的实现步骤：
+- 聚焦输入框
+- 标签缩小并移到上边框
+- 空值且失焦时回到框内
+适用场景：紧凑表单。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#158
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/158.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

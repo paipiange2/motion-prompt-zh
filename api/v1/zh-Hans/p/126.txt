@@ -1,0 +1,12 @@
+请参考 Motion Prompt #126，为我的项目制作「运动路径」（Motion path）。
+效果：沿设定的曲线移动
+参考示例的实现步骤：
+- 沿虚线路径移动纸飞机
+- 朝向跟随路径切线
+- 途中绕环再继续前行
+适用场景：路线引导、飞行动画。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#126
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/126.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

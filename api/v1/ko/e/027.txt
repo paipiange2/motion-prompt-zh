@@ -1,0 +1,29 @@
+// Motion Prompt #027 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#027
+//
+// 돌리 인 / Dolly in
+// 팩: camera (카메라 워크와 전환) · element 03 · 카테고리: 카메라 움직임
+// 효과: 카메라 자체를 피사체 쪽으로 물리적으로 가까이 이동시키는 기법
+// 효과 단계:
+//   - 렌즈 초점 거리를 일정하게 유지
+//   - 카메라 본체를 피사체 방향으로 전진
+//   - 근경은 빠르게 커지고 원경의 산은 미세하게만 변화
+// 원본 기술 파라미터 (영어):
+//   - Camera: moves forward (in depth) 0 m → 5.8 m; height 1.5 m, direction and focal length (330 px, shown as 24mm) fixed
+//   - Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person stands still 8 m ahead; distance goes 8 m → 2.2 m, so they appear about 3.6× larger
+//   - Parallax: a foreground post (1.5 m left, 3.6 m deep) and a rock (1.6 m right, 4.8 m deep) pass out of frame; mountains 120 m+ away stay almost the same size
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - The top-right readout stays at 24mm (the difference from 04 Zoom in)
+// 활용 장면: 깊이감을 살리면서 인물이나 디테일에 몰입감 있게 다가갈 때
+// 태그: dolly, dolly in, push in, track in, move forward, parallax, camera move
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#027
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 03
+// 03 ドリーイン: カメラ位置が前へ（手前は大きく、奥はほぼそのまま）
+CELLS[2] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ z: lerp(0, 5.8, p) }), { person: { z: 8 }, fg: [[-1.5, 3.6], [1.6, 4.8, 'rock']] }),
+  p => mm(F0)));

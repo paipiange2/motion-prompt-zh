@@ -1,0 +1,12 @@
+请参考 Motion Prompt #088，为我的项目制作「离站挽留弹窗」（Exit-intent popup）。
+效果：访客准备离开时出现的弹窗
+参考示例的实现步骤：
+- 指针移向浏览器顶部
+- 压暗页面并弹出优惠信息
+- 允许点击叉号关闭
+适用场景：离开页面前的可选提醒。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#088
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/088.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

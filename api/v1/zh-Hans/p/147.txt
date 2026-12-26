@@ -1,0 +1,12 @@
+请参考 Motion Prompt #147，为我的项目制作「堆叠卡片」（Stacking cards）。
+效果：滚动时卡片层层叠起
+参考示例的实现步骤：
+- 下一张卡片从下方升起
+- 略微错位叠在前一张上方
+- 下层卡片缩小并变暗
+适用场景：连续展示卖点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#147
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/147.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

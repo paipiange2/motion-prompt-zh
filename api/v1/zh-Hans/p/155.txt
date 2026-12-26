@@ -1,0 +1,12 @@
+请参考 Motion Prompt #155，为我的项目制作「悬停切换图片」（Image swap on hover）。
+效果：悬停时换成另一张照片
+参考示例的实现步骤：
+- 默认展示商品正面
+- 悬停时交叉淡化到背面
+- 移出后恢复正面
+适用场景：商品多角度预览。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#155
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/155.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

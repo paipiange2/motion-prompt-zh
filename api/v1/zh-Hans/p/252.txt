@@ -1,0 +1,12 @@
+请参考 Motion Prompt #252，为我的项目制作「流体模拟」（Fluid simulation）。
+效果：光标搅起旋转的彩色烟雾
+参考示例的实现步骤：
+- 从指针轨迹释放多层蓝色烟雾
+- 让烟雾旋转扩散
+- 随时间逐渐消散
+适用场景：互动背景、烟雾笔刷。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#252
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/252.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

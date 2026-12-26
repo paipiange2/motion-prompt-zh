@@ -1,0 +1,12 @@
+Motion Prompt #045의 「와이프」(Wipe) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이는 경계선이 화면을 밀어내며 다음 장면으로 교체하는 전환
+구현 단계:
+- 화면 왼쪽에서 세로 경계선을 등장
+- 경계선을 오른쪽 끝까지 일정하게 이동
+- 경계선이 지나간 영역을 다음 장면으로 교체
+활용 장면: 장면이나 주제의 명확한 전환을 보여 주거나 전후 비교를 나눌 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#045
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/045.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

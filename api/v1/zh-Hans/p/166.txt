@@ -1,0 +1,12 @@
+请参考 Motion Prompt #166，为我的项目制作「点赞动画」（Like button animation）。
+效果：点击后爱心迸发弹出
+参考示例的实现步骤：
+- 点击爱心时填红并弹起
+- 周围粒子散开，计数加一
+- 再次点击撤销
+适用场景：社交互动反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#166
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/166.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

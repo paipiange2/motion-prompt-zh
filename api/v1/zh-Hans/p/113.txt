@@ -1,0 +1,12 @@
+请参考 Motion Prompt #113，为我的项目制作「高调」（High-key）。
+效果：整体明亮、接近白色且阴影很浅
+参考示例的实现步骤：
+- 提升整体亮度
+- 把景物推向接近白色的浅色调
+- 弱化阴影，直方图集中在右侧
+适用场景：清新明亮的产品照。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#113
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/113.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

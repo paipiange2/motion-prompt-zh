@@ -1,0 +1,12 @@
+Motion Prompt #076의 「피닝 (스크롤 고정)」(Pinning) 효과를 내 프로젝트에 적용해 주세요.
+효과: 섹션을 화면에 고정한 채 스크롤로 내부 콘텐츠를 단계별로 전환하는 효과
+구현 단계:
+- 전체 화면 섹션이 뷰포트에 도달하면 위치를 고정
+- 계속 스크롤할 때마다 3세트의 이미지와 번호를 순차 전환
+- 마지막 3단계가 끝나면 고정을 해제하고 다음 섹션으로 이동
+활용 장면: 한 화면 안에서 제품 단계, 핵심 기능, 전후 변화를 순서대로 안내할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#076
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/076.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

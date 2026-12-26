@@ -1,0 +1,12 @@
+Motion Prompt #141의 「픽셀화 전환」(Pixelate) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화면이 굵은 모자이크로 깨졌다가 다음 화면으로 선명해지는 전환
+구현 단계:
+- 화면의 픽셀 블록 크기를 단계적으로 확대
+- 블록이 가장 커진 중간 시점에 다음 장면으로 교체
+- 블록 크기를 다시 줄여 새 장면을 선명하게 복원
+활용 장면: 게임풍, 레트로, 디지털 감성의 장면 전환에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#141
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/141.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

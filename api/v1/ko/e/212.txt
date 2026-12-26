@@ -1,0 +1,26 @@
+// Motion Prompt #212 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#212
+//
+// 페이퍼크래프트 / Papercraft
+// 팩: artstyle (이미지 생성용 화풍) · element 20 · 카테고리: 디지털·입체·소재
+// 효과: 색도화지를 접고 붙여 만든 3D 종이 모형 스타일
+// 효과 단계:
+//   - 집은 상자, 나무와 태양은 다면체 종이 모형으로 접어 구성한다
+//   - 또렷한 접힌 자국, 작은 풀칠 날개, 종이 절단면을 살린다
+//   - 책상 위 모형을 비스듬한 정면에서 찍은 사진처럼 연출한다
+// 원본 기술 파라미터 (영어):
+//   - Build: 3D models of colored card stock, cut from a template, folded and glued
+//   - Look: crisp fold edges, small glue tabs sticking out, white cut edges of the paper; a photo taken on a desk from the front at an angle
+//   - Note: not a white-only relief, and not the flat stacked layers of Layered paper art (#206)
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 활용 장면: 수공예 느낌의 3D 제품 이미지, 공예·교육용 자료 비주얼.
+// 태그: papercraft, paper model, folded paper, origami, craft, 3d
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#212
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 20
+// ペーパークラフト: 紙を折って組み立てた立体
+CELLS[19] = (k, w, h, u) => gafu(k, w, h, u, '20');

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #001，为我的项目制作「弹性入场」（Pop-in）。
+效果：元素弹跳着出现
+参考示例的实现步骤：
+- 图标从零放大
+- 0.28 秒起弹至约 126% 再回落
+- 0.62 秒弹出右上角角标
+适用场景：新消息、应用启动。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#001
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/001.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

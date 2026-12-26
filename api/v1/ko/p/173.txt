@@ -1,0 +1,12 @@
+Motion Prompt #173의 「스테디캠」(Steadicam) 효과를 내 프로젝트에 적용해 주세요.
+효과: 잔떨림을 없애고 부드럽게 떠가듯 따라가는 이동 촬영
+구현 단계:
+- 걷는 피사체와 일정 거리를 유지하며 등속으로 전진
+- 고주파 손떨림을 제거하고 완만한 저주파 움직임만 미세하게 유지
+- 배경 가로수가 일정하게 흐르며 부드러운 시네마틱 이동감 구현
+활용 장면: 걸으며 이동하는 장면을 영화처럼 매끄럽고 안정감 있게 담을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#173
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/173.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

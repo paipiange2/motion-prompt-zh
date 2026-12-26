@@ -1,0 +1,12 @@
+请参考 Motion Prompt #091，为我的项目制作「无限滚动」（Infinite scroll）。
+效果：滚动到底部时自动加载更多条目
+参考示例的实现步骤：
+- 滚到列表底部
+- 短暂显示加载指示器
+- 追加三条内容并继续滚动
+适用场景：动态信息流。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#091
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/091.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

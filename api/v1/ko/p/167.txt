@@ -1,0 +1,12 @@
+Motion Prompt #167의 「스크롤 유도 표시」(Scroll-down cue) 효과를 내 프로젝트에 적용해 주세요.
+효과: 아래로 스크롤하도록 안내하는 화살표와 아이콘이 반복 움직이는 연출
+구현 단계:
+- 히어로 하단 중앙에 SCROLL 문구와 마우스 아이콘 프레임 배치
+- 마우스 내부의 점을 주기적으로 아래로 이동시키며 페이드아웃
+- 양옆 화살표를 반주기 시차로 아래로 흐르게 해 연속 유도감 강조
+활용 장면: 히어로 영역이 화면을 가득 채워 아래에 이어지는 콘텐츠가 있음을 알려 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#167
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/167.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

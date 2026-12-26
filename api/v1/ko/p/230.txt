@@ -1,0 +1,12 @@
+Motion Prompt #230의 「콤보 차트 (막대+꺾은선)」(Combo chart (bar + line)) 효과를 내 프로젝트에 적용해 주세요.
+효과: 막대와 꺾은선을 좌우 두 축에 함께 겹쳐 보여주는 차트
+구현 단계:
+- 왼쪽 축 기준 막대 6개를 아래에서 위로 차례로 세운다
+- 오른쪽 파란 축 눈금에 맞춰 꺾은선과 데이터 점을 좌에서 우로 그린다
+- 색상과 축을 분리해 단위가 다른 두 지표를 한 차트에 구분한다
+활용 장면: 매출과 이익률처럼 단위가 다른 두 지표의 규모와 추이를 함께 볼 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#230
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/230.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

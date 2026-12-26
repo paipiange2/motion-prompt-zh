@@ -1,0 +1,44 @@
+// Motion Prompt #217 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#217
+//
+// 벤 다이어그램 / Venn diagram
+// 팩: diagram (프레젠테이션 도표와 차트) · element 01 · 카테고리: 생각을 정리하는 도표
+// 효과: 겹치는 원으로 공통점을 보여주는 도표
+// 효과 단계:
+//   - 두 개의 원을 양쪽에서 가운데로 슬라이드시킨다
+//   - 중앙에서 두 원이 일부 겹치도록 교집합 영역을 만든다
+//   - 겹치는 공통 영역만 진한 파란색으로 채워 강조한다
+// 원본 기술 파라미터 (영어):
+//   - Circles: two circles of radius 78 px; A on the left in light blue with a blue outline, B on the right in light gray with a gray outline; only the overlap is filled dark blue
+//   - Motion: fade in from 0.3 s to 0.7 s (ease-out), then the centers move from ±150 px to ±44 px from the middle between 0.5 s and 1.6 s (cubic ease-in-out)
+//   - Labels: A and B (26 px) on the outer side of each circle
+//   - #240 Concentric circle diagram nests circles inside each other; a Venn diagram sets them side by side and overlaps only part
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 두 개 이상 대상의 공통점과 차이점을 한 장에 비교할 때.
+// 태그: venn, venn diagram, overlap, intersection, compare, common ground, circles
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#217
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 01
+// 01 ベン図: two circles slide in from the sides and overlap; only the shared part turns blue
+function venn(k, w, h, u) {
+  bg(k, w, h);
+  const app = easeOut(P(u, 0.3, 0.7)), m = easeInOut(P(u, 0.5, 1.6));
+  if (app <= 0) return;
+  const r = 78, cy = h / 2, d = lerp(150, 44, m), ax = w / 2 - d, bx = w / 2 + d;
+  k.save(); k.globalAlpha = fade(u) * app;
+  k.fillStyle = C.blueL; k.beginPath(); k.arc(ax, cy, r, 0, TAU); k.fill();
+  k.fillStyle = C.g2; k.beginPath(); k.arc(bx, cy, r, 0, TAU); k.fill();
+  // shared part: B inside A
+  k.save(); k.beginPath(); k.arc(ax, cy, r, 0, TAU); k.clip();
+  k.fillStyle = C.blue; k.beginPath(); k.arc(bx, cy, r, 0, TAU); k.fill(); k.restore();
+  pen(k, C.blueM, 3); k.beginPath(); k.arc(ax, cy, r, 0, TAU); k.stroke();
+  pen(k, C.g4, 3); k.beginPath(); k.arc(bx, cy, r, 0, TAU); k.stroke();
+  txt(k, 'A', ax - 38, cy + 1, `600 26px ${FONT}`, C.blue, 'center', 'middle');
+  txt(k, 'B', bx + 38, cy + 1, `600 26px ${FONT}`, C.mark, 'center', 'middle');
+  k.restore();
+}
+CELLS[0] = venn;

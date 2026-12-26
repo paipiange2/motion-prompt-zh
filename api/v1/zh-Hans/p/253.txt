@@ -1,0 +1,12 @@
+请参考 Motion Prompt #253，为我的项目制作「刮刮卡」（Scratch to reveal）。
+效果：刮开后露出下面的图案
+参考示例的实现步骤：
+- 用硬币沿折线擦除涂层
+- 只在划过的位置显示奖品
+- 结束后淡出剩余涂层并轻弹文字
+适用场景：优惠券、抽奖互动。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#253
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/253.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

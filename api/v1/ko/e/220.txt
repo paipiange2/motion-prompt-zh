@@ -1,0 +1,45 @@
+// Motion Prompt #220 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#220
+//
+// 피라미드 차트 / Pyramid diagram
+// 팩: diagram (프레젠테이션 도표와 차트) · element 04 · 카테고리: 생각을 정리하는 도표
+// 효과: 아래에서 위로 계층을 쌓아 올리는 도표
+// 효과 단계:
+//   - 삼각형을 4개 계층으로 나누어 아래층부터 순차적으로 쌓는다
+//   - 각 층이 위에서 아래로 살짝 내려앉으며 제자리에 안착하게 한다
+//   - 가장 위의 핵심 계층을 진한 파란색으로 강조한다
+// 원본 기술 파라미터 (영어):
+//   - Shape: a triangle from y = 16 (apex) to y = 192 (base), 336 px wide at the base, cut into four layers with 6 px gaps
+//   - Colors from the bottom: light gray, light blue, mid blue, dark blue
+//   - Motion: from the bottom layer up, 0.32 s apart (0.4, 0.72, 1.04, 1.36 s), each layer drops 34 px into place over 0.4 s while fading in (ease-out)
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 단계적으로 쌓이는 구조나 위로 갈수록 핵심이 좁혀지는 계층을 보여 줄 때.
+// 태그: pyramid, pyramid diagram, hierarchy, layers, levels, triangle, stack
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#220
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 04
+// 04 ピラミッド図: a triangle in four layers, stacked from the bottom up; the top layer is blue
+function pyramid(k, w, h, u) {
+  bg(k, w, h);
+  k.globalAlpha = fade(u);
+  const top = 16, base = 192, hwB = 168, n = 4, gp = 6, cx = w / 2;
+  const th = (base - top - gp * (n - 1)) / n, half = y => hwB * (y - top) / (base - top);
+  const cols = [C.g3, C.blueL, C.blueM, C.blue];
+  for (let i = 0; i < n; i++) {                       // i = 0 bottom
+    const p = easeOut(P(u, 0.4 + i * 0.32, 0.8 + i * 0.32));
+    if (p <= 0) continue;
+    const yb = base - i * (th + gp), yt = yb - th, dy = (1 - p) * -34;
+    k.save(); k.globalAlpha *= clamp(p * 1.6); k.translate(0, dy);
+    k.fillStyle = cols[i]; k.beginPath();
+    if (i === n - 1) { k.moveTo(cx, top); }
+    else { k.moveTo(cx - half(yt), yt); k.lineTo(cx + half(yt), yt); }
+    k.lineTo(cx + half(yb), yb); k.lineTo(cx - half(yb), yb); k.closePath(); k.fill();
+    k.restore();
+  }
+  k.globalAlpha = 1;
+}
+CELLS[3] = pyramid;

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #189，为我的项目制作「切出镜头」（Cutaway）。
+效果：切到其他对象后再切回
+参考示例的实现步骤：
+- 从说话者切换到听众
+- 短暂展示另一个主体的反应
+- 再回到说话者
+适用场景：对话反应、补充环境。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#189
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/189.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

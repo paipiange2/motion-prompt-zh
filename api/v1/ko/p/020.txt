@@ -1,0 +1,12 @@
+Motion Prompt #020의 「줌 스루」(Zoom through) 효과를 내 프로젝트에 적용해 주세요.
+효과: 물체 안쪽으로 확대해 통과하며 다음 장면으로 넘어가는 전환
+구현 단계:
+- 글자 O의 안쪽 구멍 중심을 기준으로 정렬
+- 구멍이 화면 전체를 덮을 때까지 지속적으로 확대
+- 구멍을 통과하는 타이밍에 다음 장면으로 연결
+활용 장면: 로고나 글자 속으로 빨려 들어가듯 속도감 있게 다음 장면으로 넘길 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#020
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/020.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #129，为我的项目制作「文字乱码效果」（Text scramble）。
+效果：字符随机变换后定格为正确文字
+参考示例的实现步骤：
+- 先快速切换随机字符
+- 从左到右逐字锁定
+- 最终显示完整单词
+适用场景：解码、科技感标题。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#129
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/129.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+Motion Prompt #081의 「호버 리프트」(Hover lift) 효과를 내 프로젝트에 적용해 주세요.
+효과: 마우스를 올리면 요소가 살짝 떠오르며 그림자가 깊어지는 효과
+구현 단계:
+- 커서가 카드 영역 위로 진입
+- 해당 카드만 위로 띄우고 하단 그림자를 확장
+- 커서가 벗어나면 원래 위치와 그림자로 복귀
+활용 장면: 카드나 버튼이 클릭 가능한 요소임을 직관적으로 드러낼 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#081
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/081.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

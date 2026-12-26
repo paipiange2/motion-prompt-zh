@@ -1,0 +1,12 @@
+Motion Prompt #029의 「트래킹 샷」(Tracking shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이는 피사체와 함께 카메라도 나란히 이동하며 촬영하는 기법
+구현 단계:
+- 카메라를 걷는 인물과 동일한 속도로 수평 이동
+- 인물을 프레임 중앙에 일정하게 유지
+- 가까운 기둥과 전경이 배경보다 빠르게 지나감
+활용 장면: 걷거나 달리는 피사체의 동작과 생동감 있는 이동감을 함께 담을 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#029
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/029.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

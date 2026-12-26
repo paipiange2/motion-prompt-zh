@@ -1,0 +1,12 @@
+请参考 Motion Prompt #174，为我的项目制作「背后跟拍」（Follow shot）。
+效果：跟在主体身后移动
+参考示例的实现步骤：
+- 相机位于人物身后数米
+- 沿同一路线跟随转弯
+- 让背影保持在画面中心附近
+适用场景：探索环境、同行视角。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#174
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/174.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

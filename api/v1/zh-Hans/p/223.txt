@@ -1,0 +1,12 @@
+请参考 Motion Prompt #223，为我的项目制作「循环图」（Cycle diagram）。
+效果：箭头连成一圈，循环往复
+参考示例的实现步骤：
+- 把四个步骤沿圆环排列
+- 逐个绘制箭头形成闭环
+- 让蓝色高亮绕行一周
+适用场景：周期流程、持续改进。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#223
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/223.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

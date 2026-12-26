@@ -1,0 +1,12 @@
+请参考 Motion Prompt #143，为我的项目制作「爆炸图」（Exploded view）。
+效果：零件分离，展示内部结构
+参考示例的实现步骤：
+- 将手机按结构分层
+- 沿同一方向拉开部件距离
+- 展示后按原位组装
+适用场景：产品拆解、结构说明。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#143
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/143.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

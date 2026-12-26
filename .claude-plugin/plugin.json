@@ -1,0 +1,23 @@
+{
+  "name": "motion-prompt",
+  "displayName": "Motion Prompt 中文版",
+  "version": "0.1.0",
+  "description": "Motion Prompt 中文版：264 个动态视觉示例与可复制的中文提示词，涵盖动态图形、运镜与转场、UI 组件、网页与落地页动效、摄影布光、绘画风格和演示文稿图解图表。支持让 AI 打开中文示例库，由你在浏览器中勾选并点击「发送给 AI」，再按公开的时间与缓动参数复现到视频、网页或生图项目中。",
+  "author": {
+    "name": "Shohei Ohtaki",
+    "url": "https://x.com/showheyohtaki"
+  },
+  "homepage": "https://paipiange2.github.io/motion-prompt-zh/",
+  "repository": "https://github.com/paipiange2/motion-prompt-zh",
+  "license": "MIT",
+  "keywords": [
+    "motion-graphics",
+    "animation",
+    "video",
+    "canvas",
+    "remotion",
+    "skill",
+    "zh-Hans",
+    "chinese"
+  ]
+}

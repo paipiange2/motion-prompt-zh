@@ -1,0 +1,12 @@
+请参考 Motion Prompt #145，为我的项目制作「滚动时间轴」（Timeline on scroll）。
+效果：滚动时时间轴的线条随之延伸
+参考示例的实现步骤：
+- 橙线随滚动向下延伸
+- 经过节点时点亮圆点并从右滑入年份和事件
+- 向上滚动时倒放
+适用场景：品牌发展历程。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#145
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/145.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #258，为我的项目制作「长虹玻璃效果」（Fluted glass）。
+效果：透过竖纹玻璃看到晃动的色彩
+参考示例的实现步骤：
+- 将玻璃面板划分为竖向棱条
+- 每条单独压缩背后的图形
+- 让面板缓慢左右漂移
+适用场景：条纹玻璃背景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#258
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/258.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

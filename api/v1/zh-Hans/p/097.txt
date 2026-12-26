@@ -1,0 +1,12 @@
+请参考 Motion Prompt #097，为我的项目制作「逆光」（Backlighting）。
+效果：光源位于主体后方
+参考示例的实现步骤：
+- 太阳移到人物脑后
+- 人物正面变暗，边缘出现亮线
+- 加一层浅暖色薄雾
+适用场景：夕阳人像、逆光氛围。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#097
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/097.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

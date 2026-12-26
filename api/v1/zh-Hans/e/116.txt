@@ -1,0 +1,30 @@
+// Motion Prompt #116 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#116
+//
+// 双色调 / Duotone
+// 专题: photo (摄影与布光) · element 20 · 分类: 色调与后期风格
+// 效果: 用一种颜色映射暗部，另一种映射亮部
+// 效果拆解:
+//   - 将暗部映射为靛蓝
+//   - 亮部映射为粉色
+//   - 中间调只在两色之间过渡
+// 原版技术参数（英文）：
+//   - Scene 3: a bust on the left (head centre x 140, y 82, radius 28 px) and hills, a house, trees and the sun (x 432, y 54, radius 15 px) on the right. 
+//   - Two colours: #1F2A5C for the dark end, #FF9FB2 for the light end
+//   - Conversion: from each colour’s luminance L, t = ((L − 70) / 180)^2.4, and the two colours are mixed by t (this spreads the light tones apart)
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 适用场景: 双色海报、统一品牌色。
+// 关键词: duotone, two-tone, gradient map, color overlay, poster, graphic
+// 尺寸: 539x208 px · 循环时长: 5 s
+// 依赖: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#116
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 20
+// デュオトーン: 暗い所を藍、明るい所をピンクの2色だけに置き換える
+CELLS[19] = cell((k, u) => {
+  const a = env(u);
+  const DUO = mapPal(BASE, c => mixc('#1F2A5C', '#FF9FB2', Math.pow(clamp((lum(c) - 70) / (250 - 70)), 2.4)));
+  stageLand(k, pal(BASE, DUO, a));
+});

@@ -1,0 +1,12 @@
+Motion Prompt #052의 「아코디언」(Accordion) 효과를 내 프로젝트에 적용해 주세요.
+효과: 제목을 클릭해 숨겨진 내용을 펼치거나 접는 컴포넌트
+구현 단계:
+- 첫 번째 항목의 제목을 클릭
+- 본문 영역을 펼치며 아래 항목들을 자연스럽게 밀어냄
+- 제목을 다시 클릭하면 본문을 접음
+활용 장면: FAQ나 긴 설명처럼 제목을 훑어보고 필요한 항목만 골라 열어 보게 할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#052
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/052.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

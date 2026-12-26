@@ -1,0 +1,12 @@
+Motion Prompt #103의 「골든아워」(Golden hour) 효과를 내 프로젝트에 적용해 주세요.
+효과: 해 질 녘이나 해 뜰 무렵의 낮고 따뜻한 빛
+구현 단계:
+- 태양을 지평선 바로 위 낮은 위치로 이동
+- 하늘과 지면을 따뜻한 주황빛 색감으로 물들임
+- 나무와 가로등에서 반대 방향으로 긴 그림자 드리움
+활용 장면: 따뜻하고 아련하며 부드러운 감성의 여행·인물 사진에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#103
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/103.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

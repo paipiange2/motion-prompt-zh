@@ -1,0 +1,30 @@
+// Motion Prompt #138 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#138
+//
+// 百叶窗转场 / Blinds transition
+// 专题: motion2 (动态图形 2) · element 18 · 分类: 转场与强调
+// 效果: 从细条缝隙中打开下一画面
+// 效果拆解:
+//   - 用平行条带覆盖画面
+//   - 逐步扩大条带间的空隙
+//   - 露出完整下一幕
+// 原版技术参数（英文）：
+//   - Day scene → night scene → day, 2.35 s each. Seven horizontal strips (208 ÷ 7 ≈ 29.7 px each).
+//   - 0.4–1.65 s (1.25 s), quadratic ease-in-out: in every strip at once, the next scene is revealed from the strip's top edge downward, opening from 0 to the full strip height.
+//   - The previous scene stays underneath. Neither picture moves.
+// 适用场景: 分条揭示画面。
+// 关键词: blinds, venetian-blinds, stripes, transition, wipe, scene-change
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#138
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 18
+// 18 ブラインド（細い帯ごとのすき間がだんだん広がって、次の画面が開く）
+CELLS[17] = abCell((k, w, h, u, a, b) => {
+  const p = eIOs(P(u, TA - 0.1, TB + 0.15)), N = 7, sh = h / N, S = [scrA, scrB];
+  S[a](k, w, h);
+  if (p <= 0) return;
+  k.save(); k.beginPath(); for (let i = 0; i < N; i++) k.rect(0, i * sh, w, sh * p + (p > 0.999 ? 1 : 0)); k.clip(); S[b](k, w, h); k.restore();
+});

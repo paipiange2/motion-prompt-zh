@@ -1,0 +1,58 @@
+// Motion Prompt #260 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#260
+//
+// 커스틱스 (물결 빛무늬) / Caustics
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 20 · 카테고리: 배경·질감
+// 효과: 물결에 모인 빛이 수면 아래 바닥에서 그물처럼 일렁이는 효과
+// 효과 단계:
+//   - 파란색에서 연파란색으로 이어지는 물 바닥 그라데이션을 깐다
+//   - 방향이 다른 여러 물결 파동을 합성해 밝은 그물 모양 빛무늬가 일렁이게 한다
+//   - 전경 튜브와 바닥 그림자가 물결에 맞춰 가볍게 흔들리게 연출한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport; water color #2F6BEB at the top → #9DB8F6 at the bottom. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - The net of light: three waves with different directions (0.35, 2.45, 4.15 rad) and scales (0.050, 0.043, 0.057), each sin(f·u + m·a + 1.6·sin(0.6f·v + n·a)), are summed, and points where the sum is near 0 are bright: brightness = (1 − |sum| / 1.6)^6 (u and v are the coordinates along and across each wave).
+//   - a = 2πt/4.7. m and n are whole numbers (1 and −1, −1 and 2, 2 and 1), so the pattern comes back after 4.7 s. Computed on a 128 × 43 grid and stretched.
+//   - Brightness v pulls the water color toward white. A float (radius 38, eight blue and white segments) bobs ±10 in x and ±5 in y, tilts 0.15 rad and casts a shadow on the floor.
+//   - Usually computed per pixel in a WebGL shader. Summing waves into a web of bright lines imitates where light gathers on a real pool floor.
+// 활용 장면: 수영장, 리조트, 해변, 음료 사이트에서 시원한 물속 청량감을 줄 때.
+// 태그: caustics, water, shader, webgl, pool, light, background
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#260
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 20
+// 20 コースティクス（水の底に、波で集まった光の網目がゆらめき続ける。プールの見出しと浮き輪が上に乗る）
+CELLS[19] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 2);
+  const ph = W1 * u;
+  const A = hex(C.blue), B = hex(C.blueM), L = hex('#FFFFFF');
+  view(k, () => {
+    // 光の網目（自前の式）: 向きと細かさの違う3つの波 w = sin(f·(向きの座標) + m·a + 1.6·sin(0.6f·(直角の座標) + n·a)) を足し、
+    // 和が0に近い所ほど明るくする（明るさ = (1 − |和| / 1.6)^6）。a = 2πt/4.7、m・n は整数なので4.7秒で元に戻る
+    const WV = [[0.35, 0.050, 1, -1], [2.45, 0.043, -1, 2], [4.15, 0.057, 2, 1]].map(([th, f, m, n]) => [Math.cos(th), Math.sin(th), f, m, n]);
+    const NX = 128, NY = 43;
+    field(k, 'caustic', 0, 0, VW, VH, NX, NY, (i, j) => {
+      const px = (i + 0.5) * VW / NX, py = (j + 0.5) * VH / NY;
+      let sum = 0;
+      for (const [c, s2, f, m, n] of WV) { const u1 = px * c + py * s2, u2 = -px * s2 + py * c; sum += Math.sin(f * u1 + m * ph + 1.6 * Math.sin(0.6 * f * u2 + n * ph)); }
+      const v = Math.pow(clamp(1 - Math.abs(sum) / 1.6), 6);
+      const d = j / NY;
+      const r = lerp(A[0], B[0], d), g = lerp(A[1], B[1], d), bb = lerp(A[2], B[2], d);
+      return `rgb(${lerp(r, L[0], v) | 0},${lerp(g, L[1], v) | 0},${lerp(bb, L[2], v) | 0})`;
+    });
+    // 浮き輪（影は水の底に落ちる）
+    const fx = 400 + 10 * Math.sin(W1 * u), fy = 70 + 5 * Math.sin(2 * W1 * u);
+    k.fillStyle = 'rgba(30,30,33,.18)'; k.beginPath(); k.ellipse(fx + 18, fy + 44, 44, 16, 0, 0, 7); k.fill();
+    k.save(); k.translate(fx, fy); k.rotate(0.15 * Math.sin(W1 * u));
+    for (let i = 0; i < 8; i++) { k.fillStyle = i % 2 ? '#fff' : C.blue; k.beginPath(); k.arc(0, 0, 38, i * Math.PI / 4, (i + 1) * Math.PI / 4); k.arc(0, 0, 18, (i + 1) * Math.PI / 4, i * Math.PI / 4, true); k.fill(); }
+    k.fillStyle = 'rgba(255,255,255,.35)'; k.beginPath(); k.ellipse(-14, -22, 12, 5, -0.6, 0, 7); k.fill();
+    k.restore();
+    k.save(); k.shadowColor = 'rgba(30,30,33,.3)'; k.shadowBlur = 8;
+    txt(k, 'POOL DAYS', 30, 58, `800 11px ${EN}`, 'rgba(255,255,255,.9)', 'left', 'alphabetic', '3px');
+    txt(k, '夏日水底。', 28, 96, `900 28px ${JP}`, '#fff'); k.restore();
+    k.fillStyle = '#fff'; rr(k, 30, 116, 96, 26, 13); k.fill(); txt(k, '立即预订', 78, 129.5, `800 11px ${JP}`, C.blue, 'center', 'middle');
+  });
+};

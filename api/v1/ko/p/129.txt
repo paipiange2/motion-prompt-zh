@@ -1,0 +1,12 @@
+Motion Prompt #129의 「텍스트 스크램블」(Text scramble) 효과를 내 프로젝트에 적용해 주세요.
+효과: 무작위 문자가 빠르게 바뀌다가 올바른 글자로 고정되는 효과
+구현 단계:
+- 초기 상태에서 모든 자리에 무작위 문자 빠르게 교체
+- 왼쪽부터 오른쪽으로 시간차를 두고 한 글자씩 확정
+- 확정 순간 강조 색상과 탄성으로 완성된 단어 표시
+활용 장면: 헤드라인, 숫자, 코드명 등장에 해독·해킹·테크 분위기를 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#129
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/129.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

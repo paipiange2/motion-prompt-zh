@@ -1,0 +1,12 @@
+请参考 Motion Prompt #021，为我的项目制作「翻转」（Flip）。
+效果：像卡片翻面一样展示另一侧
+参考示例的实现步骤：
+- 以卡片竖向中轴为转轴
+- 转到侧面时切换内容
+- 展开背面并轻微回弹
+适用场景：问答、卡片正反面。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#021
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/021.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

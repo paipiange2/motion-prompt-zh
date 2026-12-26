@@ -1,0 +1,12 @@
+Motion Prompt #150의 「스크롤스파이」(Scrollspy) 효과를 내 프로젝트에 적용해 주세요.
+효과: 현재 읽고 있는 섹션이 목차에 자동으로 강조 표시되는 기능
+구현 단계:
+- 스크롤 위치 기준으로 현재 뷰포트 상단에 걸린 섹션 판별
+- 고정된 목차에서 해당 항목에 배경과 강조선, 진한 텍스트 적용
+- 다음 섹션으로 넘어가면 기존 강조를 해제하고 새 항목으로 부드럽게 이동
+활용 장면: 긴 아티클, 기술 문서, FAQ에서 현재 읽는 위치를 전체 구조 속에서 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#150
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/150.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

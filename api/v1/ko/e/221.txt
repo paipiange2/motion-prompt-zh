@@ -1,0 +1,61 @@
+// Motion Prompt #221 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#221
+//
+// 마인드맵 / Mind map
+// 팩: diagram (프레젠테이션 도표와 차트) · element 05 · 카테고리: 생각을 정리하는 도표
+// 효과: 중심 주제에서 사방으로 아이디어를 뻗어 나가는 도표
+// 효과 단계:
+//   - 중앙에 핵심 주제 박스를 띄워 양쪽으로 전개한다
+//   - 좌우로 부드러운 곡선 주가지 6개를 뻗어 그린다
+//   - 주가지 끝에서 잔가지와 소형 키워드 노드를 덧붙인다
+// 원본 기술 파라미터 (영어):
+//   - Center: a 100×44 px blue rounded box with white text "テーマ" (19 px), popping in at 0.4 s over 0.3 s (ease-out-back)
+//   - Branches: six cubic Bézier curves (3 px), three to each side, growing over 0.5 s from 0.7 s, 0.09 s apart, each ending in a 54×24 px node; mid blue and gray alternate
+//   - Twigs: thinner 2.5 px curves grow from the branch ends over 0.35 s (from 1.45 s), each ending in a small 40×18 px node
+//   - Shape: curved branches and word nodes, unlike the nested rings of #240 Concentric circle diagram
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 브레인스토밍이나 한 주제와 연결된 생각을 넓혀 정리할 때.
+// 태그: mind map, brainstorm, ideas, radial, branches, central topic, mindmap
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#221
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 05
+// 05 マインドマップ: a center word, curved branches out to both sides, then smaller twigs
+const MM = [
+  // [side, end dx, end dy, color, twigs [dx, dy]]
+  [1, 128, -52, C.blueM, [[204, -72], [204, -32]]],
+  [1, 142, 8, C.g4, []],
+  [1, 124, 56, C.blueM, [[204, 76]]],
+  [-1, 128, -52, C.g4, [[204, -70]]],
+  [-1, 140, 10, C.blueM, []],
+  [-1, 124, 56, C.g4, [[204, 36], [204, 76]]],
+];
+function mindmap(k, w, h, u) {
+  bg(k, w, h);
+  k.globalAlpha = fade(u);
+  const cx = w / 2, cy = h / 2;
+  MM.forEach(([sd, ex, ey, col, twigs], i) => {
+    const x0 = cx + sd * 40, x1 = cx + sd * ex, y1 = cy + ey;
+    const pts = bezPts([x0, cy], [cx + sd * 78, cy], [cx + sd * (ex - 50), y1], [x1 - sd * 26, y1]);
+    pen(k, col, 3); trace(k, pts, easeInOut(P(u, 0.7 + i * 0.09, 1.2 + i * 0.09)));
+    twigs.forEach(([tx, ty], j) => {
+      const a = [x1 + sd * 26, y1], b = [cx + sd * tx - sd * 20, cy + ty], t0 = 1.45 + i * 0.07 + j * 0.05;
+      const tp = bezPts(a, [a[0] + sd * 22, a[1]], [b[0] - sd * 26, b[1]], b, 16);
+      pen(k, col, 2.5); trace(k, tp, easeInOut(P(u, t0, t0 + 0.35)));
+      box(k, cx + sd * tx, cy + ty, 40, 18, 9, pop(u, t0 + 0.3, 0.25), col === C.g4 ? C.g3 : C.blueL);
+    });
+    box(k, x1, y1, 54, 24, 12, pop(u, 1.15 + i * 0.09, 0.28), col === C.g4 ? C.g4 : C.blueM);
+  });
+  const s = pop(u, 0.4);
+  if (s > 0.01) {
+    k.save(); k.translate(cx, cy); k.scale(s, s);
+    k.fillStyle = C.blue; rr(k, -50, -22, 100, 44, 22); k.fill();
+    txt(k, '主题', 0, 1, `700 19px ${FONT}`, '#FFFFFF', 'center', 'middle');
+    k.restore();
+  }
+  k.globalAlpha = 1;
+}
+CELLS[4] = mindmap;

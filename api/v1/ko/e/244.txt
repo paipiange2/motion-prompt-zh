@@ -1,0 +1,66 @@
+// Motion Prompt #244 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#244
+//
+// 멀티 스크롤 (분할 역방향 스크롤) / Multi-scroll (split scrolling)
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 04 · 카테고리: 스크롤·드래그 효과
+// 효과: 좌우 두 열이 서로 반대 방향으로 스크롤되는 연출
+// 효과 단계:
+//   - 화면을 좌우 두 개의 독립된 세로 열로 분할한다
+//   - 스크롤 시 왼쪽 열은 위로, 오른쪽 열은 아래로 반대 이동시킨다
+//   - 각 단계마다 좌우 열의 제목과 이미지 쌍이 정확히 정렬되게 한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport split into two 255.5 px columns; each pair is one screen high (170). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Pair index s: 0→1 over 0.35–1.15 s, 1→2 over 1.95–2.75 s, 2→0 over 3.6–4.45 s (cubic ease-in-out).
+//   - The left column places pair i at y = (i − s) × 170, the right column at y = (s − i) × 170 (its pairs are stacked bottom-up, so it moves the other way). Each change moves both columns by 170 px.
+//   - Pairs: 01 COLOR (blue #2F6BEB), 02 SHAPE (light blue #C9D8FB), 03 MOTION (mid blue #9DB8F6). A white divider in the middle, three dots for the current pair, and opposite arrows while it moves.
+//   - Not the same as #144 Split screen (showing parts side by side). Multi-scroll moves the split columns in opposite directions on scroll.
+// 활용 장면: 한 화면에 제목 하나와 이미지 하나를 강렬한 전환으로 보여 주는 브랜드·프로젝트 페이지.
+// 태그: multiscroll, split-scrolling, opposite, columns, scroll, fullpage
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#244
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 04
+// 04 マルチスクロール（画面を左右2列に分け、1回のスクロールで左の列は上へ、右の列は下へ動いて、次の組がそろう）
+CELLS[3] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 0);
+  const s = steps([[0.35, 0], [1.15, 1], [1.95, 1], [2.75, 2], [3.6, 2], [4.45, 0]], u);   // いまの組（0〜2）
+  const HW = VW / 2;
+  const SEC = [[C.blue, '01', 'COLOR', 0], [C.blueL, '02', 'SHAPE', 1], [C.blueM, '03', 'MOTION', 3]];
+  view(k, () => {
+    // 左の列: 0,1,2 の順に上から並び、上へ流れる
+    k.save(); k.beginPath(); k.rect(0, 0, HW, VH); k.clip();
+    SEC.forEach(([col, no, word], i) => {
+      const y = (i - s) * VH;
+      if (y > VH || y < -VH) return;
+      k.fillStyle = col; k.fillRect(0, y, HW, VH);
+      const dark = col === C.blueL || col === C.blueM;
+      txt(k, no, 28, y + 44, `700 12px ${MONO}`, dark ? C.ink : 'rgba(255,255,255,.75)');
+      txt(k, word, 26, y + 96, `900 40px ${EN}`, dark ? C.ink : '#fff', 'left', 'alphabetic', '1px');
+      bars(k, 28, y + 116, 150, 2, dark ? 'rgba(30,30,33,.25)' : 'rgba(255,255,255,.45)');
+    });
+    k.restore();
+    // 右の列: 2,1,0 の順に上から並び（組 i は下から i 番目）、下へ流れる
+    k.save(); k.beginPath(); k.rect(HW, 0, HW, VH); k.clip();
+    SEC.forEach(([col, no, word, v], i) => {
+      const y = (s - i) * VH;
+      if (y > VH || y < -VH) return;
+      art(k, HW, y, HW, VH, v, 0);
+    });
+    k.restore();
+    // 真ん中の境目と、組の目印
+    k.fillStyle = '#fff'; k.fillRect(HW - 1, 0, 2, VH);
+    for (let i = 0; i < 3; i++) { const on = clamp(1 - Math.abs(s - i) * 1.5); k.fillStyle = `rgba(255,255,255,${0.45 + 0.55 * on})`; k.beginPath(); k.arc(HW, 58 + i * 27, 3.5 + 2 * on, 0, 7); k.fill(); k.strokeStyle = 'rgba(30,30,33,.25)'; k.lineWidth = 1; k.stroke(); }
+    // 矢印（動いている間だけ。左右は逆向き）
+    const ds = steps([[0.35, 0], [1.15, 1], [1.95, 1], [2.75, 2], [3.6, 2], [4.45, 0]], u + 0.02) - s;
+    if (Math.abs(ds) > 1e-4) {
+      const d = ds > 0 ? 1 : -1;
+      k.fillStyle = '#fff';
+      const tri = (x, y, up) => { k.beginPath(); k.moveTo(x, y + (up ? -7 : 7)); k.lineTo(x - 8, y + (up ? 5 : -5)); k.lineTo(x + 8, y + (up ? 5 : -5)); k.fill(); };
+      tri(HW - 22, 146, d > 0); tri(HW + 22, 146, d < 0);
+    }
+  });
+};

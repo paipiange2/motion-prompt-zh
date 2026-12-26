@@ -1,0 +1,12 @@
+Motion Prompt #197의 「점묘화」(Pointillism) 효과를 내 프로젝트에 적용해 주세요.
+효과: 작은 색점을 나란히 찍어 형태와 빛을 만드는 화풍
+구현 단계:
+- 선이나 면 대신 눈에 띄는 독립된 색점으로 대상 전체를 채운다
+- 인접한 색점을 문지르지 않고 나란히 병치한다
+- 점의 밀도와 색 대비로 명암과 형태를 표현한다
+활용 장면: 밝고 경쾌하며 리드미컬한 수작업 질감의 풍경이나 일러스트.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#197
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/197.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

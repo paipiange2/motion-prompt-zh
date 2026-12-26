@@ -1,0 +1,25 @@
+// Motion Prompt #206 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#206
+//
+// 层叠纸雕 / Layered paper art
+// 专题: artstyle (绘画风格) · element 14 · 分类: 平面设计风格
+// 效果: 彩纸剪开层层叠放，靠阴影做出纵深
+// 效果拆解:
+//   - 把轮廓拆成多层彩纸
+//   - 按前后关系叠放
+//   - 在层与层的边缘添加投影
+// 原版技术参数（英文）：
+//   - Material: cut colored paper stacked in many layers
+//   - Look: shadows fall at each step between layers, giving depth
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: 立体贺卡、纸雕风景。
+// 关键词: paper cut, layered paper, papercut, shadow box, depth, craft
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#206
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 14
+// 重ね切り絵: 色紙を切って重ね、段差の影で奥行き
+CELLS[13] = (k, w, h, u) => gafu(k, w, h, u, '14');

@@ -1,0 +1,12 @@
+Motion Prompt #013의 「리퀴드 모션」(Liquid motion) 효과를 내 프로젝트에 적용해 주세요.
+효과: 도형이 액체처럼 흐르고 갈라지며 하나로 합쳐지는 움직임
+구현 단계:
+- 액체 덩어리를 한 방향으로 길게 늘림
+- 가운데가 가늘어지며 물방울로 분리
+- 물방울들이 가까워지면 다시 하나로 융합
+활용 장면: 로고, 배경, 연결 동작에 부드럽고 유기적인 느낌을 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#013
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/013.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+Motion Prompt #174의 「팔로우 샷」(Follow shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이는 피사체의 뒤를 따라가며 촬영하는 쇼트
+구현 단계:
+- 인물 뒤쪽 일정 거리에서 동일한 곡선 경로를 따라 이동
+- 카메라 시선을 항상 앞선 인물의 뒷모습 방향으로 유지
+- 전경 지형물이 지나가며 동행하는 듯한 깊이감 강조
+활용 장면: 인물과 함께 새로운 공간으로 들어서거나 게임 같은 3인칭 시점을 연출할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#174
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/174.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

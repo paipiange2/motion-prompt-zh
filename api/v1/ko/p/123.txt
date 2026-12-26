@@ -1,0 +1,12 @@
+Motion Prompt #123의 「바운스」(Bounce) 효과를 내 프로젝트에 적용해 주세요.
+효과: 떨어져 바닥에 부딪히며 점점 낮게 튀다가 멈추는 움직임
+구현 단계:
+- 중력 가속도로 공이 바닥을 향해 낙하
+- 바닥에 닿을 때마다 반발력을 줄여 점점 낮게 튀어 오름
+- 충격 시 순간 찌그러짐과 그림자 크기 변화를 더해 자연스럽게 정지
+활용 장면: 아이콘, 글자, 제품이 떨어져 착지할 때 무게감과 탄력을 표현할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#123
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/123.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+Motion Prompt #176의 「플라이 스루」(Fly-through) 효과를 내 프로젝트에 적용해 주세요.
+효과: 창문이나 문 같은 틈을 통과해 다음 공간으로 날아 들어가는 무빙
+구현 단계:
+- 창문이 있는 벽을 향해 카메라를 정면으로 전진
+- 창문 개구부 중심을 그대로 통과하며 실내외 경계 돌파
+- 통과 직후 너머 공간과 인물이 화면을 가득 채우도록 연결
+활용 장면: 건물 안으로 들어가는 오프닝이나 공간에서 공간으로 한 번에 이동할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#176
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/176.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

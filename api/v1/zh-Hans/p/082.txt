@@ -1,0 +1,12 @@
+请参考 Motion Prompt #082，为我的项目制作「悬停图片放大」（Image zoom on hover）。
+效果：图片在固定边框内放大
+参考示例的实现步骤：
+- 固定图片外框
+- 悬停时缓慢放大框内图片
+- 指针离开后恢复
+适用场景：商品细节、图库预览。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#082
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/082.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

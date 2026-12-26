@@ -1,0 +1,12 @@
+Motion Prompt #100의 「스플릿 라이팅」(Split lighting) 효과를 내 프로젝트에 적용해 주세요.
+효과: 정측면 빛으로 얼굴을 밝은 면과 어두운 면 반반으로 분할
+구현 단계:
+- 주광을 정면 20°에서 측면 90° 위치로 이동
+- 각도 변화에 따라 얼굴의 그림자 영역 확대
+- 콧대를 지나는 중앙선을 경계로 명암을 좌우 절반으로 분할
+활용 장면: 강렬하고 긴장감 있거나 극적인 분위기의 인물 사진을 찍을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#100
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/100.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

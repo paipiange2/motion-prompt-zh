@@ -1,0 +1,12 @@
+Motion Prompt #095의 「애니메이트 그라데이션」(Animated gradient) 효과를 내 프로젝트에 적용해 주세요.
+효과: 배경의 여러 색상이 천천히 떠다니며 자연스럽게 섞이는 효과
+구현 단계:
+- 파란색과 주황색 컬러 블롭을 타이틀 뒤쪽 배경에 배치
+- 경계를 부드럽게 블러 처리하고 원형 궤도를 따라 이동
+- 색상들이 계속 겹치고 섞이며 잔잔한 변화를 유지
+활용 장면: 사진 없이도 히어로 영역이나 헤드라인 배경에 은은한 색감과 생기를 불어넣을 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#095
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/095.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

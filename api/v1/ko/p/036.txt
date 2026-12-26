@@ -1,0 +1,12 @@
+Motion Prompt #036의 「더치 앵글」(Dutch angle) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라를 옆으로 기울여 수평선이 대각선이 되게 만드는 구도
+구현 단계:
+- 수평 구도에서 촬영을 시작
+- 렌즈 광축을 중심으로 카메라를 회전
+- 수평선이 대각선으로 기운 상태에 고정
+활용 장면: 불안감, 긴장감, 균형이 무너진 위화감을 시각적으로 전달할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#036
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/036.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

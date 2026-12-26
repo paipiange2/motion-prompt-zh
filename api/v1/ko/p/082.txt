@@ -1,0 +1,12 @@
+Motion Prompt #082의 「호버 이미지 줌」(Image zoom on hover) 효과를 내 프로젝트에 적용해 주세요.
+효과: 외곽 틀은 고정한 채 마우스를 올리면 안쪽 사진만 부드럽게 커지는 효과
+구현 단계:
+- 이미지 컨테이너 외곽 크기를 고정하고 넘침을 숨김
+- 호버 시 내부 사진만 천천히 확대
+- 커서가 벗어나면 원래 배율로 복원
+활용 장면: 포트폴리오, 상품 목록, 아티클 썸네일 그리드에서 선택 대상을 또렷하게 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#082
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/082.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

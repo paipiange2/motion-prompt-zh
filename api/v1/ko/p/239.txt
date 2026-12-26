@@ -1,0 +1,12 @@
+Motion Prompt #239의 「쉐브론 프로세스」(Chevron process) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화살표 모양 블록을 가로로 이어 단계 순서를 보여주는 도표
+구현 단계:
+- 맞물리는 화살표 모양 블록 5개를 왼쪽에서 차례로 슬라이드시킨다
+- 단계가 진행될수록 연파랑에서 진파랑으로 색을 깊게 변화시킨다
+- 각 단계 블록 아래에 짧은 요약 설명 줄을 덧붙인다
+활용 장면: 교육 일정이나 도입 절차처럼 일렬로 이어지는 단계를 깔끔하게 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#239
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/239.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

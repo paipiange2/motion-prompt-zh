@@ -1,0 +1,26 @@
+// Motion Prompt #205 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#205
+//
+// Risograph 孔版印刷 / Risograph print
+// 专题: artstyle (绘画风格) · element 13 · 分类: 平面设计风格
+// 效果: 两三种油墨略微错位叠印
+// 效果拆解:
+//   - 仅用黄色与青绿色两种油墨
+//   - 让套印图层轻微错位
+//   - 保留油墨颗粒和纸纹
+// 原版技术参数（英文）：
+//   - Medium: stencil printing with two or three inks (Risograph)
+//   - Look: misregistration between layers, ink grain and paper texture stand out; the sample uses yellow and teal
+//   - Note: two colors blended smoothly look like a duotone (#116); keep the offset and grain
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: 独立刊物、限色海报。
+// 关键词: risograph, riso, print, misregistration, grain, zine
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#205
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 13
+// リソグラフ: 2〜3色のインクがずれて重なる
+CELLS[12] = (k, w, h, u) => gafu(k, w, h, u, '13');

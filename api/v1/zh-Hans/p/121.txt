@@ -1,0 +1,12 @@
+请参考 Motion Prompt #121，为我的项目制作「预备动作」（Anticipation）。
+效果：运动前先向反方向稍稍蓄力
+参考示例的实现步骤：
+- 方块先向反方向后撤
+- 压缩身体蓄力
+- 快速向前冲出
+适用场景：起跑、起跳前的蓄势。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#121
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/121.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

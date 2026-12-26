@@ -1,0 +1,12 @@
+请参考 Motion Prompt #058，为我的项目制作「轮播图」（Carousel）。
+效果：横向滑动切换展示项
+参考示例的实现步骤：
+- 点击右箭头
+- 整排图片向左移动一格
+- 下方圆点同步切换
+适用场景：横幅、商品图集。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#058
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/058.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

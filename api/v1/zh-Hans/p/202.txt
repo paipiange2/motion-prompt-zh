@@ -1,0 +1,12 @@
+请参考 Motion Prompt #202，为我的项目制作「霓虹灯招牌」（Neon sign）。
+效果：在暗墙上用发光灯管勾出形状
+参考示例的实现步骤：
+- 以深色砖墙为背景
+- 用霓虹灯管描出轮廓
+- 在灯管周围叠加柔和辉光
+适用场景：夜景店招。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#202
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/202.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

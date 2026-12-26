@@ -1,0 +1,12 @@
+请参考 Motion Prompt #117，为我的项目制作「青橙色调」（Teal and orange）。
+效果：阴影偏青，肤色与高光偏橙
+参考示例的实现步骤：
+- 阴影和背景偏青
+- 阳光及人物亮边偏橙
+- 保留亮暗层次
+适用场景：电影感互补色调。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#117
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/117.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

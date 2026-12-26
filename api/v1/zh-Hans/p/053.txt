@@ -1,0 +1,12 @@
+请参考 Motion Prompt #053，为我的项目制作「下拉选择框」（Dropdown (select)）。
+效果：点击字段展开选项列表
+参考示例的实现步骤：
+- 点击输入框
+- 向下展开四个选项
+- 选中后回填并收起列表
+适用场景：单选表单。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#053
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/053.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

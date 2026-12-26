@@ -1,0 +1,12 @@
+Motion Prompt #252의 「유체 시뮬레이션」(Fluid simulation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 커서가 지나가면 소용돌이치는 컬러 연기가 피어오르는 효과
+구현 단계:
+- 포인터 이동 경로를 따라 일정 간격으로 컬러 연기 입자를 방출한다
+- 연기가 나선형으로 소용돌이치며 바깥과 위쪽으로 퍼지게 계산한다
+- 시간 경과에 따라 농도를 낮춰 배경색으로 부드럽게 녹아들게 한다
+활용 장면: 음악, 아트, 테크 랜딩 페이지에서 배경을 직접 만지는 인터랙션을 강조할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#252
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/252.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

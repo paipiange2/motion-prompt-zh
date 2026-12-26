@@ -1,0 +1,12 @@
+Motion Prompt #193의 「수채화」(Watercolor) 효과를 내 프로젝트에 적용해 주세요.
+효과: 번짐과 흰 종이 여백이 살아 있는 은은한 그림
+구현 단계:
+- 투명하고 옅은 색으로 바탕을 칠한다
+- 가장자리가 자연스럽게 번지고 물감이 고이게 표현한다
+- 칠하지 않은 종이의 흰 여백과 하이라이트를 남긴다
+활용 장면: 그림책, 일러스트, 계절 카드처럼 부드럽고 따뜻한 손그림 느낌을 낼 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#193
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/193.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #179，为我的项目制作「POV 镜头」（POV shot）。
+效果：以角色的视线观看
+参考示例的实现步骤：
+- 相机放在角色视点
+- 随步伐摇动，下缘露出双手
+- 前方人物朝镜头招手
+适用场景：第一人称体验。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#179
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/179.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

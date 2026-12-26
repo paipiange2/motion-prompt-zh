@@ -1,0 +1,12 @@
+请参考 Motion Prompt #205，为我的项目制作「Risograph 孔版印刷」（Risograph print）。
+效果：两三种油墨略微错位叠印
+参考示例的实现步骤：
+- 仅用黄色与青绿色两种油墨
+- 让套印图层轻微错位
+- 保留油墨颗粒和纸纹
+适用场景：独立刊物、限色海报。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#205
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/205.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

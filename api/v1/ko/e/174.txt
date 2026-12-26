@@ -1,0 +1,31 @@
+// Motion Prompt #174 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#174
+//
+// 팔로우 샷 / Follow shot
+// 팩: camera2 (카메라 워크와 전환 2) · element 06 · 카테고리: 카메라 무빙
+// 효과: 움직이는 피사체의 뒤를 따라가며 촬영하는 쇼트
+// 효과 단계:
+//   - 인물 뒤쪽 일정 거리에서 동일한 곡선 경로를 따라 이동
+//   - 카메라 시선을 항상 앞선 인물의 뒷모습 방향으로 유지
+//   - 전경 지형물이 지나가며 동행하는 듯한 깊이감 강조
+// 원본 기술 파라미터 (영어):
+//   - Path: the person walks the curve x = 1.8·sin(2.2s), depth z = 4 + 9s (s from 0 to 1), from 4 m to 13 m away
+//   - Camera: follows on the same curve at s-0.4 (about 3.6–3.9 m behind) and always faces the person, yaw = atan2(person x - camera x, person z - camera z); height 1.5 m
+//   - Timing: 0.3 s to 4.2 s (3.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)); legs and arms swing by sin(s×30)×0.42 rad
+//   - The person stays near the centre of frame, seen from behind; posts and a rock beside the path sweep past in the foreground (#029 Tracking shot runs alongside)
+//   - Return: cross-fade back to the start over the last 0.5 s (one pass = 4.7 s); top-right readout shows the distance to the person (FOLLOW 3.6–3.9m)
+// 활용 장면: 인물과 함께 새로운 공간으로 들어서거나 게임 같은 3인칭 시점을 연출할 때.
+// 태그: follow shot, follow, behind, third person, trail, walk, camera move
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#174
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 06
+// 06 フォローショット: 蛇行して歩く人物の後ろを、少し遅れて同じ道筋でついていく（#029 トラッキングは真横に並ぶ）
+CELLS[5] = shot(camCell((k, w, h, p) => {
+  const path = s => [1.8 * Math.sin(s * 2.2), 4 + s * 9];
+  const [px, pz] = path(p), [cx, cz] = path(p - 0.4);
+  world(k, w, h, cam({ x: cx, z: cz, y: 1.5, yaw: Math.atan2(px - cx, pz - cz) }), { person: { x: px, z: pz, walk: p * 30 }, fg: [[-2.4, 7], [2.6, 9.5, 'rock'], [-1.5, 12]] });
+}, p => `FOLLOW ${Math.hypot(1.8 * Math.sin(p * 2.2) - 1.8 * Math.sin((p - 0.4) * 2.2), 3.6).toFixed(1)}m`, 0.3, 4.2));

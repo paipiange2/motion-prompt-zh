@@ -1,0 +1,41 @@
+// Motion Prompt #002 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#002
+//
+// 交错动画 / Stagger
+// 专题: motion (动态图形) · element 02 · 分类: 入场与文字
+// 效果: 多个元素错开时间依次出现
+// 效果拆解:
+//   - 七根柱子底部对齐
+//   - 从左到右每根错开 0.12 秒
+//   - 顶端白点再迟 0.34 秒出现
+// 原版技术参数（英文）：
+//   - One pass per 2.35 s. Seven bars (width 44, gap 20, heights 52, 84, 68, 112, 92, 136, 158), coloured blue, coral, yellow, mint in rotation.
+//   - Bar i (0-based) starts at 0.15 + 0.12·i s and grows from 0 to full height in 0.5 s with backOut (s = 2.6), anchored at the baseline, overshooting and settling.
+//   - White dot (radius 6.5, 16 px above the bar top): starts 0.34 s after its bar with spring 1 − e^(−7t)·cos(16t).
+//   - Exit: bars shrink with cubic ease-in over 0.26 s starting at 1.78 + 0.045·i s; dots vanish first, over 0.2 s from 1.70 + 0.045·i s.
+// 适用场景: 图表、列表入场。
+// 关键词: stagger, sequence, delay, cascade, bar-chart, list, entrance
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#002
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 02
+// 02 スタガー（グラフの棒が、少しずつ時間をずらして順に立ち上がる）
+CELLS[1] = (k, w, h, u) => {
+  stage(k);
+  const N = 7, BW = 44, G = 20, x0 = (w - (N * BW + (N - 1) * G)) / 2, base = h - 30;
+  const HS = [52, 84, 68, 112, 92, 136, 158];
+  k.fillStyle = C.navy3; rr(k, x0 - 18, base, N * BW + (N - 1) * G + 36, 5, 2.5); k.fill();
+  const lu = mod(u, CYC / 2);
+  for (let i = 0; i < N; i++) {
+    const t0 = 0.15 + i * 0.12, g = backOut(P(lu, t0, t0 + 0.5), 2.6) * (1 - eIn(P(lu, 1.78 + i * 0.045, 2.04 + i * 0.045)));
+    if (g <= 0.001) continue;
+    const hh = HS[i] * g, x = x0 + i * (BW + G);
+    k.fillStyle = PAL[i % 4]; rr(k, x, base - hh, BW, hh, [12, 12, 3, 3]); k.fill();
+    // 棒の上の点（さらに遅れて出る）
+    const d = spring(lu - t0 - 0.34, 16, 7) * (1 - eIn(P(lu, 1.7 + i * 0.045, 1.9 + i * 0.045)));
+    if (d > 0.01) { k.fillStyle = '#fff'; k.beginPath(); k.arc(x + BW / 2, base - hh - 16, 6.5 * d, 0, 7); k.fill(); }
+  }
+};

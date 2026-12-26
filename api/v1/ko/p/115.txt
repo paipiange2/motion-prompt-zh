@@ -1,0 +1,12 @@
+Motion Prompt #115의 「흑백」(Black and white) 효과를 내 프로젝트에 적용해 주세요.
+효과: 색을 모두 빼고 명암만으로 형태와 빛을 표현
+구현 단계:
+- 화면 전체의 채도를 단계적으로 제거
+- 모든 색상을 휘도 기반의 회색조로 변환
+- 대비를 소폭 높여 명암만으로 형태와 질감 강조
+활용 장면: 시간을 초월한 느낌이나 색보다 형태·빛·표정에 집중하고 싶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#115
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/115.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

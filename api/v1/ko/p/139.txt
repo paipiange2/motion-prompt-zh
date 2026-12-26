@@ -1,0 +1,12 @@
+Motion Prompt #139의 「큐브 전환」(Cube transition) 효과를 내 프로젝트에 적용해 주세요.
+효과: 정육면체가 회전하듯 앞면이 넘어가고 옆면이 나타나는 3D 전환
+구현 단계:
+- 두 화면을 맞닿은 정육면체의 인접한 두 면에 배치
+- 중심 세로축을 기준으로 원근감을 살려 90° 회전
+- 멀어지는 면은 어둡게, 정면으로 오는 면은 밝게 음영 처리
+활용 장면: 상품, 요금제, 여러 화면을 입체감 있게 차례대로 넘겨 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#139
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/139.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

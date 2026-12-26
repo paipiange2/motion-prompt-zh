@@ -1,0 +1,12 @@
+请参考 Motion Prompt #188，为我的项目制作「圈出」（Iris out）。
+效果：圆形窗口收拢，画面变黑
+参考示例的实现步骤：
+- 以人物为中心收缩圆形窗口
+- 画面完全变黑时换景
+- 重新扩大圆窗显出下一幕
+适用场景：复古片尾、焦点收束。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#188
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/188.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #040，为我的项目制作「定格」（Freeze frame）。
+效果：让动作暂停片刻
+参考示例的实现步骤：
+- 在跳跃最高点停住画面
+- 保持同一帧 1.4 秒
+- 从原位置恢复播放
+适用场景：强调瞬间、人物介绍。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#040
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/040.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

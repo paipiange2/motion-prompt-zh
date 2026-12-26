@@ -1,0 +1,12 @@
+请参考 Motion Prompt #222，为我的项目制作「流程图」（Flowchart）。
+效果：用菱形分支一步步走完流程
+参考示例的实现步骤：
+- 依次展示起点、步骤、判断和终点
+- 从判断节点画回路
+- 圆点沿路径回退一次再到终点
+适用场景：判断分支与业务步骤。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#222
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/222.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #022，为我的项目制作「扫光」（Light sweep）。
+效果：光带扫过物体表面
+参考示例的实现步骤：
+- 将斜向光带限制在徽章内
+- 让光带从一端扫到另一端
+- 离开时在边角点亮星芒
+适用场景：标志、会员徽章。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#022
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/022.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

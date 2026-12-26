@@ -1,0 +1,12 @@
+请参考 Motion Prompt #246，为我的项目制作「揭示式页脚」（Reveal footer）。
+效果：正文上移，露出固定在底部的页脚
+参考示例的实现步骤：
+- 把蓝色页脚固定在正文下方
+- 滚到末尾让正文带阴影上移
+- 露出的页脚内容也略微上滑
+适用场景：自然揭示页尾信息。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#246
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/246.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

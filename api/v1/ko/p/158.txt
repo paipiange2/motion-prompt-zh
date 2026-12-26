@@ -1,0 +1,12 @@
+Motion Prompt #158의 「플로팅 라벨」(Floating label) 효과를 내 프로젝트에 적용해 주세요.
+효과: 입력창을 누르면 안내 라벨이 작아져 상단 테두리로 올라가는 효과
+구현 단계:
+- 입력창 포커스 시 라벨 크기를 줄여 상단 테두리 위로 이동
+- 라벨 뒤쪽 테두리를 가리고 포커스 강조 색상 적용
+- 입력값이 비어 있고 포커스가 해제되면 라벨을 입력창 내부로 복귀
+활용 장면: 항목이 많은 입력 폼에서 라벨을 유지하면서도 공간을 간결하게 쓰고 싶을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#158
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/158.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

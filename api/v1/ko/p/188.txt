@@ -1,0 +1,12 @@
+Motion Prompt #188의 「아이리스 아웃」(Iris out) 효과를 내 프로젝트에 적용해 주세요.
+효과: 둥근 창이 점점 작아지며 검게 닫히는 클래식 전환
+구현 단계:
+- 주인공 위치를 중심으로 원형 마스크 반지름을 0까지 축소
+- 화면이 완전히 검게 닫힌 시점에 다음 장면으로 교체
+- 새 장면의 피사체를 중심으로 원형 창을 다시 넓혀 장면 공개
+활용 장면: 무성영화나 만화 같은 엔딩, 재치 있는 장면 마무리에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#188
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/188.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

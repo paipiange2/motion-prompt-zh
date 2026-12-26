@@ -1,0 +1,12 @@
+Motion Prompt #117의 「틸 앤 오렌지」(Teal and orange) 효과를 내 프로젝트에 적용해 주세요.
+효과: 그림자는 청록색, 피부와 하이라이트는 주황색으로 맞추는 색보정
+구현 단계:
+- 배경과 그림자 영역을 청록색(틸) 계열로 이동
+- 태양과 인물 하이라이트 영역을 주황색(오렌지) 계열로 강조
+- 명암 계조를 유지하면서 선명한 보색 대비 완성
+활용 장면: 영화 포스터나 예고편처럼 강렬한 색 대비의 시네마틱 룩을 만들 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#117
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/117.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

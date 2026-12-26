@@ -1,0 +1,12 @@
+请参考 Motion Prompt #250，为我的项目制作「全息卡片」（Holographic card）。
+效果：倾斜时彩虹光泽在表面流动
+参考示例的实现步骤：
+- 卡片朝指针方向倾斜
+- 细斜纹和白色反光随指针移动
+- 随角度改变箔面色彩
+适用场景：收藏卡、镭射材质展示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#250
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/250.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

@@ -1,0 +1,40 @@
+// Motion Prompt #014 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#014
+//
+// 运动拖尾 / Motion trail
+// 专题: motion (动态图形) · element 14 · 分类: 运动细节
+// 效果: 运动物体身后留下逐渐淡去的轨迹
+// 效果拆解:
+//   - 小球沿 8 字轨迹运动
+//   - 在之前的位置保留残影
+//   - 越靠后的残影越淡
+// 原版技术参数（英文）：
+//   - A ball (coral, radius 25, white centre radius 11) traces a figure eight once per 4.7 s: x = 196·sin(a), y = 62·sin(2a), with a advancing at constant speed.
+//   - 15 copies, each placed 0.105 rad (about 0.079 s) further back along the path.
+//   - Copy radius goes 22→6 and opacity is 0.9 × (1 − i/15) + 0.05, so older copies are smaller and fainter.
+//   - Copy colour runs coral → yellow → blue from newest to oldest.
+//   - Draw the oldest copy first and the ball itself last.
+// 适用场景: 速度感、运动轨迹。
+// 关键词: trail, motion-trail, echo, afterimage, ghost, path, speed
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit motion -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#014
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 14
+// 14 モーショントレイル（動いた跡に、残像が尾を引く）
+CELLS[13] = (k, w, h, u) => {
+  stage(k);
+  const X = w / 2, Y = h / 2 + 2, A = 196, B = 62, th = u / CYC * Math.PI * 2;
+  const pt = a => [X + A * Math.sin(a), Y + B * Math.sin(2 * a)];
+  const N = 15;
+  for (let i = N; i >= 1; i--) {
+    const [x, y] = pt(th - i * 0.105), f = i / N;
+    k.globalAlpha = 0.9 * (1 - f) + 0.05; k.fillStyle = f < 0.5 ? mix(C.coral, C.yel, f * 2) : mix(C.yel, C.blue, (f - 0.5) * 2);
+    k.beginPath(); k.arc(x, y, lerp(22, 6, f), 0, 7); k.fill();
+  }
+  k.globalAlpha = 1; const [x, y] = pt(th);
+  k.fillStyle = C.coral; k.beginPath(); k.arc(x, y, 25, 0, 7); k.fill();
+  k.fillStyle = '#fff'; k.beginPath(); k.arc(x, y, 11, 0, 7); k.fill();
+};

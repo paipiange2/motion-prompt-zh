@@ -1,0 +1,12 @@
+请参考 Motion Prompt #025，为我的项目制作「水平摇镜头」（Pan）。
+效果：机位固定，向左或右转动镜头
+参考示例的实现步骤：
+- 固定机位和焦距
+- 镜头由左向右水平转动
+- 远近景物一起横向滑过
+适用场景：展示横向环境。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#025
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/025.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

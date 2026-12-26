@@ -1,0 +1,12 @@
+Motion Prompt #014의 「모션 트레일」(Motion trail) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이는 물체 뒤로 점점 흐려지는 잔상이 따라오는 효과
+구현 단계:
+- 공을 8자 경로를 따라 연속 이동
+- 이전 프레임 위치에 잔상을 여러 겹 유지
+- 뒤쪽 잔상일수록 투명도를 낮춰 자연스럽게 소멸
+활용 장면: 날아가는 물체, 커서, 빛 점 등의 속도감과 이동 궤적을 강조할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#014
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/014.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

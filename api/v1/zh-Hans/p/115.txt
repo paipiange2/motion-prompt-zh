@@ -1,0 +1,12 @@
+请参考 Motion Prompt #115，为我的项目制作「黑白」（Black and white）。
+效果：去除颜色，仅保留明暗
+参考示例的实现步骤：
+- 逐步降低画面饱和度
+- 将全部颜色转成灰阶
+- 依靠明暗区分形体
+适用场景：纪实、强调结构。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#115
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/115.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

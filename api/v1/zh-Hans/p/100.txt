@@ -1,0 +1,12 @@
+请参考 Motion Prompt #100，为我的项目制作「分割光」（Split lighting）。
+效果：侧面光让脸一半明亮、一半阴暗
+参考示例的实现步骤：
+- 主光从正面偏 20° 移至侧面 90°
+- 阴影面积逐渐扩大
+- 明暗分界穿过面部中央
+适用场景：强对比人像。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#100
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/100.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

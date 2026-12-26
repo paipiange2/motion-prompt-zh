@@ -1,0 +1,37 @@
+// Motion Prompt #104 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#104
+//
+// 블루아워 / Blue hour
+// 팩: photo (사진 표현 · 빛과 스타일) · element 08 · 카테고리: 조명과 시간대
+// 효과: 해 진 직후나 해 뜨기 전 하늘이 짙은 파란색으로 물드는 시간대
+// 효과 단계:
+//   - 일몰 후 하늘과 배경을 깊은 푸른색 톤으로 전환
+//   - 건물 창문과 가로등에 따뜻한 호박색 불빛 점등
+//   - 전경 인물은 어두운 남색 톤 실루엣으로 대비 강조
+// 원본 기술 파라미터 (영어):
+//   - Scene 1: a head-and-shoulders figure in front of a horizon at y 150 (head centre x 270, y 78, radius 29 px, no face or hair). 
+//   - Sun: radius 18 px at x 120, sinking from y 40 to y 190 while the effect reaches 70%, fading out between 40% and 80%
+//   - Colour: sky #2C3B5E at the top and #4A6191 near the horizon, ground #283452, buildings #34446B, figure #1C2439
+//   - Lights: one window in three and the lamp bulb turn #FFC75A; flat rings of 13 px and 8 px (#FFE3A3 at 35% and 60%) around the bulb
+//   - Top-right time 12:00 → 18:35
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 활용 장면: 완전히 어두워지기 전 푸른 하늘과 도시 불빛의 차가움·따뜻함 대비를 담을 때.
+// 태그: blue hour, twilight, dusk, night city, cityscape, deep blue sky
+// 크기: 539x208 px · 루프 길이: 5 s
+// 필요 키트: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#104
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 08
+// ブルーアワー: 日が沈んだ後、空が深い青になり、窓と街灯の暖かい光が灯る
+CELLS[7] = cell((k, u) => {
+  const a = env(u);
+  const p = pal(BASE, NIGHT, a);
+  stagePortrait(k, p, {
+    sun: [120, lerp(40, 190, P(a, 0, 0.7)), 18, 1 - P(a, 0.4, 0.8)],
+    after: D => { const k2 = D.k; k2.save(); k2.globalAlpha = 0.35 * a; D.circ(413, HZ - 53, 13, BASE.glow); k2.globalAlpha = 0.6 * a; D.circ(413, HZ - 53, 8, BASE.glow); k2.restore(); D.circ(413, HZ - 53, 4, p.bulb); }
+  });
+  bust(k, PX, PY, PR, p.person);
+  hud(k, clock(lerp(720, 1115, a)));
+});

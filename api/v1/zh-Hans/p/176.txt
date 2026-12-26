@@ -1,0 +1,12 @@
+请参考 Motion Prompt #176，为我的项目制作「穿越镜头」（Fly-through）。
+效果：穿过窗户或门进入下一个空间
+参考示例的实现步骤：
+- 朝窗户飞近
+- 沿开口中心穿过墙体
+- 保持方向展示窗后空间
+适用场景：室内外连续穿梭。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#176
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/176.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

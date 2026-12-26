@@ -1,0 +1,12 @@
+请参考 Motion Prompt #261，为我的项目制作「树影光斑」（Dappled light）。
+效果：叶影和阳光在墙上摇曳
+参考示例的实现步骤：
+- 在浅色墙面投下斜向窗光
+- 叠加虚化的树叶影子
+- 叶影缓慢摇摆，前景保持稳定
+适用场景：自然采光、家居氛围。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#261
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/261.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

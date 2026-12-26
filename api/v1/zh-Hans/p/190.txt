@@ -1,0 +1,12 @@
+请参考 Motion Prompt #190，为我的项目制作「交叉剪辑」（Cross-cutting）。
+效果：交替呈现同时发生的两个场景
+参考示例的实现步骤：
+- 交替展示跑者和车辆
+- 两条行动线同时推进
+- 逐渐缩短每个镜头的时长
+适用场景：追逐、制造紧张感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#190
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/190.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

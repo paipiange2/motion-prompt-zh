@@ -1,0 +1,12 @@
+Motion Prompt #148의 「스크롤 배경색 전환」(Background color change on scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 섹션이 바뀔 때마다 페이지 배경색이 부드럽게 바뀌는 효과
+구현 단계:
+- 스크롤 위치에 따라 섹션 경계 진입 감지
+- 페이지 배경색을 크림색, 남색, 하늘색 순으로 스크롤에 비례해 보간
+- 어두운 배경 구간에서는 텍스트 색상을 흰색으로 자연스럽게 전환
+활용 장면: 챕터마다 분위기를 달리하는 스토리텔링 페이지나 낮·밤·계절 대비를 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#148
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/148.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

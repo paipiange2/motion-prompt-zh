@@ -1,0 +1,12 @@
+Motion Prompt #226의 「버블 차트」(Bubble chart) 효과를 내 프로젝트에 적용해 주세요.
+효과: 원의 크기로 세 번째 수치까지 함께 보여주는 차트
+구현 단계:
+- 가로와 세로 위치로 두 가지 변수를 좌표축 위에 매핑한다
+- 반투명 원 5개를 크기 차이를 두어 순차적으로 확대 표시한다
+- 원의 면적으로 세 번째 수치를 표현하고 최대 항목을 진한 파란색으로 강조한다
+활용 장면: 가로, 세로, 크기까지 세 가지 지표를 한 차트에서 동시에 비교할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#226
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/226.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

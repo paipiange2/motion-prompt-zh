@@ -1,0 +1,12 @@
+Motion Prompt #168의 「배경 영상」(Background video) 효과를 내 프로젝트에 적용해 주세요.
+효과: 히어로 영역 뒤에 무음 반복 영상이 흐르는 구성
+구현 단계:
+- 히어로 전체 배경에 구름과 파도가 반복 재생되는 무음 영상 배치
+- 전경의 헤드라인과 버튼은 제자리에 고정해 가독성 확보
+- 어두운 오버레이와 좌측 그라데이션으로 텍스트와 배경의 대비 강화
+활용 장면: 여행, 호텔, 외식, 채용 사이트처럼 사진 한 장보다 현장감과 분위기가 중요할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#168
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/168.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

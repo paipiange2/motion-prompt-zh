@@ -1,0 +1,12 @@
+Motion Prompt #113의 「하이키」(High-key) 효과를 내 프로젝트에 적용해 주세요.
+효과: 밝고 하얀 톤 위주로 그림자를 아주 옅게 처리하는 화풍
+구현 단계:
+- 화면 전체의 노출과 명도를 높게 끌어올림
+- 배경과 피사체를 흰색에 가까운 밝은 톤으로 정리
+- 그림자를 크게 약화해 히스토그램이 밝은 우측에 모이도록 조정
+활용 장면: 깨끗하고 가볍고 산뜻한 느낌의 제품 사진이나 인물 사진에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#113
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/113.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

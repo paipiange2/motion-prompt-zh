@@ -1,0 +1,12 @@
+请参考 Motion Prompt #199，为我的项目制作「麻胶版画」（Linocut print）。
+效果：刻版印出的粗黑白线条
+参考示例的实现步骤：
+- 以粗线条和大块黑白分区
+- 模拟刻刀切出的边缘
+- 避免灰阶和模糊
+适用场景：高对比单色印刷。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#199
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/199.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

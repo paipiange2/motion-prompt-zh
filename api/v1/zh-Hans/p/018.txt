@@ -1,0 +1,12 @@
+请参考 Motion Prompt #018，为我的项目制作「图形转场」（Shape transition）。
+效果：图形覆盖画面后揭示下一场景
+参考示例的实现步骤：
+- 多条色带依次扫过
+- 完全遮住画面时切换场景
+- 色带移出露出下一幕
+适用场景：栏目包装、品牌转场。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#018
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/018.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

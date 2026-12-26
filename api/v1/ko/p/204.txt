@@ -1,0 +1,12 @@
+Motion Prompt #204의 「아르누보」(Art Nouveau) 효과를 내 프로젝트에 적용해 주세요.
+효과: 식물과 꽃의 유려한 곡선으로 테두리를 감싸는 장식 화풍
+구현 단계:
+- 흐르듯 유연한 굵은 곡선으로 윤곽을 그린다
+- 잎사귀와 덩굴, 꽃 문양을 사방으로 뻗어 테두리에 엮는다
+- 차분한 황토색과 올리브 그린 계열로 채색한다
+활용 장면: 우아하고 장식적인 패키지, 라벨, 빈티지 꽃무늬 포스터.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#204
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/204.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

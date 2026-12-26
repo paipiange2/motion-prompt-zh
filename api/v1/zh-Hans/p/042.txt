@@ -1,0 +1,12 @@
+请参考 Motion Prompt #042，为我的项目制作「匹配剪辑」（Match cut）。
+效果：利用相似形状或动作衔接镜头
+参考示例的实现步骤：
+- 让抛出的球到达预定位置
+- 切到另一场景的太阳
+- 切点前后圆形位置与大小一致
+适用场景：用相似形状连接场景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#042
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/042.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

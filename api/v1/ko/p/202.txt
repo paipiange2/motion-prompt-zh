@@ -1,0 +1,12 @@
+Motion Prompt #202의 「네온사인」(Neon sign) 효과를 내 프로젝트에 적용해 주세요.
+효과: 어두운 벽면 위에 빛나는 유리관 선으로 형태를 그린 스타일
+구현 단계:
+- 어두운 벽돌 벽을 배경으로 설정한다
+- 빛나는 네온 유리관 선만으로 대상의 윤곽을 그린다
+- 네온관 주변에 부드러운 발광 글로우를 입힌다
+활용 장면: 야간 분위기나 상점·바 간판 느낌이 필요한 비주얼.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#202
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/202.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

@@ -1,0 +1,12 @@
+Motion Prompt #067의 「메가 메뉴」(Mega menu) 효과를 내 프로젝트에 적용해 주세요.
+효과: 메인 메뉴에서 넓게 펼쳐져 그룹별 링크를 한눈에 보여 주는 패널
+구현 단계:
+- 헤더의 제품 메뉴 항목에 커서를 올림
+- 전체 너비 패널을 펼쳐 3열 링크와 대표 이미지를 표시
+- 커서가 영역을 벗어나면 패널을 닫음
+활용 장면: 제품이나 카테고리가 많은 대형 사이트에서 전체 구성을 한눈에 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#067
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/067.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

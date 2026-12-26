@@ -1,0 +1,12 @@
+请参考 Motion Prompt #002，为我的项目制作「交错动画」（Stagger）。
+效果：多个元素错开时间依次出现
+参考示例的实现步骤：
+- 七根柱子底部对齐
+- 从左到右每根错开 0.12 秒
+- 顶端白点再迟 0.34 秒出现
+适用场景：图表、列表入场。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#002
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/002.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

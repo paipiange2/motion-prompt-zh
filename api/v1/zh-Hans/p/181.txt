@@ -1,0 +1,12 @@
+请参考 Motion Prompt #181，为我的项目制作「鸟瞰镜头」（Bird's-eye view）。
+效果：从正上方垂直向下拍
+参考示例的实现步骤：
+- 镜头从正上方垂直向下
+- 道路和行人呈平面轮廓
+- 持续升高扩大视野
+适用场景：交代空间布局。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#181
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/181.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

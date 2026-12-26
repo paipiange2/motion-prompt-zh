@@ -1,0 +1,35 @@
+// Motion Prompt #041 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#041
+//
+// 跳切 / Jump cut
+// 专题: camera (运镜与转场) · element 17 · 分类: 转场
+// 效果: 构图不变，跳过一段时间
+// 效果拆解:
+//   - 保持机位和景别
+//   - 剪掉中间一段时间
+//   - 人物位置和时钟突然跳变
+// 原版技术参数（英文）：
+//   - Join: a straight cut with no effect (0 frames); 5 shots of 0.94 s each (4.7 s ÷ 5)
+//   - Camera: identical position and framing in every shot (height 1.4 m, facing forward); the background does not move by a pixel
+//   - What changes: the person (7 m away) jumps in sideways position, -2.2 m → 1.4 m → -0.4 m → 2.4 m → 0.6 m; in shots 2 and 4 both arms are raised
+//   - Within each shot the person is still (the jump is shown only by the difference in position and pose)
+//   - Top-right clock: 10:02 → 10:17 → 10:41 → 11:06 → 11:30, showing that time was skipped in the same place
+//   - Shot 5 cuts straight back to shot 1
+// 适用场景: 压缩重复动作、口播剪辑。
+// 关键词: jump cut, cut, time skip, same framing, vlog, ellipsis, edit
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#041
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 17
+// 17 ジャンプカット（同じ画角で人物の位置と時刻だけ飛ぶ）
+CELLS[16] = shot((k, w, h, u) => {
+  const shots = [[-2.2, 0], [1.4, 1], [-0.4, 0], [2.4, 1], [0.6, 0]];
+  const times = ['10:02', '10:17', '10:41', '11:06', '11:30'];
+  const i = Math.min(4, Math.floor(u / (CYC / 5)));
+  const [x, arm] = shots[i];
+  world(k, w, h, cam({ y: 1.4 }), { person: { x, z: 7, armUp: !!arm } });
+  return times[i];
+});

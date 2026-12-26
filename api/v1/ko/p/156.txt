@@ -1,0 +1,12 @@
+Motion Prompt #156의 「호버 텍스트 롤」(Text roll on hover) 효과를 내 프로젝트에 적용해 주세요.
+효과: 마우스를 올리면 글자가 위로 굴러가며 새 색 글자로 바뀌는 효과
+구현 단계:
+- 메뉴 글자 아래에 강조 색상의 복제 글자를 배치하고 영역 클리핑
+- 호버 시 글자마다 짧은 시차를 두고 위로 굴려 색이 다른 글자로 교체
+- 커서가 벗어나면 같은 시차와 속도로 아래 방향으로 원위치 복귀
+활용 장면: 헤더 내비게이션이나 버튼 같은 짧은 텍스트 링크에 경쾌한 손맛을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#156
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/156.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

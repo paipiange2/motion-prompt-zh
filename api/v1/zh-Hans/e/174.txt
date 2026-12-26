@@ -1,0 +1,31 @@
+// Motion Prompt #174 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#174
+//
+// 背后跟拍 / Follow shot
+// 专题: camera2 (运镜与转场 2) · element 06 · 分类: 镜头运动
+// 效果: 跟在主体身后移动
+// 效果拆解:
+//   - 相机位于人物身后数米
+//   - 沿同一路线跟随转弯
+//   - 让背影保持在画面中心附近
+// 原版技术参数（英文）：
+//   - Path: the person walks the curve x = 1.8·sin(2.2s), depth z = 4 + 9s (s from 0 to 1), from 4 m to 13 m away
+//   - Camera: follows on the same curve at s-0.4 (about 3.6–3.9 m behind) and always faces the person, yaw = atan2(person x - camera x, person z - camera z); height 1.5 m
+//   - Timing: 0.3 s to 4.2 s (3.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)); legs and arms swing by sin(s×30)×0.42 rad
+//   - The person stays near the centre of frame, seen from behind; posts and a rock beside the path sweep past in the foreground (#029 Tracking shot runs alongside)
+//   - Return: cross-fade back to the start over the last 0.5 s (one pass = 4.7 s); top-right readout shows the distance to the person (FOLLOW 3.6–3.9m)
+// 适用场景: 探索环境、同行视角。
+// 关键词: follow shot, follow, behind, third person, trail, walk, camera move
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#174
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 06
+// 06 フォローショット: 蛇行して歩く人物の後ろを、少し遅れて同じ道筋でついていく（#029 トラッキングは真横に並ぶ）
+CELLS[5] = shot(camCell((k, w, h, p) => {
+  const path = s => [1.8 * Math.sin(s * 2.2), 4 + s * 9];
+  const [px, pz] = path(p), [cx, cz] = path(p - 0.4);
+  world(k, w, h, cam({ x: cx, z: cz, y: 1.5, yaw: Math.atan2(px - cx, pz - cz) }), { person: { x: px, z: pz, walk: p * 30 }, fg: [[-2.4, 7], [2.6, 9.5, 'rock'], [-1.5, 12]] });
+}, p => `FOLLOW ${Math.hypot(1.8 * Math.sin(p * 2.2) - 1.8 * Math.sin((p - 0.4) * 2.2), 3.6).toFixed(1)}m`, 0.3, 4.2));

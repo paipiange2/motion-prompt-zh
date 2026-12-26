@@ -1,0 +1,12 @@
+请参考 Motion Prompt #159，为我的项目制作「实时校验」（Inline validation）。
+效果：输入时即时显示对错
+参考示例的实现步骤：
+- 输入邮箱地址时检查格式
+- 有误时显示红框和文字
+- 正确时立即换成绿色对勾
+适用场景：即时表单反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#159
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/159.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

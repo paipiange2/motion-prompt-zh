@@ -1,0 +1,12 @@
+Motion Prompt #246의 「리빌 푸터」(Reveal footer) 효과를 내 프로젝트에 적용해 주세요.
+효과: 본문이 위로 올라가면서 아래 고정된 푸터가 드러나는 효과
+구현 단계:
+- 파란색 푸터를 본문 레이어 뒤쪽 뷰포트 하단에 고정한다
+- 페이지 끝에 도달하면 본문 영역이 그림자와 함께 위로 올라가게 한다
+- 드러나는 푸터 내부 텍스트와 버튼도 살짝 위로 슬라이드해 안착시킨다
+활용 장면: 문의, 채용, 뉴스레터 같은 마지막 CTA를 인상적인 엔딩 화면으로 연출할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#246
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/246.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

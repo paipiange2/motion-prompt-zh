@@ -1,0 +1,12 @@
+请参考 Motion Prompt #065，为我的项目制作「汉堡菜单」（Hamburger menu）。
+效果：三横线图标点击后展开菜单
+参考示例的实现步骤：
+- 点击右上角三条横线
+- 图标变成叉号并展开菜单
+- 再点一次收起
+适用场景：小屏网站导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#065
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/065.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

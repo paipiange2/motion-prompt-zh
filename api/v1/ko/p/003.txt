@@ -1,0 +1,12 @@
+Motion Prompt #003의 「버스트」(Burst) 효과를 내 프로젝트에 적용해 주세요.
+효과: 요소가 나타나는 순간 선과 점이 사방으로 팡 터져 나가는 효과
+구현 단계:
+- 빈 하트를 먼저 70% 크기로 축소
+- 0.5초 시점에 색을 채우며 탄성 있게 반동
+- 원형 링이 퍼지고 짧은 선과 점이 바깥으로 흩어지며 소멸
+활용 장면: 좋아요, 성공, 정답 등 무언가 트리거되거나 달성된 순간을 강조할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#003
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/003.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,64 @@
+// Motion Prompt #262 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#262
+//
+// 등고선 패턴 / Topographic contour lines
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 22 · 카테고리: 배경·질감
+// 효과: 지형 등고선 곡선이 천천히 형태를 바꾸며 흐르는 배경 효과
+// 효과 단계:
+//   - 여러 개의 가상 언덕 높이 필드를 두고 중심이 천천히 회전 이동하게 한다
+//   - 격자 높이에서 등고선(marching squares) 11단계를 추출해 파란 곡선으로 그린다
+//   - 높이에 따라 선 색상과 투명도를 달리하고 전경 제목 카드를 고정한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport; the ground goes white → #F1F5FF. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Height = four hills (Gaussians centered at (150,70), (340,110), (470,30), (60,150), radii 70, 80, 60, 55, heights 1, 0.9, 0.7, 0.6) + 0.12·sin(0.02x + a)·cos(0.03y − a). Each hill center circles 22 across and 14 down (a = 2πt/4.7, phases differ per hill).
+//   - Heights are sampled on a 7 px grid and contours drawn with marching squares: 11 levels from −0.08 in steps of 0.1, line width 1.3.
+//   - Line colors run #C9D8FB → #9DB8F6 → #2F6BEB from low to high, opacity 0.55–1. The heading sits on a white card.
+//   - With lines only and no map symbols, it works as a background pattern.
+// 활용 장면: 아웃도어, 여행, 지도, 부동산 사이트처럼 지형과 공간감을 암시하는 배경.
+// 태그: topographic, contour-lines, terrain, pattern, background, map
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#262
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 22
+// 22 トポグラフィック（山の高さを等高線で描いた模様が、地形ごとゆっくりうねって形を変え続ける）
+CELLS[21] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 2);
+  const ph = W1 * u;
+  // 高さ: 動く4つの山 ＋ ゆるい波
+  const HILL = [[150, 70, 70, 1.0, 0], [340, 110, 80, 0.9, 1.6], [470, 30, 60, 0.7, 3.2], [60, 150, 55, 0.6, 4.4]];
+  const H = (x, y) => {
+    let v = 0.12 * Math.sin(x * 0.02 + ph) * Math.cos(y * 0.03 - ph);
+    for (const [hx, hy, r, a, o] of HILL) { const cx = hx + 22 * Math.cos(ph + o), cy = hy + 14 * Math.sin(ph + o); v += a * Math.exp(-((x - cx) ** 2 + (y - cy) ** 2) / (r * r)); }
+    return v;
+  };
+  view(k, () => {
+    const bg = k.createLinearGradient(0, 0, VW, VH); bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(1, C.blueBg); k.fillStyle = bg; k.fillRect(0, 0, VW, VH);
+    const G = 7, NX = Math.ceil(VW / G) + 1, NY = Math.ceil(VH / G) + 1, Z = [];
+    for (let j = 0; j < NY; j++) { Z.push([]); for (let i = 0; i < NX; i++) Z[j].push(H(i * G, j * G)); }
+    const LV = 11, COLS = [C.blueL, C.blueM, C.blue];
+    k.lineWidth = 1.3; k.lineCap = 'round';
+    for (let l = 0; l < LV; l++) {
+      const iso = -0.08 + l * 0.1, cf = l / (LV - 1) * (COLS.length - 1), ci = Math.floor(cf);
+      k.strokeStyle = mix(COLS[ci], COLS[Math.min(ci + 1, COLS.length - 1)], cf - ci); k.globalAlpha = 0.55 + 0.45 * (l / LV);
+      k.beginPath();
+      for (let j = 0; j < NY - 1; j++) for (let i = 0; i < NX - 1; i++) {
+        const a = Z[j][i], b = Z[j][i + 1], c = Z[j + 1][i + 1], d = Z[j + 1][i];
+        const pts = [];
+        const ed = (p, q, x1, y1, x2, y2) => { if ((p < iso) !== (q < iso)) { const t = (iso - p) / (q - p); pts.push([x1 + (x2 - x1) * t, y1 + (y2 - y1) * t]); } };
+        const x = i * G, y = j * G;
+        ed(a, b, x, y, x + G, y); ed(b, c, x + G, y, x + G, y + G); ed(c, d, x + G, y + G, x, y + G); ed(d, a, x, y + G, x, y);
+        for (let p = 0; p + 1 < pts.length; p += 2) { k.moveTo(pts[p][0], pts[p][1]); k.lineTo(pts[p + 1][0], pts[p + 1][1]); }
+      }
+      k.stroke();
+    }
+    k.globalAlpha = 1;
+    k.save(); k.shadowColor = 'rgba(30,30,33,.12)'; k.shadowBlur = 10; k.shadowOffsetY = 3; k.fillStyle = '#FFFFFF'; rr(k, 24, 44, 196, 84, 12); k.fill(); k.restore();
+    txt(k, 'GEO LAB OPEN DAY', 40, 68, `800 10px ${EN}`, C.blue, 'left', 'alphabetic', '2px');
+    txt(k, '画出地图之外的线条', 40, 98, `900 21px ${JP}`, C.ink);
+    txt(k, '12 月 6 日 · 研究所开放日', 40, 116, `600 10px ${JP}`, C.sub);
+  });
+};

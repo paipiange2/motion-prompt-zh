@@ -1,0 +1,12 @@
+Motion Prompt #040의 「프리즈 프레임」(Freeze frame) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이던 화면을 특정 순간에 정지시켜 잠시 멈추는 기법
+구현 단계:
+- 점프의 최고점 프레임에서 화면을 정지
+- 동일한 정지 프레임을 1.4초 동안 유지
+- 멈췄던 지점에서 자연스럽게 재생을 재개
+활용 장면: 결정적 순간을 강조하거나 화면을 멈춰 인물 이름과 자막을 띄울 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#040
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/040.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

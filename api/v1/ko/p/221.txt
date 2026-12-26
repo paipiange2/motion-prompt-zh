@@ -1,0 +1,12 @@
+Motion Prompt #221의 「마인드맵」(Mind map) 효과를 내 프로젝트에 적용해 주세요.
+효과: 중심 주제에서 사방으로 아이디어를 뻗어 나가는 도표
+구현 단계:
+- 중앙에 핵심 주제 박스를 띄워 양쪽으로 전개한다
+- 좌우로 부드러운 곡선 주가지 6개를 뻗어 그린다
+- 주가지 끝에서 잔가지와 소형 키워드 노드를 덧붙인다
+활용 장면: 브레인스토밍이나 한 주제와 연결된 생각을 넓혀 정리할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#221
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/221.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

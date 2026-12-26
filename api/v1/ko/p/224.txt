@@ -1,0 +1,12 @@
+Motion Prompt #224의 「피쉬본 다이어그램 (특성요인도)」(Fishbone diagram) 효과를 내 프로젝트에 적용해 주세요.
+효과: 생선 뼈 모양으로 결과의 원인을 분류하는 도표
+구현 단계:
+- 오른쪽 결과 박스를 향해 수평 중심 축을 그린다
+- 중심 축 위아래에서 대각선 대분류 뼈대를 연결한다
+- 각 대분류 뼈대에 세부 원인을 나타내는 가로 잔가지를 붙인다
+활용 장면: 하나의 문제나 결과에 대해 원인을 유형별로 체계화해 분석할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#224
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/224.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

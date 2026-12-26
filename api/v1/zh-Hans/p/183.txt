@@ -1,0 +1,12 @@
+请参考 Motion Prompt #183，为我的项目制作「定场镜头」（Establishing shot）。
+效果：开场交代地点的远景
+参考示例的实现步骤：
+- 从高处拍摄城镇全景
+- 缓慢向前推进
+- 左下角出现地点字幕
+适用场景：新场景开头交代地点。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#183
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/183.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

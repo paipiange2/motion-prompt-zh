@@ -1,0 +1,12 @@
+请参考 Motion Prompt #240，为我的项目制作「同心圆图」（Concentric circle diagram）。
+效果：用嵌套的圆逐层缩小市场范围
+参考示例的实现步骤：
+- 从同一圆心依次展开三层圆
+- 内圆完全包含在外圆中
+- 从外向内标记 TAM、SAM、SOM
+适用场景：市场规模与覆盖范围。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#240
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/240.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

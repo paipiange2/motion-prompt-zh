@@ -1,0 +1,12 @@
+Motion Prompt #132의 「가변 폰트 애니메이션」(Variable font animation) 효과를 내 프로젝트에 적용해 주세요.
+효과: 글자의 굵기가 끊김 없이 부드럽게 변하는 효과
+구현 단계:
+- 동일한 단어를 가변 폰트 축으로 렌더링
+- 글자 굵기를 100에서 900 사이로 부드럽게 왕복 보간
+- 하단 슬라이더와 수치 표시를 현재 굵기와 동기화
+활용 장면: 제목이나 로고, 강조하고 싶은 단어의 강약을 글자 형태 자체로 표현할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#132
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/132.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

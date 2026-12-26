@@ -1,0 +1,12 @@
+Motion Prompt #205의 「리소그래프」(Risograph print) 효과를 내 프로젝트에 적용해 주세요.
+효과: 두세 가지 잉크가 살짝 어긋나 겹쳐 찍힌 공판 인쇄 스타일
+구현 단계:
+- 노란색과 청록색 등 2~3가지 한정된 잉크 색만 사용한다
+- 인쇄 레이어를 의도적으로 미세하게 어긋나게 겹친다
+- 거친 잉크 입자와 종이 질감을 그대로 드러낸다
+활용 장면: 독립 출판물(진), 전시 전단지, 인디 감성 포스터.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#205
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/205.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

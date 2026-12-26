@@ -1,0 +1,12 @@
+Motion Prompt #127의 「핑퐁 루프」(Ping-pong loop) 효과를 내 프로젝트에 적용해 주세요.
+효과: 끝까지 갔다가 같은 길을 거꾸로 되돌아오기를 반복
+구현 단계:
+- 도형이 경로 끝까지 튀며 이동
+- 끝에 닿으면 같은 경로와 동작을 역재생으로 복귀
+- 양끝 전환이 자연스럽게 이어지도록 무한 반복
+활용 장면: 로딩 인디케이터, 대기 모션 등 끊김 없이 왕복 반복되는 연출에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#127
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/127.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

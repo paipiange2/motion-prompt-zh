@@ -1,0 +1,12 @@
+请参考 Motion Prompt #094，为我的项目制作「跑马灯」（Marquee）。
+效果：文字或标志组成连续滚动带
+参考示例的实现步骤：
+- 服务名称间用圆点分隔
+- 在深色横幅内匀速左移
+- 首尾拼接不留空隙
+适用场景：合作品牌、服务展示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#094
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/094.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

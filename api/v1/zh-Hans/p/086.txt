@@ -1,0 +1,12 @@
+请参考 Motion Prompt #086，为我的项目制作「下划线动画」（Underline animation）。
+效果：悬停时链接下划线从左展开
+参考示例的实现步骤：
+- 悬停在链接上
+- 橙色下划线从左向右展开
+- 离开时向右收起
+适用场景：文字导航反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#086
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/086.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #076，为我的项目制作「滚动固定」（Pinning）。
+效果：区块固定，滚动推动内部内容变化
+参考示例的实现步骤：
+- 整屏区块进入视口后固定
+- 继续滚动依次切换三组图片和编号
+- 第三组结束后解除固定
+适用场景：分步介绍产品。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#076
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/076.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

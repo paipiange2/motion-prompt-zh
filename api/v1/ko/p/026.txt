@@ -1,0 +1,12 @@
+Motion Prompt #026의 「틸트」(Tilt) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카메라 위치는 고정한 채 위아래로 각도를 움직이는 기법
+구현 단계:
+- 카메라 위치를 제자리에 고정
+- 지면에 선 인물에서 위쪽으로 카메라 각도를 상승
+- 시선이 탑 꼭대기에 닿도록 마무리
+활용 장면: 고층 건물이나 인물의 높이감과 웅장한 스케일을 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#026
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/026.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

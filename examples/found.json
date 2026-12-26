@@ -1,0 +1,204 @@
+{
+  "about": "Posts by other people who share names with samples. Only the post ID, URL and a one-line introduction written by this repository are kept here. The posts themselves are shown with X's official embed and belong to their authors; they are not covered by this repository's MIT License. To ask for a removal or a correction: https://github.com/paipiange2/motion-prompt-zh/issues/new?template=3-removal.yml",
+  "updated": "2026-10-14",
+  "themes": [
+    {
+      "slug": "web-motion",
+      "ja": "Web・LPの動き",
+      "en": "Web and landing-page motion",
+      "zh-Hans": "网页与落地页",
+      "ko": "웹·랜딩페이지 모션"
+    },
+    {
+      "slug": "motion",
+      "ja": "文字・場面の動き",
+      "en": "Text and scene motion",
+      "zh-Hans": "文字动效与转场",
+      "ko": "텍스트·장면 모션"
+    },
+    {
+      "slug": "camera",
+      "ja": "カメラワーク",
+      "en": "Camera moves",
+      "zh-Hans": "镜头运动",
+      "ko": "카메라 워크"
+    },
+    {
+      "slug": "design",
+      "ja": "デザイン・写真の用語",
+      "en": "Design and photo terms",
+      "zh-Hans": "设计与摄影",
+      "ko": "디자인·사진 용어"
+    }
+  ],
+  "items": [
+    {
+      "id": "2107443057805476100",
+      "author": "@gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2107443057805476100",
+      "theme": "web-motion",
+      "intro": {
+        "ja": "スクロールに合わせて動く演出6種を、名前つきの動く見本で並べています。",
+        "en": "Six scroll-driven effects for web pages, each shown as a labeled moving sample.",
+        "zh-Hans": "6 种随滚动触发的网页效果，每个动态示例都标有名称。",
+        "ko": "스크롤에 반응하는 웹 효과 6가지를 이름표가 붙은 움직이는 샘플로 정리했습니다."
+      },
+      "lang": "en",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2108535467754860754",
+      "author": "@revolvtech",
+      "url": "https://x.com/revolvtech/status/2108535467754860754",
+      "theme": "web-motion",
+      "intro": {
+        "ja": "LPのアニメーション32種を、「高級感を出したい」のような目的から探せるように分けた図解です。",
+        "en": "32 landing-page animations, grouped by what you want the page to do, such as look premium.",
+        "zh-Hans": "32 种落地页动画，按「营造高级感」等设计目标分类。",
+        "ko": "랜딩페이지 애니메이션 32종을 '고급스러운 느낌 내기' 같은 디자인 목적별로 분류한 도해입니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2108882291736944683",
+      "author": "@revolvtech",
+      "url": "https://x.com/revolvtech/status/2108882291736944683",
+      "theme": "web-motion",
+      "intro": {
+        "ja": "LPのスクロール演出16種に番号を振った図で、番号を指定してAIに頼めるようにしています。",
+        "en": "16 scroll effects for landing pages, numbered so you can name one to the AI by its number.",
+        "zh-Hans": "16 种落地页滚动效果，可以直接按编号向 AI 描述需求。",
+        "ko": "랜딩페이지 스크롤 효과 16종에 번호를 붙여 AI에게 번호로 바로 지시할 수 있게 했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2108467502342680896",
+      "author": "@morisuku_kazi",
+      "url": "https://x.com/morisuku_kazi/status/2108467502342680896",
+      "theme": "motion",
+      "intro": {
+        "ja": "テロップの止まり方6種（イーズアウト、バウンスなど）を、同じ条件で動かして見比べる動画です。",
+        "en": "Six ways a caption can come to a stop, such as ease-out and bounce, animated side by side.",
+        "zh-Hans": "把缓出、弹跳等 6 种字幕停下来的方式放在相同条件下对比。",
+        "ko": "이즈아웃·바운스 등 자막이 멈추는 방식 6가지를 같은 조건에서 나란히 비교한 영상입니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2108395579202244753",
+      "author": "@uroborosu_ai",
+      "url": "https://x.com/uroborosu_ai/status/2108395579202244753",
+      "theme": "motion",
+      "intro": {
+        "ja": "文字や場面の動き24種に日本語名と英語の指定名を付け、動画3本と早見表にしています。",
+        "en": "24 text and scene moves with Japanese names and English keywords, in three videos and a cheat sheet.",
+        "zh-Hans": "3 段视频和一张速查表，列出 24 种文字动效与转场的日文名和英文关键词。",
+        "ko": "텍스트·장면 모션 24종에 일본어 이름과 영어 키워드를 붙여 영상 3편과 요약표로 정리했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109261618089693509",
+      "author": "@shun_cmdouga",
+      "url": "https://x.com/shun_cmdouga/status/2109261618089693509",
+      "theme": "motion",
+      "intro": {
+        "ja": "Claudeで作れるアニメーションの作風・動き・切り替え・カメラを、ブラウザで見られるカタログにしています。",
+        "en": "A catalog you can open in a browser of the animation styles, moves, transitions and camera moves Claude can make.",
+        "zh-Hans": "可在浏览器中查看的 Claude 动画、转场和运镜示例库。",
+        "ko": "Claude로 만들 수 있는 애니메이션 스타일·모션·전환·카메라 워크를 브라우저 카탈로그로 정리했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109474682055626870",
+      "author": "@yosooi3",
+      "url": "https://x.com/yosooi3/status/2109474682055626870",
+      "theme": "camera",
+      "intro": {
+        "ja": "カメラワーク18種を自分のキャラクターで動画にし、ティルトとペデスタルのような似た動きの違いを見せています。",
+        "en": "18 camera moves animated with the author's own character, including look-alikes such as tilt and pedestal.",
+        "zh-Hans": "用原创角色演示 18 种运镜，对比俯仰摇镜和垂直升降等容易混淆的手法。",
+        "ko": "오리지널 캐릭터로 카메라 워크 18종을 구현해 틸트와 페데스탈처럼 헷갈리기 쉬운 움직임을 비교합니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109525181735878699",
+      "author": "@KeanOasis",
+      "url": "https://x.com/KeanOasis/status/2109525181735878699",
+      "theme": "camera",
+      "intro": {
+        "ja": "カメラワーク22種を「カメラの動き」と「映る画面」の2つの図で描き、日本語名と英語の指定をセットにしています。",
+        "en": "22 camera moves, each drawn twice, as the camera's path and as what ends up on screen, with Japanese and English names.",
+        "zh-Hans": "22 种运镜，每种都展示相机路径和实际取景，并标注日英名称。",
+        "ko": "카메라 워크 22종을 카메라 이동 경로와 실제 화면 두 그림으로 보여 주며 일본어·영어 명칭을 함께 표기했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2110129992944455730",
+      "author": "@comback_nao6",
+      "url": "https://x.com/comback_nao6/status/2110129992944455730",
+      "theme": "camera",
+      "intro": {
+        "ja": "AI動画で使うカメラワーク10種を、図解と動画でまとめています。",
+        "en": "Ten camera moves for AI video, in a diagram and in videos.",
+        "zh-Hans": "用图解和视频展示 10 种适合 AI 视频的镜头运动。",
+        "ko": "AI 영상 제작에 자주 쓰이는 카메라 워크 10종을 도해와 영상으로 정리했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109333428491485475",
+      "author": "@arixxbt",
+      "url": "https://x.com/arixxbt/status/2109333428491485475",
+      "theme": "camera",
+      "intro": {
+        "ja": "ドリーズームやホイップパンなどのカメラワークを、動く見本と、見る人に与える効果の説明で並べています。",
+        "en": "Camera moves such as the dolly zoom and whip pan, shown as moving samples with what each one does to the viewer.",
+        "zh-Hans": "用动画演示滑动变焦、甩镜等运镜方式，并说明各自带给观众的感受。",
+        "ko": "돌리 줌, 휩 팬 등의 카메라 워크를 움직이는 샘플과 시청자에게 주는 심리적 효과 설명과 함께 정리했습니다."
+      },
+      "lang": "en",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109983260755284405",
+      "author": "@Codex_jisen",
+      "url": "https://x.com/Codex_jisen/status/2109983260755284405",
+      "theme": "design",
+      "intro": {
+        "ja": "余白・グリッド・ジャンプ率などのデザイン用語100個を、小さな見本つきの4枚の図にしています。",
+        "en": "100 design terms, such as whitespace and grid, on four sheets with a small sample for each.",
+        "zh-Hans": "4 张图汇总留白、网格等 100 个设计术语，每项配有小例图。",
+        "ko": "여백·그리드·점프율 등 디자인 용어 100가지를 작은 예시와 함께 4장의 시트로 정리했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    },
+    {
+      "id": "2109761179853987930",
+      "author": "@ane5mama",
+      "url": "https://x.com/ane5mama/status/2109761179853987930",
+      "theme": "design",
+      "intro": {
+        "ja": "写真の表現技法20種（ダブルエクスポージャー、ライトリークなど）を、作例の画像と名前で並べています。",
+        "en": "20 photo techniques, such as double exposure and light leaks, each with an example image.",
+        "zh-Hans": "双重曝光、漏光等 20 种摄影手法，每项配一张样片。",
+        "ko": "이중 노출·빛샘 등 사진 표현 기법 20종을 샘플 이미지와 용어 이름으로 정리했습니다."
+      },
+      "lang": "ja",
+      "added": "2026-10-14"
+    }
+  ]
+}

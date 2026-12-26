@@ -1,0 +1,25 @@
+// Motion Prompt #194 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#194
+//
+// 임파스토 유화 / Impasto oil painting
+// 팩: artstyle (이미지 생성용 화풍) · element 02 · 카테고리: 회화·판화
+// 효과: 물감을 두껍게 쌓아 붓과 나이프 자국이 선명한 화풍
+// 효과 단계:
+//   - 채도가 높고 묵직한 색감을 사용한다
+//   - 물감을 두껍게 겹쳐 쌓아 질감을 만든다
+//   - 붓터치와 팔레트 나이프 자국의 요철을 선명하게 남긴다
+// 원본 기술 파라미터 (영어):
+//   - Medium: oil paint laid on thickly (impasto)
+//   - Look: brush strokes and palette-knife marks stay as raised ridges; strong, dense colors
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 활용 장면: 풍부하고 묵직한 수작업 질감이 필요한 포스터나 아트 작품.
+// 태그: impasto, oil painting, thick paint, brush strokes, palette knife, painting
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit artstyle -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#194
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 02
+// 油絵（厚塗り）: 絵の具を盛った筆跡が残る
+CELLS[1] = (k, w, h, u) => gafu(k, w, h, u, '02');

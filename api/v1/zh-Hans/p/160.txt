@@ -1,0 +1,12 @@
+请参考 Motion Prompt #160，为我的项目制作「加载按钮」（Loading button）。
+效果：点击后在按钮内显示加载中到完成
+参考示例的实现步骤：
+- 提交按钮收缩为圆形
+- 内部显示旋转指示器
+- 完成时展开为绿色确认按钮
+适用场景：异步提交反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#160
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/160.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

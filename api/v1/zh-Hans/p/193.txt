@@ -1,0 +1,12 @@
+请参考 Motion Prompt #193，为我的项目制作「水彩画」（Watercolor）。
+效果：颜色晕染、留出纸白的淡雅画
+参考示例的实现步骤：
+- 用透明浅色铺底
+- 边缘自然洇开并积色
+- 保留纸张的白色高光
+适用场景：旅行手账、柔和风景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#193
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/193.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

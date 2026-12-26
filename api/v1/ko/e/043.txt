@@ -1,0 +1,38 @@
+// Motion Prompt #043 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#043
+//
+// 휩 팬 / Whip pan
+// 팩: camera (카메라 워크와 전환) · element 19 · 카테고리: 전환 (트랜지션)
+// 효과: 카메라를 아주 빠르게 옆으로 휘둘러 모션 블러 속에서 다음 컷으로 넘기는 전환
+// 효과 단계:
+//   - 카메라를 수평 방향으로 아주 빠르게 휘두름
+//   - 모션 블러가 가장 강한 지점에서 다음 장면으로 교체
+//   - 같은 회전 방향으로 감속하며 다음 구도에 안착
+// 원본 기술 파라미터 (영어):
+//   - Join: 0.8 s, from 1.7 s to 2.5 s; in the first 0.4 s the outgoing shot swings away, in the last 0.4 s the incoming shot swings in and settles
+//   - First half: outgoing yaw 0 → +0.45 rad (about 26°), quadratic ease-in-out; second half: incoming yaw -0.45 rad → 0, same easing
+//   - Swap: a straight replacement at the 50% point, hidden because the blur is at its strongest
+//   - Blur: 9 renders spread over ±1.6 frames (at 30 fps) are averaged
+//   - Camera: height 1.4 m, fixed except during the swing; the subjects (a person in A, a car and city in B) do not move
+//   - Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows "A → B" / "B → A"
+// 활용 장면: 텐션과 에너지감을 유지한 채 장소나 화제를 속도감 있게 전환할 때
+// 태그: whip pan, swish pan, motion blur, fast pan, transition, energy
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#043
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 19
+// 19 ホイップパン（ブレで次の場面へ）
+CELLS[18] = shot(abCell((k, w, h, u, A, B) => {
+  const t0 = 1.7, t1 = 2.5;
+  const at = (kk, s) => {   // s: 0..1 の進み。前半 A を右へ振り、後半 B が左から止まる
+    if (s < .5) world(kk, w, h, cam({ y: 1.4, yaw: eIOs(s * 2) * 0.45 }), A === sceneA ? { person: { x: -0.6, z: 7 } } : SB);
+    else world(kk, w, h, cam({ y: 1.4, yaw: -(1 - eIOs((s - .5) * 2)) * 0.45 }), B === sceneA ? { person: { x: -0.6, z: 7 } } : SB);
+  };
+  if (u < t0) return A(k, w, h);
+  if (u > t1) return B(k, w, h);
+  const s = P(u, t0, t1), ds = 1 / FPS / (t1 - t0);
+  mblur(k, at, clamp(s - ds * 1.6), clamp(s + ds * 1.6), 9);
+}));

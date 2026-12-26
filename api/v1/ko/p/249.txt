@@ -1,0 +1,12 @@
+Motion Prompt #249의 「독 확대 효과」(Dock magnification) 효과를 내 프로젝트에 적용해 주세요.
+효과: 커서가 가까워질수록 아이콘이 커지며 주변을 밀어내는 효과
+구현 단계:
+- 반투명 받침대 위에 아이콘 7개를 가로로 나열한다
+- 포인터와 각 아이콘의 가로 거리에 반비례해 크기와 높이를 키운다
+- 커진 아이콘에 맞춰 주변 간격과 받침대 폭을 넓히고 라벨을 띄운다
+활용 장면: 데스크톱 독처럼 훑어보는 재미가 있는 앱 런처나 섹션 내비게이션.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#249
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/249.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

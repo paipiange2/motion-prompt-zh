@@ -1,0 +1,42 @@
+// Motion Prompt #081 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#081
+//
+// 호버 리프트 / Hover lift
+// 팩: lp (랜딩 페이지 및 웹 인터랙션) · element 09 · 카테고리: 호버 및 클릭 인터랙션
+// 효과: 마우스를 올리면 요소가 살짝 떠오르며 그림자가 깊어지는 효과
+// 효과 단계:
+//   - 커서가 카드 영역 위로 진입
+//   - 해당 카드만 위로 띄우고 하단 그림자를 확장
+//   - 커서가 벗어나면 원래 위치와 그림자로 복귀
+// 원본 기술 파라미터 (영어):
+//   - Three cards (146 × 128, radius 10). The cursor rests on each, left to right, for about 1 s.
+//   - On hover the card rises 10 px over 0.3 s (cubic ease-out); on leave it returns over the same 0.3 s (like a CSS transition).
+//   - Shadow, changed together with the lift: blur 6→22 px, y offset 2→12 px, opacity 0.08→0.22.
+//   - Light grey page, white cards, so the shadow reads.
+// 활용 장면: 카드나 버튼이 클릭 가능한 요소임을 직관적으로 드러낼 때
+// 태그: hover, lift, float, card, shadow, translatey, interaction
+// 크기: 539x208 px · 루프 길이: 4.8 s
+// 필요 키트: kit lp -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#081
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 09
+// 09 ホバーで浮き上がる（カーソルが乗ったカードが、影をつけて少し持ち上がる）
+CELLS[8] = (k, w, h, u) => {
+  frame(k);
+  const CX = [26, 192, 358], CY = 18, CWD = 146, CHT = 128, LIFT = 10;
+  const cur = t => path([[0, 70, 160], [0.45, 96, 78], [1.4, 110, 86], [1.62, 262, 80], [2.5, 276, 88], [2.72, 428, 80], [3.6, 440, 88], [4.0, 470, 160], [4.8, 70, 160]], t);
+  view(k, () => {
+    k.fillStyle = C.soft; k.fillRect(0, 0, VW, VH);
+    for (let i = 0; i < 3; i++) {
+      const inside = t => { const [x, y] = cur(t); return x > CX[i] && x < CX[i] + CWD && y > CY && y < CY + CHT; };
+      const q = trans(inside, u, 0.3), x = CX[i], y = CY - LIFT * q;
+      k.save(); k.shadowColor = `rgba(28,35,51,${0.08 + 0.14 * q})`; k.shadowBlur = 6 + 16 * q; k.shadowOffsetY = 2 + 10 * q;
+      k.fillStyle = '#fff'; rr(k, x, y, CWD, CHT, 10); k.fill(); k.restore();
+      pic(k, x + 8, y + 8, CWD - 16, 66, i, 6);
+      txt(k, ['山间民宿', '海边民宿', '星空民宿'][i], x + 12, y + 96, `800 13px ${JP}`, C.ink); bars(k, x + 12, y + 106, 100, 1);
+    }
+    const [cx, cy] = cur(u); cursor(k, cx, cy);
+  });
+};

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #175，为我的项目制作「固定镜头」（Locked-off shot）。
+效果：相机固定不动，只有主体移动
+参考示例的实现步骤：
+- 锁定三脚架机位
+- 让行人从镜头前经过
+- 后方车辆运动，构图始终不动
+适用场景：观察式拍摄、固定构图。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#175
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/175.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

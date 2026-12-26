@@ -1,0 +1,12 @@
+请参考 Motion Prompt #037，为我的项目制作「慢动作」（Slow motion）。
+效果：放慢动作的播放速度
+参考示例的实现步骤：
+- 固定机位
+- 同步放慢人物跳跃和落叶
+- 保持动作轨迹连续
+适用场景：体育动作、情绪特写。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#037
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/037.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+Motion Prompt #146의 「스크롤 텍스트 리빌」(Scroll text reveal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤을 내릴수록 글자가 한 자씩 진해지는 효과
+구현 단계:
+- 전체 헤드라인 텍스트를 초기 연한 회색으로 표시
+- 스크롤 진행도에 비례해 왼쪽 위부터 한 글자씩 진한 색으로 전환
+- 위로 스크롤하면 마지막 글자부터 역순으로 다시 옅어짐
+활용 장면: 브랜드 철학이나 대표 메시지처럼 한 문장씩 천천히 읽히길 원하는 짧은 글에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#146
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/146.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

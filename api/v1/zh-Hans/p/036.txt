@@ -1,0 +1,12 @@
+请参考 Motion Prompt #036，为我的项目制作「荷兰角」（Dutch angle）。
+效果：倾斜相机，使地平线呈对角线
+参考示例的实现步骤：
+- 从水平构图开始
+- 绕镜头光轴旋转
+- 停在地平线倾斜的位置
+适用场景：不安、失衡感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#036
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/036.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #101，为我的项目制作「伦勃朗光」（Rembrandt lighting）。
+效果：侧上方光在背光脸颊留下亮三角
+参考示例的实现步骤：
+- 主光放在侧前方 45°
+- 高度约为仰角 45°
+- 暗侧脸颊保留倒三角亮区
+适用场景：立体、戏剧化肖像。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#101
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/101.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

@@ -1,0 +1,35 @@
+// Motion Prompt #137 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#137
+//
+// 푸시 전환 / Push transition
+// 팩: motion2 (모션 그래픽 연출 2) · element 17 · 카테고리: 전환 · 하이라이트
+// 효과: 다음 화면이 들어오며 이전 화면을 옆으로 밀어내는 전환
+// 효과 단계:
+//   - 새 장면을 기존 장면 옆쪽에 경계를 맞대어 배치
+//   - 두 장면을 한 덩어리처럼 같은 속도로 수평 이동
+//   - 이전 장면이 완전히 밀려 나가고 새 장면이 화면을 채움
+// 원본 기술 파라미터 (영어):
+//   - Sea scene → mountain scene → sea scene, 2.35 s each. The change runs at 0.45–1.6 s of each half (1.15 s), cubic ease-in-out.
+//   - The two scenes stay joined and move together by the full frame width (539 px); no overlap and no fade.
+//   - Direction: sea→mountain moves left (the next scene enters from the right); mountain→sea moves right.
+//   - A navy line (width 6) marks the seam between the two scenes.
+// 활용 장면: 슬라이드, 사진, 단계별 안내를 흐름이 끊기지 않게 순서대로 넘길 때.
+// 태그: push, push-transition, slide, transition, scene-change, carousel
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#137
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 17
+// 17 プッシュ（次の画面が横から入ってきて、前の画面を一緒に押し出す）
+const SC17 = [scSea, scMtn];
+CELLS[16] = abCell((k, w, h, u, a, b) => {
+  const p = eIO(P(u, TA - 0.05, TB + 0.1)), dir = a === 0 ? -1 : 1;
+  if (p <= 0) return SC17[a](k, w, h);
+  if (p >= 1) return SC17[b](k, w, h);
+  k.save(); k.translate(dir * p * w, 0); SC17[a](k, w, h); k.restore();
+  k.save(); k.translate(dir * (p - 1) * w, 0); SC17[b](k, w, h); k.restore();
+  const ex = dir < 0 ? w * (1 - p) : w * p;
+  k.fillStyle = C.navy; k.fillRect(ex - 3, 0, 6, h);
+});

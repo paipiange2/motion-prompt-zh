@@ -1,0 +1,12 @@
+Motion Prompt #073의 「패럴랙스 스크롤」(Parallax scrolling) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤할 때 배경 레이어가 콘텐츠보다 느리게 움직여 입체감을 주는 효과
+구현 단계:
+- 페이지를 아래 방향으로 스크롤
+- 헤드라인 콘텐츠는 기본 스크롤 속도로 이동
+- 하늘, 원경 산, 근경 산 레이어가 각기 다른 배율로 느리게 이동
+활용 장면: 히어로 섹션이나 배경 사진에 깊이감과 입체적인 서사를 더할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#073
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/073.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #005，为我的项目制作「遮罩显现」（Mask reveal）。
+效果：文字从不可见的边界后移出
+参考示例的实现步骤：
+- 以横线作为裁切边界
+- 主标题向上滑出
+- 副标题向下展开
+适用场景：片头、分栏标题。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#005
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/005.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

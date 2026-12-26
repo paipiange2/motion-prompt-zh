@@ -1,0 +1,12 @@
+请参考 Motion Prompt #254，为我的项目制作「滑动卡片」（Swipe cards）。
+效果：向左或向右甩出卡片
+参考示例的实现步骤：
+- 拖动最上方卡片
+- 按方向显示喜欢或跳过印章
+- 卡片倾斜飞出，下张上移
+适用场景：卡片式选择。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#254
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/254.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

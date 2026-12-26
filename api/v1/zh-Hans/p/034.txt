@@ -1,0 +1,12 @@
+请参考 Motion Prompt #034，为我的项目制作「手持镜头」（Handheld）。
+效果：像手持相机一样轻微晃动
+参考示例的实现步骤：
+- 保持主体构图
+- 叠加不同频率的轻微晃动
+- 控制位移和转角，避免规律抖动
+适用场景：纪实、临场感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#034
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/034.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

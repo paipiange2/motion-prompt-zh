@@ -1,0 +1,41 @@
+// Motion Prompt #063 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#063
+//
+// 스테퍼 (+/−) / Stepper (+/−)
+// 팩: ui (UI 컴포넌트 이름) · element 15 · 카테고리: 선택 및 전환
+// 효과: 플러스와 마이너스 버튼으로 숫자를 1씩 조절하는 컴포넌트
+// 효과 단계:
+//   - 플러스(+) 버튼을 세 번 연속 클릭
+//   - 숫자가 1에서 4로 올라가며 매 클릭마다 가볍게 반동
+//   - 마이너스(−) 버튼을 연속 클릭해 다시 1로 복귀
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. A 200×60 box (radius 12) at (171, 52): "−" in the left 60 px, a blue "+" in the right 60 px, and a bold 30 px number in the middle.
+//   - Clicks: + at 0.9, 1.35, 1.8 s (1 → 4), − at 2.8, 3.25, 3.7 s (4 → 1).
+//   - The pressed segment is tinted light blue from 0.05 s before to 0.15 s after each click.
+//   - Number: on each press its scale goes linearly from 1.18 back to 1 over 0.25 s, and it is blue meanwhile.
+// 활용 장면: 상품 수량이나 인원수처럼 작은 정수를 한 단계씩 조정할 때
+// 태그: stepper, quantity, number-input, increment, decrement, plus-minus, spin-button
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#063
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 15
+// 15 ステッパー（Stepper (+/−)）
+CELLS[14] = ui((w, h, t) => {
+  bar(171, 24, 90, C.line2, 10);
+  const plus = [.9, 1.35, 1.8], minus = [2.8, 3.25, 3.7];
+  let n = 1; plus.forEach(c => { if (t >= c) n++; }); minus.forEach(c => { if (t >= c) n--; });
+  const last = [...plus, ...minus].filter(c => t >= c).pop();
+  const pop = last !== undefined ? 1 - seg(t, last, last + .25) : 0;
+  const bx = 171, by = 52, bw = 200, bh = 60;
+  strokeRR(bx, by, bw, bh, 12, C.line2, 1.8);
+  const pressP = plus.some(c => t >= c - .05 && t < c + .15), pressM = minus.some(c => t >= c - .05 && t < c + .15);
+  if (pressM) fillRR(bx + 2, by + 2, 58, bh - 4, 10, C.lb); if (pressP) fillRR(bx + bw - 60, by + 2, 58, bh - 4, 10, C.lb);
+  X.fillStyle = C.line2; X.fillRect(bx + 60, by + 10, 1.5, bh - 20); X.fillRect(bx + bw - 61, by + 10, 1.5, bh - 20);
+  text('−', bx + 30, by + bh / 2, 30, '#555', 500, 'center', NUMF); text('+', bx + bw - 30, by + bh / 2, 30, C.blue, 500, 'center', NUMF);
+  X.save(); X.translate(bx + bw / 2, by + bh / 2 + 1); X.scale(1 + .18 * pop, 1 + .18 * pop); text(String(n), 0, 0, 30, pop > .05 ? C.blue : C.ink, 700, 'center', NUMF); X.restore();
+  bar(171, 136, 200, C.line); bar(171, 154, 140, C.line);
+  pointer([[.3, w + 30, h + 30], [.85, 342, 86], [2.3, 342, 86], [2.75, 202, 86], [3.75, 202, 86], [4.3, w + 30, h + 30]], [...plus, ...minus], t);
+});

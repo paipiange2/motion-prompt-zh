@@ -1,0 +1,12 @@
+Motion Prompt #218의 「2×2 매트릭스 (4사분면)」(2x2 matrix) 효과를 내 프로젝트에 적용해 주세요.
+효과: 가로세로 두 축으로 항목을 네 영역으로 나누는 도표
+구현 단계:
+- 중앙에서 가로와 세로 두 축을 바깥으로 뻗어 그린다
+- 네 사분면 영역을 순서대로 띄우고 데이터 점을 배치한다
+- 목표 영역인 오른쪽 위 사분면과 해당 점만 파란색으로 강조한다
+활용 장면: 두 가지 기준으로 선택지를 분류하고 우선순위를 정할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#218
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/218.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

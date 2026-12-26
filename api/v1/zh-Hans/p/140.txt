@@ -1,0 +1,12 @@
+请参考 Motion Prompt #140，为我的项目制作「翻页转场」（Page curl）。
+效果：像纸张一样卷起，翻到下一页
+参考示例的实现步骤：
+- 从页角掀起纸张
+- 沿折线向另一侧翻折
+- 显露下方页面
+适用场景：书本、画册翻页。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#140
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/140.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,16 @@
+{
+  "name": "motion-prompt",
+  "description": "Motion Prompt 中文版技能市场（示例库：paipiange2.github.io/motion-prompt-zh，原作 Shohei Ohtaki）",
+  "owner": {
+    "name": "paipiange2",
+    "url": "https://github.com/paipiange2"
+  },
+  "plugins": [
+    {
+      "name": "motion-prompt",
+      "source": "./",
+      "description": "264 个动态视觉示例与中文提示词库，覆盖动态图形、运镜与转场、UI 组件、网页动效、摄影布光、绘画风格和图解图表。可让 AI 打开浏览器示例库供你勾选，并按公开参数应用到视频、网页或图像项目中。",
+      "category": "design"
+    }
+  ]
+}

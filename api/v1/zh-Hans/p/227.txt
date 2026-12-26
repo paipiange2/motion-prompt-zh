@@ -1,0 +1,12 @@
+请参考 Motion Prompt #227，为我的项目制作「热力图」（Heatmap）。
+效果：用颜色深浅填充表格的格子
+参考示例的实现步骤：
+- 排列 12 列 5 行单元格
+- 从左上向右下依次数值着色
+- 用蓝色深浅表示强弱
+适用场景：密度、活跃时段对比。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#227
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/227.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

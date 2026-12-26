@@ -1,0 +1,12 @@
+Motion Prompt #162의 「라이트박스」(Lightbox) 효과를 내 프로젝트에 적용해 주세요.
+효과: 이미지를 클릭하면 어두운 배경 위로 크게 띄워 보여 주는 오버레이
+구현 단계:
+- 썸네일 클릭 시 페이지 전체에 어두운 반투명 오버레이 적용
+- 선택한 이미지를 중앙으로 크게 확대하고 번호와 좌우 화살표·닫기 버튼 표시
+- 닫기 클릭 시 역방향 애니메이션으로 원래 썸네일 위치에 복귀
+활용 장면: 시공 사례, 포트폴리오, 상품 사진을 페이지 이동 없이 크게 감상하게 할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#162
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/162.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #105，为我的项目制作「散景」（Bokeh）。
+效果：失焦光点化为柔和光斑
+参考示例的实现步骤：
+- 开大光圈对焦人物
+- 逐渐虚化远处建筑
+- 让背景点光源变成柔和圆斑
+适用场景：浅景深人像。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#105
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/105.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

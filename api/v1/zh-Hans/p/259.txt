@@ -1,0 +1,12 @@
+请参考 Motion Prompt #259，为我的项目制作「液态金属」（Liquid metal）。
+效果：反光像熔化的金属一样流动
+参考示例的实现步骤：
+- 将反射限制在文字和球体内部
+- 让黑蓝白三色反光连续流动
+- 表面叠加波纹起伏
+适用场景：金属质感标题。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#259
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/259.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

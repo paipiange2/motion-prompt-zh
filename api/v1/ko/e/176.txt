@@ -1,0 +1,38 @@
+// Motion Prompt #176 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#176
+//
+// 플라이 스루 / Fly-through
+// 팩: camera2 (카메라 워크와 전환 2) · element 08 · 카테고리: 카메라 무빙
+// 효과: 창문이나 문 같은 틈을 통과해 다음 공간으로 날아 들어가는 무빙
+// 효과 단계:
+//   - 창문이 있는 벽을 향해 카메라를 정면으로 전진
+//   - 창문 개구부 중심을 그대로 통과하며 실내외 경계 돌파
+//   - 통과 직후 너머 공간과 인물이 화면을 가득 채우도록 연결
+// 원본 기술 파라미터 (영어):
+//   - Camera: moves forward 0 m → 12.5 m (height 1.3 m, direction fixed); a wall with a window stands 8 m ahead and the camera passes through it
+//   - Timing: 0.5 s to 3.6 s (3.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Wall: a pale grey plane 80 m wide and 14 m tall with a window 2.4 m wide and 2.2 m tall (sill at 0.15 m); through it a person (0.3 m right, 14.5 m away), trees, buildings and mountains are visible
+//   - Pass-through: the wall stops being drawn 0.25 m in front of the camera; by then the window edge is outside the frame (half-width about 1580 px), so it vanishes unseen
+//   - After the pass the place beyond fills the frame and the camera closes to 2 m from the person (#035 FPV drone shot keeps weaving between trees)
+//   - Return: hold 3.6–4.2 s, then cross-fade back to the start over the last 0.5 s; top-right readout shows the distance to the window ("窓まで 8.0m" → "通過", passed)
+// 활용 장면: 건물 안으로 들어가는 오프닝이나 공간에서 공간으로 한 번에 이동할 때.
+// 태그: fly-through, flythrough, through the window, pass through, drone, interior, camera move
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#176
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 08
+// 08 フライスルー: 壁の窓へ向かって飛び、通り抜けて向こうの場所へ出る（#035 FPV は木の間を抜けていく）
+CELLS[7] = shot(camCell((k, w, h, p) => {
+  const z = lerp(0, 12.5, p), WZ = 8;
+  world(k, w, h, cam({ z, y: 1.3 }), {
+    buildings: true, person: { x: 0.3, z: 14.5 },
+    extra: [[0, 0, WZ, (kk, s) => {   // 窓のあいた壁（偶奇塗り）
+      kk.fillStyle = C.g1; kk.beginPath(); kk.rect(-40, 0, 80, 14); kk.rect(-1.2, 0.15, 2.4, 2.2); kk.fill('evenodd');
+      kk.strokeStyle = C.g3; kk.lineWidth = 1.6 / s; kk.strokeRect(-1.2, 0.15, 2.4, 2.2);
+      kk.strokeStyle = C.g2; kk.lineWidth = 1.2 / s; kk.beginPath(); kk.moveTo(-40, 14); kk.lineTo(40, 14); kk.stroke();
+    }]]
+  });
+}, p => { const d = 8 - lerp(0, 12.5, p); return d > 0 ? `距窗口 ${d.toFixed(1)}m` : '已穿过'; }, 0.5, 3.6));

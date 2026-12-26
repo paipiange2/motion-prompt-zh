@@ -1,0 +1,12 @@
+Motion Prompt #119의 「라이트 리크」(Light leak) 효과를 내 프로젝트에 적용해 주세요.
+효과: 필름에 빛이 샌 것처럼 가장자리에서 붉고 주황빛이 번지는 효과
+구현 단계:
+- 화면 오른쪽 가장자리에서 안쪽으로 빛샘 띠 배치
+- 외곽은 진한 붉은빛, 안쪽은 옅은 주황·노란빛으로 다층 구성
+- 부드러운 경계와 미세한 흔들림으로 아날로그 감성 연출
+활용 장면: 추억, 여름, 청춘처럼 아련하고 우연한 필름 감성을 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#119
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/119.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

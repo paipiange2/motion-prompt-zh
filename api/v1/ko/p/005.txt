@@ -1,0 +1,12 @@
+Motion Prompt #005의 「마스크 리빌」(Mask reveal) 효과를 내 프로젝트에 적용해 주세요.
+효과: 보이지 않는 경계선 뒤에서 텍스트가 스르륵 밀려 나오는 효과
+구현 단계:
+- 가로선을 클리핑 경계선으로 설정
+- 메인 타이틀을 경계 위로 슬라이드 노출
+- 서브 타이틀을 경계 아래로 펼쳐서 노출
+활용 장면: 타이틀이나 헤드라인을 깔끔하고 절제된 느낌으로 등장시킬 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#005
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/005.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

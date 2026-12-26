@@ -1,0 +1,28 @@
+// Motion Prompt #044 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#044
+//
+// 크로스 디졸브 / Cross dissolve
+// 팩: camera (카메라 워크와 전환) · element 20 · 카테고리: 전환 (트랜지션)
+// 효과: 앞 장면이 서서히 사라지며 다음 장면과 겹쳐 바뀌는 전환
+// 효과 단계:
+//   - 다음 컷을 현재 화면 위에 중첩 배치
+//   - 다음 컷의 불투명도를 0에서 100%로 서서히 증가
+//   - 중간 구간에서 두 장면이 반투명하게 겹쳐 보임
+// 원본 기술 파라미터 (영어):
+//   - Join: 1.5 s, from 1.5 s to 3.0 s; the incoming picture's opacity goes 0 → 100%
+//   - Easing: quadratic ease-in-out (about cubic-bezier(0.45,0,0.55,1)); 50% at 2.25 s
+//   - The outgoing picture stays fully opaque underneath and the incoming one is drawn on top (the outgoing one is not faded out first)
+//   - Camera: fixed in both pictures (A at height 1.4 m; B at height 1.6 m, pitch +0.1 rad); the subjects do not move either
+//   - Only the outgoing picture shows for 0–1.5 s, only the incoming one for 3.0–4.7 s
+//   - Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows "A → B" / "B → A"
+// 활용 장면: 부드러운 시간 경과나 공간 이동, 회상 장면으로 넘어갈 때
+// 태그: cross dissolve, dissolve, crossfade, fade, opacity, blend, transition
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#044
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 20
+// 20 クロスディゾルブ
+CELLS[19] = shot(abCell((k, w, h, u, A, B) => blend(k, kk => A(kk, w, h), kk => B(kk, w, h), eIOs(P(u, 1.5, 3.0)))));

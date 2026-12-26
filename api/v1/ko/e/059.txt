@@ -1,0 +1,36 @@
+// Motion Prompt #059 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#059
+//
+// 토글 스위치 / Toggle switch
+// 팩: ui (UI 컴포넌트 이름) · element 11 · 카테고리: 선택 및 전환
+// 효과: 설정을 즉시 켜거나 끄는 스위치 컴포넌트
+// 효과 단계:
+//   - 앞의 두 스위치를 순서대로 클릭해 활성화
+//   - 손잡이가 반대편으로 이동하며 트랙 배경색이 변경
+//   - 다시 클릭해 원래의 꺼짐 상태로 복귀
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. Three setting rows 60 px apart with dividers. At x 450 a 64×34 track (radius 17) and a white knob (radius 13, shadow).
+//   - Clicks: row 1 on at 1.0 s, row 2 on at 1.8 s, row 1 off at 3.0 s, row 2 off at 3.6 s. Row 3 stays off.
+//   - Each switch takes 0.2 s with easeOutCubic; the knob slides 30 px (17 → 47).
+//   - The track colour blends from grey #d9d7d5 to blue #1f5ae8 with the switch progress.
+// 활용 장면: 누르는 즉시 반영되는 두 가지 상태(켜기/끄기)의 독립적인 설정에
+// 태그: toggle, switch, toggle-switch, on-off, boolean, settings
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#059
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 11
+// 11 トグルスイッチ（Toggle switch）
+CELLS[10] = ui((w, h, t) => {
+  const st = [eo(seg(t, 1.0, 1.2)) * (1 - eo(seg(t, 3.0, 3.2))), eo(seg(t, 1.8, 2.0)) * (1 - eo(seg(t, 3.6, 3.8))), 0];
+  for (let i = 0; i < 3; i++) {
+    const y = 14 + i * 60; bar(24, y + 10, [170, 140, 190][i], C.line2, 11); bar(24, y + 30, [260, 220, 240][i], C.line, 8);
+    if (i < 2) { X.fillStyle = C.line; X.fillRect(24, y + 52, 494, 1.5); }
+    const k = st[i], tx = 450, ty = y + 10;
+    fillRR(tx, ty, 64, 34, 17, k > .5 ? C.blue : '#d9d7d5'); if (k > 0 && k < 1) { X.globalAlpha = k; fillRR(tx, ty, 64, 34, 17, C.blue); X.globalAlpha = 1; }
+    shadowed(() => circle(tx + 17 + 30 * k, ty + 17, 13, '#fff'), 4, 1, .25);
+  }
+  pointer([[.3, w + 30, h + 30], [.95, 486, 30], [1.35, 486, 30], [1.75, 486, 90], [2.5, 486, 90], [2.95, 486, 30], [3.25, 486, 30], [3.55, 486, 90], [3.85, 486, 90], [4.3, w + 30, h + 30]], [1.0, 1.8, 3.0, 3.6], t);
+});

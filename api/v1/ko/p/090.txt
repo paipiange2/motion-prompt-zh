@@ -1,0 +1,12 @@
+Motion Prompt #090의 「지연 로딩 (레이지 로딩)」(Lazy loading) 효과를 내 프로젝트에 적용해 주세요.
+효과: 이미지를 한꺼번에 받지 않고 화면에 들어올 때 불러오는 기법
+구현 단계:
+- 첫 번째 행 이미지만 초기에 즉시 로드
+- 하단 회색 플레이스홀더가 뷰포트에 진입할 때 로딩 시작
+- 로딩 완료 시 스피너를 실제 이미지 페이드인으로 교체
+활용 장면: 이미지가 많은 긴 페이지에서 초기 화면 로딩 속도를 빠르게 유지할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#090
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/090.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

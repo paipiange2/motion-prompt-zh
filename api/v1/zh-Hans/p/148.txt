@@ -1,0 +1,12 @@
+请参考 Motion Prompt #148，为我的项目制作「滚动切换背景色」（Background color change on scroll）。
+效果：按区块切换页面背景色
+参考示例的实现步骤：
+- 滚动进入新章节
+- 背景从米色过渡到深蓝再到浅蓝
+- 深底时文字切换为白色
+适用场景：区分长页章节。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#148
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/148.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

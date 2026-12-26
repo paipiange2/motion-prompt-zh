@@ -1,0 +1,12 @@
+请参考 Motion Prompt #114，为我的项目制作「低调」（Low-key）。
+效果：以暗色为主，只突出受光部分
+参考示例的实现步骤：
+- 压暗大部分背景和人物
+- 保留一侧轮廓亮光
+- 直方图集中在左侧
+适用场景：神秘感、暗色肖像。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#114
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/114.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

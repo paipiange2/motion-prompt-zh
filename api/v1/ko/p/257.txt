@@ -1,0 +1,12 @@
+Motion Prompt #257의 「리퀴드 글래스」(Liquid glass) 효과를 내 프로젝트에 적용해 주세요.
+효과: 물방울 렌즈처럼 뒤쪽 화면을 가장자리에서 굴절·확대하는 유리 효과
+구현 단계:
+- 둥근 유리 바가 배경 그래픽과 텍스트 위를 부드럽게 가로지르게 한다
+- 바 중심보다 외곽 링에서 배경 확대율과 굴절 왜곡을 더 크게 적용한다
+- 상단·하단 테두리에 선명한 흰색 반사 하이라이트와 그림자를 입힌다
+활용 장면: 사진이나 컬러 위에 떠 있는 내비게이션, 탭, 버튼에 가볍고 최신 감각을 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#257
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/257.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

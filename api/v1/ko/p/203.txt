@@ -1,0 +1,12 @@
+Motion Prompt #203의 「아르데코」(Art Deco) 효과를 내 프로젝트에 적용해 주세요.
+효과: 금색과 검은색, 방사형 직선과 대칭 장식이 돋보이는 스타일
+구현 단계:
+- 검은색 바탕과 금색 라인을 주 색상으로 사용한다
+- 태양 중심에서 바깥으로 뻗는 방사형 직선을 배치한다
+- 좌우 대칭에 가까운 기하학적 직선 문양으로 장식한다
+활용 장면: 고급스럽고 클래식하며 화려한 분위기의 패키지나 포스터.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#203
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/203.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

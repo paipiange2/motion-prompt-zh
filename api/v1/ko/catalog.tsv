@@ -1,0 +1,265 @@
+# Motion Prompt catalog (ko) · 264 elements · https://paipiange2.github.io/motion-prompt-zh/ · columns: id	pack	category	title	tags	summary
+001	motion	등장 및 텍스트 연출	팝인 (Pop-in)	pop,pop-in,spring,bounce,scale,icon,badge,entrance	앱 아이콘이 0에서 탄성 있게 튀어 오르고, 잠시 뒤 오른쪽 위에 알림 배지가 톡 나타난다.
+002	motion	등장 및 텍스트 연출	스태거 (Stagger)	stagger,sequence,delay,cascade,bar-chart,list,entrance	차트 막대 7개가 왼쪽부터 약간의 시차를 두고 차례대로 솟아오른다.
+003	motion	등장 및 텍스트 연출	버스트 (Burst)	burst,explosion,radial,like,heart,celebrate,accent,sparkle	좋아요 하트가 채워지는 순간 원형 링과 짧은 선, 점들이 바깥쪽으로 퍼지며 사라진다.
+004	motion	등장 및 텍스트 연출	라인 드로우 (Line draw)	line-draw,trim-path,stroke,draw-on,chart,path,write-on	차트 선이 시작점부터 경로를 따라 그려지고, 화살표가 선 끝을 따라 이동한 뒤 시작점부터 지워진다.
+005	motion	등장 및 텍스트 연출	마스크 리빌 (Mask reveal)	mask,reveal,clip,wipe,title,text,slide-up,headline	가로선을 경계로 보이지 않는 영역 뒤에서 메인 타이틀은 위로, 서브 타이틀은 아래로 밀려 나온다.
+006	motion	등장 및 텍스트 연출	타이프라이터 (Typewriter)	typewriter,typing,text,cursor,input,prompt,chat,type-on	입력창에 글자가 한 자씩 타이핑되고, 입력이 끝나면 전송 버튼이 켜지며 눌린다.
+007	motion	등장 및 텍스트 연출	카운트업 (Count-up)	count-up,counter,number,odometer,stats,kpi,progress	숫자가 빠르게 올라가다 목표값에 가까워질수록 속도가 줄며 정확한 수치에 멈춘다.
+008	motion	등장 및 텍스트 연출	키네틱 타이포그래피 (Kinetic typography)	kinetic-typography,text,typography,lyric,word,bounce,spin,slam	단어가 뜻에 맞게 늘어나고, 튀어 오르고, 회전하다가 마지막 단어가 묵직하게 떨어진다.
+009	motion	모션 디테일	이징 (Easing)	easing,ease-in-out,cubic-bezier,linear,timing,curve,acceleration	두 사각형이 같은 거리를 같은 시간에 이동한다. 위쪽은 등속, 아래쪽은 가감속 이징으로 움직인다.
+010	motion	모션 디테일	오버슈트 (Overshoot)	overshoot,spring,bounce,settle,elastic,gauge,meter,needle	게이지 바늘이 목표 눈금을 지나쳤다가 되돌아오며 진폭이 줄어 안정적으로 멈춘다.
+011	motion	모션 디테일	스쿼시 앤 스트레치 (Squash & stretch)	squash,stretch,squash-and-stretch,bounce,character,ball,animation-principle	튀어 오르는 캐릭터가 도약할 때 길게 늘어나고, 착지할 때 납작하게 눌렸다가 원래대로 복원된다.
+012	motion	모션 디테일	셰이프 모프 (Shape morph)	morph,morphing,shape,path,interpolate,transform,icon	도형이 원에서 사각형, 별, 하트 순으로 외곽선과 색상이 함께 부드럽게 변형된다.
+013	motion	모션 디테일	리퀴드 모션 (Liquid motion)	liquid,blob,goo,gooey,metaball,fluid,organic,drip	액체 덩어리가 길게 늘어지며 물방울로 갈라졌다가 다시 가까워지며 하나로 합쳐진다.
+014	motion	모션 디테일	모션 트레일 (Motion trail)	trail,motion-trail,echo,afterimage,ghost,path,speed	8자 궤적을 그리며 움직이는 공 뒤로 점점 투명해지는 잔상이 이어진다.
+015	motion	모션 디테일	파티클 (Particles)	particles,confetti,emitter,fountain,gravity,celebration,sparks	방출 지점에서 작은 입자들이 계속 솟아올라 사방으로 퍼진 뒤 중력을 받아 떨어진다.
+016	motion	모션 디테일	패럴랙스 (Parallax)	parallax,depth,layers,pan,2.5d,background,landscape	풍경이 옆으로 흐를 때 가까운 층은 빠르게, 먼 층은 느리게 이동해 깊이감이 생긴다.
+017	motion	전환 및 강조	마스크 트랜지션 (Mask transition)	mask,transition,iris,wipe,shape-wipe,reveal,scene-change	원이나 별 모양 창이 점점 커지며 그 안쪽에 담긴 다음 장면이 화면 전체를 채운다.
+018	motion	전환 및 강조	셰이프 트랜지션 (Shape transition)	shape-transition,transition,wipe,bands,stripes,cover,scene-change	컬러 띠들이 화면을 가로질러 완전히 덮은 뒤 빠져나가면 다음 장면이 나타난다.
+019	motion	전환 및 강조	리퀴드 트랜지션 (Liquid transition)	liquid,transition,drip,paint,goo,fluid,wipe,scene-change	페인트 같은 액체가 화면 위에서 흘러내려 가득 채우며 다음 장면으로 바뀐다.
+020	motion	전환 및 강조	줌 스루 (Zoom through)	zoom,zoom-through,transition,push-in,scale,tunnel,scene-change	카메라가 글자 O의 빈 구멍 안으로 계속 확대되어 들어가며 다음 장면으로 빠져나온다.
+021	motion	전환 및 강조	플립 (Flip)	flip,card,3d,rotate,turn,reveal,question-answer	카드가 세로 중심축을 기준으로 회전하며 앞면에서 뒷면으로 전환된다.
+022	motion	전환 및 강조	라이트 스윕 (Light sweep)	light-sweep,shine,sheen,glint,highlight,logo,badge,premium	사선 빛 띠가 로고 배지 표면을 가로지르고 지나간 자리 모서리에 작은 별빛이 반짝인다.
+023	motion	전환 및 강조	글리치 (Glitch)	glitch,rgb-split,chromatic-aberration,distortion,digital,error,slice	글자가 가로로 잘려 어긋나고 RGB 색이 분리되었다가 전체 밝기 깜빡임 없이 빠르게 복귀한다.
+024	motion	전환 및 강조	임팩트 셰이크 (Impact shake)	shake,impact,camera-shake,slam,drop,thud,headline,emphasis	무거운 타이틀 판이 쿵 떨어지는 순간 화면 전체가 충격으로 흔들리다 서서히 멈춘다.
+025	camera	카메라 움직임	팬 (Pan)	pan,panning,yaw,rotate,horizontal,camera move,reveal	카메라가 제자리에서 왼쪽에서 오른쪽으로 회전하며, 원경과 근경이 같은 비율로 옆으로 흐른다.
+026	camera	카메라 움직임	틸트 (Tilt)	tilt,tilt up,pitch,vertical,look up,camera move	카메라가 제자리에서 땅에 선 인물부터 탑 꼭대기까지 위로 시선을 올린다.
+027	camera	카메라 움직임	돌리 인 (Dolly in)	dolly,dolly in,push in,track in,move forward,parallax,camera move	카메라가 직접 앞으로 다가가며 가까운 물체는 빠르게 커지고 멀리 있는 산은 거의 변하지 않는다.
+028	camera	카메라 움직임	줌 인 (Zoom in)	zoom,zoom in,focal length,lens,magnify,telephoto,camera move	카메라는 고정된 채 초점 거리만 길어져 화면 전체가 동일한 비율로 확대된다.
+029	camera	카메라 움직임	트래킹 샷 (Tracking shot)	tracking,tracking shot,follow,truck,lateral,sideways,parallax,walk	카메라가 걷는 인물과 같은 속도로 옆으로 이동해 인물은 중앙에 머물고 가까운 기둥이 빠르게 스쳐 지나간다.
+030	camera	카메라 움직임	오빗 (아크 샷) (Orbit (Arc shot))	orbit,arc shot,circle,360,rotate around,revolve,camera move	카메라가 피사체 둘레를 원호로 회전해 인물은 중앙에 고정되고 뒤쪽 배경이 옆으로 빠르게 돌아간다.
+031	camera	카메라 움직임	크레인 업 (Crane up)	crane,crane up,jib,boom up,rise,high angle,camera move	카메라가 위로 올라가면서 동시에 아래로 틸트해 눈높이에서 부감 시점으로 전환된다.
+032	camera	카메라 움직임	돌리 줌 (버티고) (Dolly zoom (Vertigo))	dolly zoom,vertigo,zolly,push pull,background stretch,unease,camera move	카메라가 뒤로 물러나면서 같은 비율로 줌 인 해 인물 크기는 같지만 배경만 앞으로 확 다가온다.
+033	camera	촬영 기법 및 시간 연출	랙 포커스 (Rack focus)	rack focus,focus pull,pull focus,depth of field,blur,bokeh,foreground	카메라는 멈춘 채 전경의 꽃에서 뒤쪽 인물로 초점이 옮겨가며 흐림 영역이 뒤바뀐다.
+034	camera	촬영 기법 및 시간 연출	핸드헬드 (Handheld)	handheld,camera shake,shaky,documentary,wobble,noise,realism	삼각대 없이 손으로 들고 찍은 것처럼 화면 전체에 작고 불규칙한 흔들림이 더해진다.
+035	camera	촬영 기법 및 시간 연출	FPV 드론 샷 (FPV drone shot)	fpv,drone,fly through,first person,banking,speed,aerial	1인칭 시점으로 지면 가까이 낮고 빠르게 비행하며 두 줄의 나무 사이를 좌우로 기울어져 통과한다.
+036	camera	촬영 기법 및 시간 연출	더치 앵글 (Dutch angle)	dutch angle,dutch tilt,canted angle,oblique,roll,tension,tilted horizon	수평이 맞던 카메라가 렌즈 축을 기준으로 기울어져 수평선이 사선으로 유지된다.
+037	camera	촬영 기법 및 시간 연출	슬로 모션 (Slow motion)	slow motion,slow-mo,slomo,high frame rate,120fps,time stretch,jump	고정된 카메라 앞에서 점프하는 인물과 떨어지는 나뭇잎이 모두 느리게 늘어나 재생된다.
+038	camera	촬영 기법 및 시간 연출	스피드 램프 (Speed ramp)	speed ramp,time remap,ramping,fast to slow,variable speed,velocity	단일 샷 안에서 빠른 재생이 부드럽게 슬로 모션으로 바뀌며 왼쪽 아래 그래프가 속도를 표시한다.
+039	camera	촬영 기법 및 시간 연출	타임랩스 (Time-lapse)	time-lapse,timelapse,fast forward,time compression,sun,clouds,day to night	고정 카메라로 오전 6시부터 오후 6시까지를 몇 초로 압축해 해, 구름, 사람, 그림자가 빠르게 흐른다.
+040	camera	촬영 기법 및 시간 연출	프리즈 프레임 (Freeze frame)	freeze frame,still frame,pause,hold,stop motion,highlight	점프하던 인물이 최고점에 도달한 순간 1.4초 동안 화면이 정지했다가 그 자리에서 다시 재생된다.
+041	camera	전환 (트랜지션)	점프 컷 (Jump cut)	jump cut,cut,time skip,same framing,vlog,ellipsis,edit	카메라 구도는 그대로인 채 인물의 위치와 시계 바늘이 툭툭 건너뛰며 시간이 압축된다.
+042	camera	전환 (트랜지션)	매치 컷 (Match cut)	match cut,graphic match,shape match,cut,transition,edit	던진 공이 다음 컷에서 같은 위치와 크기의 태양으로 이어지며 서로 다른 두 장면이 하나로 연결된다.
+043	camera	전환 (트랜지션)	휩 팬 (Whip pan)	whip pan,swish pan,motion blur,fast pan,transition,energy	카메라가 좌우로 맹렬히 회전하며 생기는 강한 잔상 블러 속에서 다음 장면으로 자연스럽게 바뀐다.
+044	camera	전환 (트랜지션)	크로스 디졸브 (Cross dissolve)	cross dissolve,dissolve,crossfade,fade,opacity,blend,transition	다음 장면이 현재 장면 위에 겹쳐지며 불투명도가 서서히 올라가 중간에 두 장면이 함께 비친다.
+045	camera	전환 (트랜지션)	와이프 (Wipe)	wipe,linear wipe,reveal,clip,edge,left to right,transition	세로 경계선이 왼쪽에서 오른쪽으로 지나가며 그 뒤로 다음 장면이 현재 화면을 대체한다.
+046	camera	전환 (트랜지션)	스매시 컷 (Smash cut)	smash cut,hard cut,abrupt,contrast,quiet to loud,comedy,transition	잠든 고요한 장면이 예고 없이 격렬한 장면으로 즉시 전환되며 음량 미터도 단번에 치솟는다.
+047	camera	전환 (트랜지션)	J-컷 (J-cut)	j-cut,j cut,split edit,audio lead,sound first,audio transition,edit	화면이 바뀌기 전에 다음 장면의 소리가 먼저 시작되며, 하단 타임라인에 영상과 오디오 트랙이 표시된다.
+048	camera	전환 (트랜지션)	L-컷 (L-cut)	l-cut,l cut,split edit,audio lag,sound carries over,audio transition,edit	화면이 다음 컷으로 바뀐 후에도 이전 장면의 소리가 잠시 이어지며, 하단에 타임라인이 함께 표시된다.
+049	ui	열기 및 오버레이	모달 대화상자 (Modal dialog)	modal,modal-dialog,dialog,popup,overlay,backdrop,lightbox,confirm	'열기' 버튼을 클릭하면 페이지 전체가 어두워지고 중앙에 창이 살짝 커지며 열리고, ×를 누르면 닫힌다.
+050	ui	열기 및 오버레이	드로어 (오프캔버스) (Drawer (Off-canvas))	drawer,off-canvas,offcanvas,side-menu,navigation-drawer,sheet,sidebar,slide-in	'메뉴'를 클릭하면 세로로 긴 패널이 왼쪽에서 밀려 나오고, 바깥쪽을 클릭하면 다시 들어간다.
+051	ui	열기 및 오버레이	바텀 시트 (Bottom sheet)	bottom-sheet,sheet,modal-sheet,mobile,slide-up,drag-to-dismiss,panel	'자세히 보기'를 탭하면 아래에서 패널이 올라오고, 상단 손잡이를 아래로 끌면 닫힌다.
+052	ui	열기 및 오버레이	아코디언 (Accordion)	accordion,collapsible,expand,collapse,disclosure,faq,details	세 항목 중 첫 번째 제목을 클릭하면 내용이 펼쳐지며 아래 항목을 밀어내고, 다시 클릭하면 접힌다.
+053	ui	열기 및 오버레이	드롭다운 (셀렉트) (Dropdown (select))	dropdown,dropdown-menu,select,picker,combobox,options,form	필드를 클릭하면 아래에 4개의 옵션이 펼쳐지고, 항목을 고르면 목록이 닫히며 선택 값이 입력된다.
+054	ui	열기 및 오버레이	툴팁 (Tooltip)	tooltip,hint,hover,help,info,title	물음표 아이콘 위에 커서를 올리면 위쪽에 어두운 말풍선 설명이 뜨고 커서가 벗어나면 사라진다.
+055	ui	열기 및 오버레이	팝오버 (Popover)	popover,popup,callout,bubble,flyout,overlay	'상세' 버튼을 클릭하면 오른쪽에 꼬리가 달린 흰색 작은 카드가 열리고, 안쪽 확인 버튼을 누르면 닫힌다.
+056	ui	열기 및 오버레이	토스트 알림 (Toast notification)	toast,snackbar,notification,alert,message,auto-dismiss	'저장'을 클릭하면 오른쪽 아래에 어두운 알림 바가 슬라이드인 되고, 하단 타이머 바가 다 줄어들면 사라진다.
+057	ui	선택 및 전환	탭 (Tabs)	tabs,tab-bar,tabbed,navigation,switch-view,underline	'개요, 요금, 리뷰' 탭을 차례로 클릭하면 파란 밑줄이 따라 이동하며 아래 콘텐츠가 전환된다.
+058	ui	선택 및 전환	캐러셀 (Carousel)	carousel,slider,slideshow,gallery,swipe,paging-dots	오른쪽 화살표를 클릭할 때마다 이미지 3장이 한 칸씩 왼쪽으로 이동하고 아래 인디케이터 점도 함께 옮겨진다.
+059	ui	선택 및 전환	토글 스위치 (Toggle switch)	toggle,switch,toggle-switch,on-off,boolean,settings	세 설정 줄 중 앞의 두 스위치가 차례로 켜졌다가 다시 꺼진다.
+060	ui	선택 및 전환	세그먼트 컨트롤 (Segmented control)	segmented-control,segmented-button,button-group,toggle-group,switcher,view-switch	일, 주, 월을 클릭할 때마다 파란 선택 배경이 미끄러지며 아래 막대 차트 높이가 바뀐다.
+061	ui	선택 및 전환	필터 칩 (Filter chips)	chips,filter-chips,tags,filter,facets,pills	'최신'과 '무료' 칩을 누르면 체크 표시와 파란 배경이 켜지고 조건에 맞지 않는 카드가 사라진다.
+062	ui	선택 및 전환	레인지 슬라이더 (Range slider)	range-slider,slider,dual-thumb,min-max,price-filter,range	가격 슬라이더의 왼쪽 손잡이를 오른쪽으로, 오른쪽 손잡이를 왼쪽으로 끌어 범위를 좁혔다가 복귀한다.
+063	ui	선택 및 전환	스테퍼 (+/−) (Stepper (+/−))	stepper,quantity,number-input,increment,decrement,plus-minus,spin-button	+ 버튼을 3번 누르면 숫자가 1에서 4로 올라가고 −를 3번 누르면 1로 돌아오며 매번 숫자가 살짝 튄다.
+064	ui	선택 및 전환	페이지네이션 (Pagination)	pagination,pager,page-numbers,paging,next-prev,navigation	페이지 번호 2와 3을 차례로 누르면 파란 원이 이동하며 위 목록이 바뀌고 마지막에 1로 돌아온다.
+065	ui	탐색 및 상태 피드백	햄버거 메뉴 (Hamburger menu)	hamburger-menu,hamburger,menu-icon,nav-toggle,mobile-menu,menu	헤더 오른쪽의 세 줄 아이콘을 누르면 ×로 변하면서 메뉴가 펼쳐지고, 다시 누르면 닫힌다.
+066	ui	탐색 및 상태 피드백	브레드크럼 (Breadcrumbs)	breadcrumbs,breadcrumb,trail,hierarchy,navigation,path	경로의 '강좌'를 클릭하면 상위 목록 페이지로 이동하고, 거기서 카드를 누르면 다시 상세 페이지로 돌아온다.
+067	ui	탐색 및 상태 피드백	메가 메뉴 (Mega menu)	mega-menu,megamenu,dropdown-navigation,navigation,header-menu,multi-column	헤더의 '제품'에 마우스를 올리면 3열 링크와 이미지가 담긴 넓은 패널이 펼쳐지고 벗어나면 닫힌다.
+068	ui	탐색 및 상태 피드백	스텝 인디케이터 (Step indicator)	step-indicator,stepper,steps,progress-steps,wizard,multi-step,checkout	'다음'을 누를 때마다 완료된 단계 원이 체크 아이콘으로 바뀌고 파란 연결선이 다음 단계로 이어진다.
+069	ui	탐색 및 상태 피드백	스켈레톤 스크린 (Skeleton screen)	skeleton,skeleton-screen,placeholder,shimmer,loading,ghost-content	새로고침을 누르면 목록이 같은 형태의 회색 블록으로 바뀌며 광택이 스쳐 지나가고, 로딩이 끝나면 실제 내용이 나타난다.
+070	ui	탐색 및 상태 피드백	스피너 (Spinner)	spinner,loading,loader,activity-indicator,progress-circle,busy	'전송'을 누르면 카드가 흐려지며 중앙에 파란 원호가 회전하고, 완료 시 체크 아이콘으로 바뀐 뒤 사라진다.
+071	ui	탐색 및 상태 피드백	배지 (Badge)	badge,notification-badge,counter,count,dot,unread	알림이 올 때마다 헤더 종 아이콘의 파란 배지 숫자가 1, 2, 3으로 올라가고 종을 누르면 사라진다.
+072	ui	탐색 및 상태 피드백	엠프티 스테이트 (Empty state)	empty-state,no-data,zero-state,blank-state,no-results,onboarding	목록의 두 항목을 모두 삭제하면 빈 상자 일러스트와 안내 문구, '추가' 버튼이 나타난다.
+073	lp	스크롤 효과	패럴랙스 스크롤 (Parallax scrolling)	parallax,parallax-scrolling,scroll,depth,layers,hero,background	페이지를 아래로 스크롤하면 헤드라인은 정상 속도로 올라가고 하늘, 먼 산, 가까운 산은 서로 다른 속도로 느리게 이동한다.
+074	lp	스크롤 효과	스크롤 페이드인 (Fade-in on scroll)	fade-in,scroll-reveal,reveal-on-scroll,intersection-observer,aos,entrance,scroll	스크롤을 내리면 제목, 카드, 본문이 뷰포트에 들어오는 시점에 맞춰 아래에서 올라오며 서서히 나타난다.
+075	lp	스크롤 효과	스티키 헤더 (Sticky header)	sticky,sticky-header,fixed-header,position-sticky,navigation,header,scroll	공지 띠는 스크롤되어 사라지지만 그 아래 내비게이션 바는 화면 상단에 고정되고 본문이 그 밑으로 흐른다.
+076	lp	스크롤 효과	피닝 (스크롤 고정) (Pinning)	pin,pinning,scrolltrigger,gsap,scroll-driven,steps,storytelling	네이비 색 섹션이 화면에 가득 차면 고정되고, 계속 스크롤하면 번호와 사진이 1→2→3으로 바뀐 뒤 고정이 풀린다.
+077	lp	스크롤 효과	가로 스크롤 (Horizontal scroll)	horizontal-scroll,sideways,scrolltrigger,pin,gallery,portfolio,scroll	세로 스크롤이 작업물 섹션에 닿으면 섹션이 잠시 멈추고 번호가 붙은 카드 4장이 왼쪽으로 흐른다.
+078	lp	스크롤 효과	스크롤 스냅 (Scroll snap)	scroll-snap,snap,full-page,sections,css,mandatory,scroll	사용자가 살짝만 스크롤해도 페이지가 남은 거리를 스스로 이동해 다음 섹션 상단을 화면 위에 정확히 맞춘다.
+079	lp	스크롤 효과	스크롤 프로그레스 바 (Scroll progress bar)	progress-bar,reading-progress,scroll-progress,indicator,scroll-driven,article	글을 내려 읽을수록 상단의 얇은 선이 왼쪽에서 오른쪽으로 늘어나고, 페이지 끝에 닿으면 가득 찬다.
+080	lp	스크롤 효과	형광펜 애니메이션 (Highlighter animation)	highlighter,marker,text-highlight,emphasis,scroll-reveal,copy,underline	카피가 뷰포트에 들어오면 핵심 단어의 아랫부분을 가로질러 노란 형광펜 선이 왼쪽에서 오른쪽으로 그려진다.
+081	lp	호버 및 클릭 인터랙션	호버 리프트 (Hover lift)	hover,lift,float,card,shadow,translatey,interaction	커서가 올라간 카드만 살짝 위로 떠오르며 그림자가 넓어지고, 커서가 떠나면 부드럽게 내려앉는다.
+082	lp	호버 및 클릭 인터랙션	호버 이미지 줌 (Image zoom on hover)	hover,zoom,image,scale,overflow-hidden,thumbnail,gallery	커서가 올라간 사진은 프레임 크기를 유지한 채 안쪽만 천천히 확대되고, 커서가 떠나면 원래 크기로 돌아온다.
+083	lp	호버 및 클릭 인터랙션	커서 팔로워 (Cursor follower)	cursor,custom-cursor,cursor-follower,mouse-follow,lerp,trail,interaction	커서가 화면을 움직이면 주황색 원이 한 박자 늦게 부드럽게 뒤따라오다가 멈추면 포인터에 맞춰 정지한다.
+084	lp	호버 및 클릭 인터랙션	마그네틱 버튼 (Magnetic button)	magnetic,magnetic-button,hover,cursor,elastic,cta,interaction	커서가 가까워지면 버튼이 포인터 쪽으로 따라 움직이고, 영역을 벗어나면 탄성 있게 흔들리며 제자리로 돌아온다.
+085	lp	호버 및 클릭 인터랙션	리플 이펙트 (Ripple effect)	ripple,ink-ripple,material,click,tap,feedback,button	버튼을 누를 때마다 클릭한 지점을 중심으로 흰색 물결이 버튼 안을 가득 채우며 퍼졌다가 서서히 사라진다.
+086	lp	호버 및 클릭 인터랙션	언더라인 애니메이션 (Underline animation)	underline,hover,link,navigation,menu,text-link,scalex	커서를 올린 링크 아래에 주황색 선이 왼쪽에서 자라나고, 커서를 떼면 오른쪽으로 수축하며 사라진다.
+087	lp	호버 및 클릭 인터랙션	비포/애프터 슬라이더 (Before/after slider)	before-after,image-comparison,slider,drag,compare,clip,photo	사진 가운데 선을 좌우로 끌면 왼쪽 흑백 '이전' 이미지와 오른쪽 컬러 '이후' 이미지의 노출 비율이 바뀐다.
+088	lp	호버 및 클릭 인터랙션	이탈 방지 팝업 (Exit-intent popup)	exit-intent,popup,mouseleave,coupon,conversion,retention,lp	커서가 브라우저 탭이나 닫기 버튼 쪽 상단으로 나가면 페이지가 어두워지며 '잠깐만요!' 팝업이 열리고 ×로 닫을 수 있다.
+089	lp	로딩, 전환 및 루프 애니메이션	프리로더 (Preloader)	preloader,loading-screen,loader,percentage,intro,splash,curtain	네이비 화면의 로고 아래 숫자가 0%에서 100%까지 올라간 뒤 화면이 위로 걷히며 메인 페이지가 페이드인 된다.
+090	lp	로딩, 전환 및 루프 애니메이션	지연 로딩 (레이지 로딩) (Lazy loading)	lazy-loading,lazy-load,images,placeholder,performance,spinner,gallery	첫 줄은 바로 표시되고, 아래 회색 박스들이 화면에 들어올 때마다 스피너가 돌다가 이미지가 서서히 나타난다.
+091	lp	로딩, 전환 및 루프 애니메이션	무한 스크롤 (Infinite scroll)	infinite-scroll,endless-scroll,load-more,feed,pagination,spinner,list	목록 끝까지 스크롤하면 하단에 로딩 스피너가 잠깐 나타났다가 새 항목 3개가 이어 붙어 계속 읽을 수 있다.
+092	lp	로딩, 전환 및 루프 애니메이션	페이지 트랜지션 (Page transition)	page-transition,transition,view-transitions,navigation,wipe,barba,spa	작업물 카드를 누르면 주황색 패널이 왼쪽에서 화면을 덮은 뒤 URL이 바뀌고 패널이 오른쪽으로 빠져나가며 상세 페이지가 열린다.
+093	lp	로딩, 전환 및 루프 애니메이션	스무스 스크롤 (Smooth scroll)	smooth-scroll,scroll-behavior,anchor-link,in-page-link,back-to-top,navigation	메뉴의 '요금'을 클릭하면 요금 섹션까지 부드럽게 내려가고, 오른쪽 아래 위 화살표를 누르면 맨 위로 부드럽게 올라간다.
+094	lp	로딩, 전환 및 루프 애니메이션	마키 (전광판 스크롤) (Marquee)	marquee,ticker,infinite-loop,scrolling-text,logo-strip,band,loop	네이비 띠 안에서 주황색 점으로 구분된 굵은 서비스 이름들이 빈틈없이 왼쪽으로 계속 흐른다.
+095	lp	로딩, 전환 및 루프 애니메이션	애니메이트 그라데이션 (Animated gradient)	gradient,animated-gradient,mesh-gradient,background,hero,ambient,loop	헤드라인 뒤에서 주황, 연주황, 파랑, 하늘색 빛 덩어리들이 원 궤도로 천천히 떠다니며 섞인다.
+096	lp	로딩, 전환 및 루프 애니메이션	플로팅 애니메이션 (Floating animation)	floating,float,bob,hover-animation,keyframes,translatey,decoration,loop	헤드라인 옆 스마트폰과 하트 배지, 평점 칩이 서로 다른 박자로 부드럽게 떠다니고 폰 아래 그림자 크기가 함께 변한다.
+097	photo	조명과 시간대	역광 (Backlighting)	backlighting,backlit,contre-jour,sun behind,haze,glow,halo	해가 인물 머리 뒤로 이동하면서 인물의 앞면은 어두워지고 가장자리에 가는 빛줄기가 생기며, 화면 전체에 옅은 따뜻한 안개가 드리워진다.
+098	photo	조명과 시간대	림 라이트 (Rim light)	rim light,rim lighting,edge light,backlight,kicker,outline,studio	주변이 어두워지고 뒤쪽 좌우 두 조명이 어두운 인물의 머리와 어깨 양쪽 가장자리만 가늘게 밝히며, 오른쪽 아래 배치도에 두 조명의 위치가 표시된다.
+099	photo	조명과 시간대	실루엣 (Silhouette)	silhouette,backlit,sunset,contre-jour,black shape,underexposed	노출을 밝은 노을 하늘에 맞추면 인물과 건물, 가로등, 나무가 디테일 없는 검은 형태로 바뀌고 하늘만 밝게 남는다.
+100	photo	조명과 시간대	스플릿 라이팅 (Split lighting)	split lighting,side light,portrait lighting,half face,dramatic,chiaroscuro	주광이 정면 쪽(20°)에서 정측면(90°)으로 이동하면서 그림자가 넓어지고, 얼굴 중앙을 경계로 명암이 정확히 반으로 나뉜다.
+101	photo	조명과 시간대	렘브란트 라이팅 (Rembrandt lighting)	rembrandt lighting,portrait lighting,triangle,45 degree light,chiaroscuro,painterly	측면 45°·상단 45°에서 빛이 들어와 얼굴 한쪽이 그림자에 잠기고, 어두운 쪽 뺨에만 작은 역삼각형 빛이 남는다.
+102	photo	조명과 시간대	버터플라이 라이팅 (Butterfly lighting)	butterfly lighting,paramount lighting,beauty lighting,portrait lighting,overhead light,glamour	얼굴 정면 높은 위치에서 빛이 내려와 얼굴 양쪽이 대칭으로 고르게 밝아지고, 코와 턱 아래에만 작은 대칭 그림자가 떨어진다.
+103	photo	조명과 시간대	골든아워 (Golden hour)	golden hour,magic hour,sunset light,warm light,long shadows,low sun	태양이 지평선 근처까지 내려오며 하늘과 땅이 주황빛으로 물들고, 인물 한쪽이 밝게 빛나며 가로등과 나무 그림자가 길게 늘어진다.
+104	photo	조명과 시간대	블루아워 (Blue hour)	blue hour,twilight,dusk,night city,cityscape,deep blue sky	태양이 완전히 지고 나면 하늘이 짙은 푸른빛으로 바뀌고 건물 창문과 가로등에 따뜻한 불이 켜지며, 인물은 어두운 푸른 실루엣이 된다.
+105	photo	렌즈와 카메라 효과	보케 (Bokeh)	bokeh,shallow depth of field,background blur,wide aperture,f/1.4,out of focus,lights	조리개를 열수록 초점이 맞은 인물은 선명하게 남고, 뒤쪽 건물은 흐려지며 가로등과 먼 불빛이 크고 부드러운 원형 빛망울로 퍼진다.
+106	photo	렌즈와 카메라 효과	틸트시프트 (Tilt-shift)	tilt-shift,miniature,miniature effect,fake miniature,selective focus,toy town,focus band	거리의 상단과 하단이 흐려지고 도로와 차량, 작은 행인들이 놓인 가운데 띠에만 초점이 남아 장난감 모형 도시처럼 보인다.
+107	photo	렌즈와 카메라 효과	장노출 (Long exposure)	long exposure,light trails,slow shutter,night photography,car trails,motion	거리가 밤으로 바뀌면서 달리는 차체는 희미하게 사라지고, 뒤로 붉은 후미등 궤적이 길게 이어지며 반대 차선에도 밝은 빛줄기가 흐른다.
+108	photo	렌즈와 카메라 효과	패닝 샷 (Panning shot)	panning,panning shot,motion blur,speed,sports photography,slow shutter	카메라가 달리는 자동차를 따라가며 차량은 화면 중앙에서 선명하게 유지되고, 뒤쪽 건물과 나무·가로등만 가로로 길게 흐려진다.
+109	photo	렌즈와 카메라 효과	렌즈 플레어 (Lens flare)	lens flare,flare,ghosting,sun flare,starburst,cinematic	태양이 건물 뒤에서 드러나면서 방사형 빛살이 뻗고, 태양에서 화면 중심을 지나는 직선 위로 원형·육각형 광반과 빛의 고리가 일렬로 나타난다.
+110	photo	렌즈와 카메라 효과	어안 렌즈 (Fisheye lens)	fisheye,fisheye lens,barrel distortion,ultra wide,8mm,distortion	거리 화면의 중앙이 볼록하게 확대되고 건물의 수직선과 도로의 가로선이 바깥쪽으로 둥글게 휘어지며, 네 모서리는 제자리에 고정된다.
+111	photo	렌즈와 카메라 효과	색수차 (Chromatic aberration)	chromatic aberration,color fringing,rgb split,lens aberration,fringe,glitch	거리 이미지를 빨강·초록·파랑 채널로 분리해 약간 다른 배율로 겹치면 인물과 건물, 가로등 경계에 붉은색과 청록색 색 번짐이 가장자리로 갈수록 크게 나타난다.
+112	photo	렌즈와 카메라 효과	비네팅 (Vignette)	vignette,vignetting,dark corners,edge darkening,lens falloff,focus	화면 네 모서리에서 안쪽으로 부드럽게 어두워지면서 중앙의 인물과 도로 주변만 밝게 남아 시선이 집중된다.
+113	photo	톤과 후보정 스타일	하이키 (High-key)	high-key,high key,bright,white background,airy,low contrast	풍경과 인물이 흰색에 가까운 밝은 톤으로 바뀌고 그림자가 아주 옅어지며, 오른쪽 아래 히스토그램 분포가 오른쪽 끝으로 몰린다.
+114	photo	톤과 후보정 스타일	로우키 (Low-key)	low-key,low key,dark,black background,moody,dramatic,chiaroscuro	화면 대부분이 어둠 속에 잠기고 태양도 사라지며, 측면 빛을 받은 흉상의 오른쪽 가장자리만 밝게 떠오르고 히스토그램이 왼쪽 끝으로 모인다.
+115	photo	톤과 후보정 스타일	흑백 (Black and white)	black and white,monochrome,b&w,grayscale,desaturated,classic	풍경에서 색이 빠지며 태양과 인물 가장자리 빛까지 모두 회색조로 바뀌고, 오직 밝기 차이만으로 형태가 읽힌다.
+116	photo	톤과 후보정 스타일	듀오톤 (Duotone)	duotone,two-tone,gradient map,color overlay,poster,graphic	풍경의 모든 색이 어두운 영역의 남색과 밝은 영역의 핑크 두 색 사이의 그라데이션으로 치환된다.
+117	photo	톤과 후보정 스타일	틸 앤 오렌지 (Teal and orange)	teal and orange,orange and teal,cinematic,color grading,blockbuster,film look	하늘과 언덕, 땅과 인물의 어두운 면은 청록색으로, 햇빛이 닿는 인물 가장자리와 태양은 주황색으로 이동해 강한 보색 대비를 이룬다.
+118	photo	톤과 후보정 스타일	필름 그레인 (Film grain)	film grain,grain,noise,analog,35mm film,texture,warm tone	풍경 전체에 고운 입자가 고르게 얹히고 색감이 약간 따뜻한 크림빛으로 부드럽게 바뀐다.
+119	photo	톤과 후보정 스타일	라이트 리크 (Light leak)	light leak,film leak,vintage,analog,lomo,warm glow	풍경 오른쪽 가장자리에서 바깥쪽은 붉고 안쪽은 옅은 노란빛인 빛샘 띠가 스며들어 천천히 흔들린다.
+120	photo	톤과 후보정 스타일	이중노출 (Double exposure)	double exposure,multiple exposure,blend,silhouette,surreal,composite	배경이 흰색으로 밝아지고 흉상 실루엣 안에만 축소된 언덕·집·나무·태양 풍경이 겹쳐 비친다.
+121	motion2	모션 테크닉	예비 동작 (Anticipation)	anticipation,wind-up,squash,character,jump,dash,animation-principle	네모 캐릭터가 진행 방향 반대로 살짝 물러나며 몸을 납작하게 눌러 힘을 모은 뒤 힘차게 앞으로 튀어나간다.
+122	motion2	모션 테크닉	팔로우 스루 (Follow-through)	follow-through,overlapping-action,secondary-motion,spring,drag,character,animation-principle	미끄러져 들어온 둥근 캐릭터가 급정거하면 머리 위 깃발과 꼬리만 관성으로 계속 흔들리다가 서서히 멈춘다.
+123	motion2	모션 테크닉	바운스 (Bounce)	bounce,drop,gravity,ball,physics,landing,easing	공이 위에서 떨어져 바닥에 닿을 때마다 찌그러지고 점점 낮게 튀어 오르다 정지한다.
+124	motion2	모션 테크닉	위글 (Wiggle)	wiggle,jitter,shake,random,noise,bell,notification	종 아이콘이 한 번의 충격이 아니라 불규칙하고 잘게 끊임없이 흔들리며 진동 파동이 양옆에서 깜빡인다.
+125	motion2	모션 테크닉	펄스 (Pulse)	pulse,heartbeat,throb,scale,loop,like,attention	하트가 심장 박동처럼 두 번씩 뛰듯 커졌다 돌아오고, 그에 맞춰 외곽 링이 바깥으로 퍼져 나간다.
+126	motion2	모션 테크닉	모션 패스 (Motion path)	motion-path,path,curve,trajectory,follow-path,orient-to-path,loop	점선 경로를 따라 종이비행기가 진행 방향으로 기수를 돌리며 날아가고, 중간에 한 바퀴 공중제비를 돈다.
+127	motion2	모션 테크닉	핑퐁 루프 (Ping-pong loop)	ping-pong,loop,boomerang,yoyo,reverse,back-and-forth,loader	네모가 끝지점까지 뛰어간 뒤 같은 경로를 역재생하듯 되돌아오며 끊김 없이 왕복을 반복한다.
+128	motion2	모션 테크닉	스톱모션 스타일 (Stop-motion style)	stop-motion,choppy,frame-rate,on-twos,jitter,handmade,claymation	별이 초당 약 8프레임의 뚝뚝 끊기는 움직임으로 뛰어 이동하며, 프레임마다 위치와 각도가 미세하게 어긋난다.
+129	motion2	텍스트 · 도형 연출	텍스트 스크램블 (Text scramble)	text-scramble,scramble,decode,shuffle,random,text,hacker	무작위 문자가 빠르게 뒤바뀌다가 왼쪽부터 차례대로 올바른 단어로 고정된다.
+130	motion2	텍스트 · 도형 연출	웨이브 텍스트 (Wave text)	wave-text,wave,text,letters,stagger,bounce,kinetic-type	'WAVE TEXT'의 각 글자가 한 글자씩 시차를 두고 파도처럼 차례대로 오르내린다.
+131	motion2	텍스트 · 도형 연출	패스 텍스트 (Text on a path)	text-on-path,path-text,curved-text,text,marquee,wave,scroll	문자열이 물결치는 곡선을 따라 각 글자의 기울기를 바꾸며 끊임없이 흘러간다.
+132	motion2	텍스트 · 도형 연출	가변 폰트 애니메이션 (Variable font animation)	variable-font,font-weight,typography,text,weight,kinetic-type	같은 단어의 글자 굵기가 얇은 글씨에서 아주 굵은 글씨로, 다시 얇게 부드럽게 변하며 아래 슬라이더가 현재 굵기를 표시한다.
+133	motion2	텍스트 · 도형 연출	텍스트 마스크 (Text mask)	text-mask,mask,clipping-mask,knockout,text,typography,title	굵은 글자 모양으로 뚫린 창 안쪽에만 움직이는 바다 풍경이 보이고, 마지막에 바깥쪽까지 전체 화면이 드러난다.
+134	motion2	텍스트 · 도형 연출	리피터 (Repeater)	repeater,duplicate,radial,array,clone,pattern,loader	도형 하나가 원형으로 여러 개 복제되어 늘어나고, 서로 시차를 두고 크기가 맥동하며 함께 회전한다.
+135	motion2	텍스트 · 도형 연출	만화경 효과 (Kaleidoscope)	kaleidoscope,symmetry,mirror,mandala,pattern,radial,psychedelic	만화경처럼 8등분 거울 대칭 무늬가 회전하면서 중심에서 바깥으로 끊임없이 퍼져 나간다.
+136	motion2	텍스트 · 도형 연출	라인 보일 (Line boil)	line-boil,boil,hand-drawn,wobble,jitter,sketch,frame-by-frame	그림 자체는 제자리에 멈춰 있지만 손그림 스타일의 윤곽선이 몇 프레임마다 미세하게 떨리며 생동감을 준다.
+137	motion2	전환 · 하이라이트	푸시 전환 (Push transition)	push,push-transition,slide,transition,scene-change,carousel	다음 화면이 옆에서 들어오면서 경계를 맞댄 채 이전 화면을 화면 밖으로 함께 밀어낸다.
+138	motion2	전환 · 하이라이트	블라인드 전환 (Blinds transition)	blinds,venetian-blinds,stripes,transition,wipe,scene-change	화면을 나눈 여러 가로 띠의 틈이 동시에 넓어지면서 아래에 있던 다음 화면이 완전히 열린다.
+139	motion2	전환 · 하이라이트	큐브 전환 (Cube transition)	cube,cube-transition,3d,rotate,transition,perspective	정육면체가 도는 것처럼 이전 면이 안쪽으로 접히며 어두워지고, 옆에 붙어 있던 다음 면이 정면으로 돌아 나온다.
+140	motion2	전환 · 하이라이트	페이지 넘김 (Page curl)	page-curl,page-turn,page-peel,paper,book,transition	오른쪽 아래 모서리부터 종이가 말려 뒤집히면서 그 아래에 있던 다음 페이지가 자연스럽게 드러난다.
+141	motion2	전환 · 하이라이트	픽셀화 전환 (Pixelate)	pixelate,mosaic,pixel,transition,retro,8-bit,scene-change	화면이 점점 굵은 픽셀 블록으로 변하다가 가장 거칠어진 지점에서 다음 화면으로 바뀌고 다시 선명해진다.
+142	motion2	전환 · 하이라이트	유리 깨짐 (Shatter)	shatter,glass-break,broken-glass,shards,crack,transition,impact	화면에 유리처럼 방사형 금이 간 뒤 수많은 조각으로 깨져 날아가며 뒤에 숨어 있던 다음 화면이 나타난다.
+143	motion2	전환 · 하이라이트	분해도 (Exploded view)	exploded-view,explode,layers,isometric,product,breakdown,explainer	스마트폰의 각 부품이 층별로 위아래로 벌어지며 내부 구조와 라벨을 보여 준 뒤 다시 하나로 조립된다.
+144	motion2	전환 · 하이라이트	화면 분할 (Split screen)	split-screen,multi-screen,panels,side-by-side,comparison,layout	전체 화면 하나로 시작해 2분할, 3분할로 나뉘며 각 칸 안에서 서로 다른 장면이 동시에 움직인다.
+145	lp2	스크롤 연출	스크롤 타임라인 (Timeline on scroll)	timeline,scroll,history,milestones,scroll-driven,progress-line	페이지를 아래로 스크롤하면 주황색 세로선이 내려오며 닿은 노드의 점이 채워지고 연도와 내용이 오른쪽에서 슬라이드되어 나타나며, 위로 올리면 역순으로 사라진다.
+146	lp2	스크롤 연출	스크롤 텍스트 리빌 (Scroll text reveal)	scroll,text-reveal,scroll-driven,typography,opacity,storytelling	연한 회색 헤드라인이 스크롤에 맞춰 왼쪽 위부터 한 글자씩 짙은 색으로 선명해지고, 위로 되돌리면 끝에서부터 다시 옅어진다.
+147	lp2	스크롤 연출	스태킹 카드 (Stacking cards)	stacking-cards,sticky,scroll,cards,position-sticky,steps	스크롤하면 다음 카드가 아래에서 올라와 이전 카드 위에 살짝 어긋나게 겹치고, 아래에 깔린 카드는 살짝 작아지며 어두워진다.
+148	lp2	스크롤 연출	스크롤 배경색 전환 (Background color change on scroll)	background-color,scroll,section,color-transition,scroll-driven,storytelling	스크롤해 새 섹션으로 넘어가면 페이지 전체 배경이 크림색→남색→하늘색으로 부드럽게 전환되고, 어두운 배경에서는 글자가 흰색으로 바뀐다.
+149	lp2	스크롤 연출	스크롤 숨김 헤더 (Hide-on-scroll header)	header,hide-on-scroll,headroom,navigation,sticky-header,scroll-direction	아래로 스크롤하면 상단 헤더가 위로 사라져 읽기 영역이 넓어지고, 살짝만 위로 올려도 즉시 다시 내려온다.
+150	lp2	스크롤 연출	스크롤스파이 (Scrollspy)	scrollspy,table-of-contents,toc,navigation,active-state,scroll	본문을 스크롤하면 왼쪽 고정 목차에서 현재 읽고 있는 섹션 항목에 강조 색이 들어오고, 다음 제목에 진입하면 표시가 자연스럽게 이동한다.
+151	lp2	스크롤 연출	맨 위로 버튼 (Back-to-top button)	back-to-top,scroll-to-top,button,navigation,floating-button,smooth-scroll	페이지를 아래로 내리면 오른쪽 아래에 둥근 화살표 버튼이 나타나고, 클릭하면 페이지가 부드럽게 맨 위로 되돌아간다.
+152	lp2	스크롤 연출	스크롤 확대 (Zoom on scroll)	zoom,scroll,image,scale,scroll-driven,hero,fullscreen	스크롤에 따라 중앙의 작은 사진이 화면 가득 확대되고 주변 글자가 사라진 뒤 사진 위에 흰색 헤드라인이 나타난다.
+153	lp2	마우스 · 입력 인터랙션	3D 틸트 (3D tilt on hover)	tilt,3d,hover,perspective,card,glare,parallax	커서가 카드 위를 움직이면 커서 위치에 맞춰 카드가 깊이감을 갖고 기울어지며 표면의 광택도 함께 이동하고, 커서가 벗어나면 평평하게 돌아온다.
+154	lp2	마우스 · 입력 인터랙션	스포트라이트 호버 (Spotlight hover)	spotlight,hover,glow,cursor,radial-gradient,dark-mode,card	어두운 카드 위를 커서가 지나가면 커서 주변만 둥글게 밝아지고 인접한 카드의 테두리에도 은은한 주황빛이 맺힌다.
+155	lp2	마우스 · 입력 인터랙션	호버 이미지 전환 (Image swap on hover)	image-swap,hover,crossfade,product-card,ecommerce,thumbnail	상품 카드에 커서를 올리면 티셔츠 앞면 사진이 뒷면 사진으로 부드럽게 교차 전환되고, 커서를 떼면 다시 앞면으로 돌아온다.
+156	lp2	마우스 · 입력 인터랙션	호버 텍스트 롤 (Text roll on hover)	text-roll,hover,menu,link,stagger,typography	메뉴 글자에 커서를 올리면 한 글자씩 위로 굴러 사라지면서 같은 단어가 주황색으로 아래에서 올라오고, 커서가 떠나면 거꾸로 되돌아간다.
+157	lp2	마우스 · 입력 인터랙션	호버 이미지 프리뷰 (Hover image reveal)	hover,image-reveal,list,cursor-follow,preview,portfolio	텍스트만으로 이루어진 리스트 항목에 커서를 올리면 해당 항목의 사진이 커서 옆에 부드럽게 나타나 커서를 따라 이동한다.
+158	lp2	마우스 · 입력 인터랙션	플로팅 라벨 (Floating label)	floating-label,form,input,label,focus,material-design	입력창을 클릭하면 안쪽 라벨이 작아지며 위쪽 테두리로 이동해 입력 공간을 비워 주고, 내용이 비어 있는 채 포커스가 해제되면 다시 안쪽으로 돌아온다.
+159	lp2	마우스 · 입력 인터랙션	인라인 유효성 검사 (Inline validation)	validation,form,inline-validation,error-message,input,feedback	이메일을 입력하는 도중에는 입력창이 빨간색으로 변해 오류 문구가 뜨고, 올바른 형식을 완성하는 순간 초록색 체크와 OK 표시로 바뀐다.
+160	lp2	마우스 · 입력 인터랙션	로딩 버튼 (Loading button)	loading-button,button,spinner,submit,success-state,microinteraction	전송 버튼을 누르면 버튼이 원형으로 줄어들어 안에서 스피너가 회전하고, 완료되면 초록색으로 넓어지며 체크와 '완료' 문구가 나타난다.
+161	lp2	하이라이트 연출	뷰 트랜지션 (View transition (shared element))	view-transition,shared-element,page-transition,morph,gallery,navigation	목록의 사진을 클릭하면 그 사진이 그대로 커지며 상세 페이지 상단 이미지로 이어지고 주변이 상세 내용으로 바뀌며, 뒤로 가면 원래 자리로 축소된다.
+162	lp2	하이라이트 연출	라이트박스 (Lightbox)	lightbox,modal,gallery,image,overlay,zoom	갤러리 썸네일을 클릭하면 배경이 어두워지고 해당 사진이 화면 중앙에 크게 확대되며, 닫기(×)를 누르면 원래 썸네일 위치로 축소된다.
+163	lp2	하이라이트 연출	이미지 핫스팟 (Hotspots)	hotspots,image,tooltip,pulse,product,interactive-image	제품 이미지 위에서 흰색 점이 맥동하고, 점을 클릭하면 해당 부위 설명이 말풍선으로 열리며 다른 점을 누르면 말풍선이 전환된다.
+164	lp2	하이라이트 연출	카운트다운 타이머 (Countdown timer)	countdown,timer,deadline,campaign,flip,urgency	이벤트 종료까지 남은 시·분·초가 1초마다 줄어들며, 값이 바뀌는 자릿수만 위로 빠지고 새 숫자가 아래에서 올라온다.
+165	lp2	하이라이트 연출	셰이프 디바이더 (Animated shape divider)	shape-divider,wave,section-divider,svg,ambient,loop	파란 섹션과 흰 섹션 경계에 놓인 두 겹의 물결 모양이 서로 엇갈린 리듬으로 부드럽게 출렁이며 이어진다.
+166	lp2	하이라이트 연출	좋아요 버튼 애니메이션 (Like button animation)	like-button,heart,microinteraction,burst,favorite,counter	하트를 클릭하면 빨간색으로 채워지며 탄성 있게 튀어 오르고 주변에 작은 입자가 흩어지며 옆 숫자가 1 증가하며, 다시 누르면 취소된다.
+167	lp2	하이라이트 연출	스크롤 유도 표시 (Scroll-down cue)	scroll-cue,scroll-indicator,scroll-down,hero,arrow,loop	히어로 하단에서 'SCROLL' 문구와 마우스 윤곽 안의 점, 양옆의 아래쪽 화살표가 아래로 흐르는 동작을 끊임없이 반복한다.
+168	lp2	하이라이트 연출	배경 영상 (Background video)	background-video,hero,video,autoplay,loop,first-view	히어로 배경에서 구름과 파도가 끊임없이 흐르고, 그 위에 헤드라인과 버튼이 정지한 채 선명하게 얹혀 있다.
+169	camera2	카메라 무빙	페데스탈 (Pedestal)	pedestal,boom,vertical move,rise,elevate,camera move,no tilt	카메라가 방향을 바꾸지 않고 수직으로 올라가며, 지평선은 화면 중앙에 고정된 채 인물과 건물이 아래로 흘러내린다.
+170	camera2	카메라 무빙	배럴 롤 (Barrel roll)	barrel roll,roll,360,rotate,spin,aerial,camera move	카메라가 렌즈 축을 중심으로 360° 한 바퀴 돌며 지평선과 화면 전체가 회전했다가 다시 수평으로 돌아온다.
+171	camera2	카메라 무빙	하이퍼랩스 (Hyperlapse)	hyperlapse,time-lapse,moving timelapse,fast forward,travel,city,camera move	카메라가 거리를 따라 앞으로 이동하는 동시에 태양과 구름, 행인들이 빨리 감기처럼 빠르게 지나간다.
+172	camera2	카메라 무빙	롱테이크 (Long take)	long take,oner,one shot,continuous,no cut,sequence shot,camera move	걷는 인물을 컷 전환 없이 하나의 쇼트로 끝까지 따라가며, 하단 타임라인 바도 끊어지지 않은 한 줄로 유지된다.
+173	camera2	카메라 무빙	스테디캠 (Steadicam)	steadicam,gimbal,stabilizer,smooth,glide,floating,camera move	잔떨림 없이 느리고 완만한 유영감만으로 앞으로 나아가며 걷는 인물을 따라가 핸드헬드와의 차이를 보여 준다.
+174	camera2	카메라 무빙	팔로우 샷 (Follow shot)	follow shot,follow,behind,third person,trail,walk,camera move	구불구불 걷는 인물의 몇 미터 뒤에서 같은 경로를 따라가며, 인물의 뒷모습이 계속 화면 중앙 부근에 머문다.
+175	camera2	카메라 무빙	고정 샷 (Locked-off shot)	locked-off,locked off,static shot,fixed camera,tripod,static,still camera	삼각대에 고정된 카메라 앞으로 인물이 가로지르고 뒤쪽으로 차가 지나가며, 카메라 구도는 1픽셀도 움직이지 않는다.
+176	camera2	카메라 무빙	플라이 스루 (Fly-through)	fly-through,flythrough,through the window,pass through,drone,interior,camera move	창문이 뚫린 벽을 향해 직진한 뒤 창문을 그대로 통과해 너머의 공간으로 매끄럽게 진입한다.
+177	camera2	앵글과 프레이밍	로우 앵글 (Low angle)	low angle,worm's eye,look up,from below,power,heroic,angle	카메라를 지면 가까이 낮추고 위를 올려다보면 인물이 커 보이고 건물이 하늘로 높게 솟아 보인다.
+178	camera2	앵글과 프레이밍	하이 앵글 (High angle)	high angle,look down,from above,overhead,vulnerable,angle	카메라를 높게 올려 아래를 내려다보면 인물이 작아지고 지면이 화면 대부분을 차지한다.
+179	camera2	앵글과 프레이밍	POV 샷 (POV shot)	pov,point of view,first person,subjective,eyes,hands,angle	등장인물의 눈높이에서 걷는 흔들림과 화면 하단의 양손으로 1인칭 시점을 드러내며 앞의 인물이 이쪽을 향해 손을 흔든다.
+180	camera2	앵글과 프레이밍	오버 더 숄더 (Over-the-shoulder)	over-the-shoulder,ots,dialogue,conversation,shoulder,two shot,angle	앞사람의 뒤통수와 어깨를 화면 가장자리에 걸고 그 너머의 상대방을 담으며, 전경은 흐리고 상대방에 초점을 맞춘다.
+181	camera2	앵글과 프레이밍	버즈아이 뷰 (Bird's-eye view)	bird's-eye,birds eye,top-down,overhead,straight down,aerial,angle	바로 위에서 수직 아래를 내려다보며 도로와 사람, 차량, 나무가 모두 평면 형태로 보이고 카메라가 높아질수록 시야가 넓어진다.
+182	camera2	앵글과 프레이밍	딥 포커스 (Deep focus)	deep focus,depth of field,everything sharp,f/16,small aperture,pan focus,focus	가까운 꽃부터 뒤쪽 인물과 건물까지 화면 속 모든 깊이의 요소에 동시에 초점이 맞으며 선명해진다.
+183	camera2	앵글과 프레이밍	설정 샷 (Establishing shot)	establishing shot,wide shot,location,opening,scene setting,aerial,framing	높은 위치에서 광각으로 도시 전체를 넓게 비추며 천천히 다가가고, 왼쪽 아래에 장소 자막이 나타난다.
+184	camera2	앵글과 프레이밍	익스트림 클로즈업 (Extreme close-up)	extreme close-up,ecu,close-up,eye,detail,macro,framing	얼굴 클로즈업에서 시작해 초점거리를 크게 당겨 눈만이 화면 전체를 가득 채울 때까지 밀착한다.
+185	camera2	전환과 편집	인서트 샷 (Insert shot)	insert shot,insert,detail,close-up,cut in,prop,edit	인물 장면 도중에 같은 장면 속 손목시계 클로즈업을 1.3초간 짧게 끼워 넣었다가 원래 쇼트로 바로 돌아온다.
+186	camera2	전환과 편집	모프 컷 (Morph cut)	morph cut,morph,seamless,interview,talking head,edit,transition	같은 인물의 두 테이크 사이에서 위치와 자세를 부드럽게 보간해 연결해 점프 컷처럼 튀지 않는다.
+187	camera2	전환과 편집	페이드 투 블랙 (Fade to black)	fade to black,fade out,fade in,black,ending,transition	현재 화면이 서서히 완전한 검은색으로 잠겨 끝나고, 짧은 암전 뒤 다음 장면이 검정에서 서서히 밝아진다.
+188	camera2	전환과 편집	아이리스 아웃 (Iris out)	iris out,iris in,iris wipe,circle,old film,cartoon,transition	인물을 중심으로 둥근 창이 점점 좁아져 검은 화면이 되고, 다음 장면에서는 새 중심에서 둥근 창이 다시 열리며 나타난다.
+189	camera2	전환과 편집	컷어웨이 (Cutaway)	cutaway,reaction shot,b-roll,cut away,audience,edit	말하는 인물 장면에서 이야기를 듣는 객석 반응으로 잠시 전환했다가 다시 발표자로 돌아오며, 다른 대상을 삽입한다.
+190	camera2	전환과 편집	교차 편집 (Cross-cutting)	cross-cutting,parallel editing,intercut,parallel action,chase,edit	동시에 진행되는 두 장면(달리는 인물과 추격하는 차)을 갈수록 짧은 간격으로 번갈아 보여 주며 긴장감을 끌어올린다.
+191	camera2	전환과 편집	불릿 타임 (Bullet time)	bullet time,time slice,frozen moment,orbit,slow motion,matrix,effect	점프 최고점에서 시간이 거의 멈춘 듯 극저속으로 느려지고, 그 사이 카메라가 인물 주위를 원형으로 돌아 입체적으로 담아낸다.
+192	camera2	전환과 편집	몽타주 (Montage)	montage,sequence,training montage,time passing,quick cuts,edit	서로 다른 구도의 짧은 컷 7개를 빠르게 이어 붙여 30일간의 훈련 과정을 압축하고, 오른쪽 위 날짜가 단계별로 넘어간다.
+193	artstyle	회화·판화	수채화 (Watercolor)	watercolor,painting,soft,bleed,hand-painted,paper	투명하고 옅은 색으로 바탕을 깔아 가장자리가 자연스럽게 번지고 고이며 종이의 흰 여백이 남는다.
+194	artstyle	회화·판화	임파스토 유화 (Impasto oil painting)	impasto,oil painting,thick paint,brush strokes,palette knife,painting	풍부하고 짙은 색의 유화 물감을 두껍게 쌓아 붓터치와 나이프 자국이 입체적으로 도드라진다.
+195	artstyle	회화·판화	수묵화 (Ink wash painting (sumi-e))	ink wash,sumi-e,monochrome,japanese,brush,black ink	검은 먹 하나만으로 명암을 표현하며 종이 위에 짙고 옅은 번짐과 넉넉한 여백을 남긴다.
+196	artstyle	회화·판화	우키요에 목판화 (Ukiyo-e woodblock print)	ukiyo-e,woodblock,japanese print,flat color,edo,printmaking	집과 나무를 기와집과 소나무로 바꾸고 태양은 붉은 원으로, 하늘은 위쪽의 짙은 남색에서 아래로 번져 내려오게 표현한다.
+197	artstyle	회화·판화	점묘화 (Pointillism)	pointillism,dots,stipple,painting,texture,colorful	뚜렷이 보이는 독립된 색점들로 화면 전체를 채우고, 색을 섞지 않고 나란히 배치해 형태를 만든다.
+198	artstyle	회화·판화	색연필화 (Colored pencil drawing)	colored pencil,pencil drawing,hand-drawn,paper texture,sketch,crayon	세밀한 색연필 선을 여러 겹 겹쳐 명암을 만들고 사이사이로 흰 종이 질감이 자연스럽게 비친다.
+199	artstyle	회화·판화	리노컷 판화 (Linocut print)	linocut,block print,black and white,printmaking,carved,woodcut	회색이나 번짐 없이 굵은 흑백 선과 면으로만 구성해 조각칼로 파낸 듯한 거친 윤곽을 살린다.
+200	artstyle	회화·판화	스테인드글라스 (Stained glass)	stained glass,glass,lead lines,mosaic,window,glowing	굵은 검은 납선으로 영역을 나누고 각 칸을 색유리로 채워 뒤에서 빛이 은은하게 투과되도록 표현한다.
+201	artstyle	그래픽 스타일	팝아트 (Pop art)	pop art,halftone,comic,primary colors,bold outline,silkscreen	선명한 원색을 평면적으로 채우고 굵은 검은 윤곽선을 두르며 군데군데 하프톤 망점을 더한다.
+202	artstyle	그래픽 스타일	네온사인 (Neon sign)	neon,neon sign,glow,night,tube light,sign	어두운 벽돌 벽을 배경으로 네온관 선만으로 형태를 그리고 관 주변에 은은한 빛 번짐을 더한다.
+203	artstyle	그래픽 스타일	아르데코 (Art Deco)	art deco,1920s,gold,geometric,symmetry,poster	검은 바탕에 금색 직선으로 태양에서 뻗어 나가는 광선을 그리고 좌우 대칭에 가까운 기하학 장식을 배치한다.
+204	artstyle	그래픽 스타일	아르누보 (Art Nouveau)	art nouveau,1900s,floral,ornament,curves,poster	유려하고 굵은 곡선으로 윤곽을 그리고 잎사귀와 덩굴, 꽃과 햇살을 테두리 장식으로 엮어 낸다.
+205	artstyle	그래픽 스타일	리소그래프 (Risograph print)	risograph,riso,print,misregistration,grain,zine	노란색과 청록색 두 가지 잉크만 사용해 판이 미세하게 어긋나 겹치도록 찍고 잉크 입자와 종이 결을 살린다.
+206	artstyle	그래픽 스타일	레이어드 페이퍼 아트 (Layered paper art)	paper cut,layered paper,papercut,shadow box,depth,craft	형태를 여러 장의 색종이 층으로 나누어 앞뒤로 겹쳐 쌓고 층과 층 사이에 떨어지는 그림자로 깊이감을 낸다.
+207	artstyle	그래픽 스타일	플랫 일러스트 (Flat illustration)	flat,flat design,vector,minimal,illustration,no outline	윤곽선과 그림자를 모두 생략하고 깔끔한 단색 면만으로 사물과 배경의 층위를 구분한다.
+208	artstyle	그래픽 스타일	라인 아트 (Line art)	line art,pen drawing,ink,outline,monoline,drawing	크림색 종이 위에 진한 남색 펜 하나로 기와와 나뭇잎, 풀잎까지 세밀하게 선으로만 그려 낸다.
+209	artstyle	디지털·입체·소재	픽셀 아트 (Pixel art)	pixel art,dot art,8-bit,retro game,sprite,low resolution	원근감 없는 정면 구도를 저해상도 사각 픽셀로 구성해 픽셀 하나하나와 계단형 윤곽이 또렷이 보인다.
+210	artstyle	디지털·입체·소재	복셀 아트 (Voxel art)	voxel,voxel art,cubes,blocks,3d,diorama	모든 풍경을 작은 정육면체 블록으로 쌓아 올리고 윗면은 밝게, 옆면은 어둡게 비춰 입체 디오라마로 표현한다.
+211	artstyle	디지털·입체·소재	로우 폴리 (Low poly)	low poly,polygon,faceted,triangles,3d,geometric	곡면을 삼각형 면들로 단순화해 빈틈없이 잇고 각 면마다 서로 다른 명암을 입혀 각진 입체감을 만든다.
+212	artstyle	디지털·입체·소재	페이퍼크래프트 (Papercraft)	papercraft,paper model,folded paper,origami,craft,3d	집은 종이 상자로, 나무와 태양은 다면체로 접어 만들고 종이 접힌 선, 풀칠 날개, 절단면이 사진처럼 드러난다.
+213	artstyle	디지털·입체·소재	클레이 애니메이션 스타일 (Clay animation style)	claymation,clay,plasticine,stop motion,handmade,3d	모든 사물을 점토로 빚은 3D 모형으로 만들고 모서리를 둥글게 다듬어 표면에 손지문과 점토 질감을 남긴다.
+214	artstyle	디지털·입체·소재	자수 (Embroidery)	embroidery,stitch,thread,fabric,textile,handmade	직물 위에 색실로 윤곽과 면을 채워 넣고 형태에 따라 바늘땀 방향을 달리해 천의 직조 결까지 드러낸다.
+215	artstyle	디지털·입체·소재	신스웨이브 (Synthwave)	synthwave,retrowave,80s,neon grid,outrun,retro	보라와 청록빛 네온 격자 바닥 위에 가로 줄무늬 석양을 띄우고 집과 나무를 빛나는 네온 윤곽선으로 그린다.
+216	artstyle	디지털·입체·소재	블루프린트 (Blueprint)	blueprint,technical drawing,schematic,plan,engineering,white lines	파란 설계도 바탕 위에 가는 흰 선으로 구조를 정교하게 그리고 치수선과 보조선을 덧붙인다.
+217	diagram	생각을 정리하는 도표	벤 다이어그램 (Venn diagram)	venn,venn diagram,overlap,intersection,compare,common ground,circles	두 원이 양옆에서 들어와 가운데서 겹치고 공통 영역만 진한 파란색으로 강조된다.
+218	diagram	생각을 정리하는 도표	2×2 매트릭스 (4사분면) (2x2 matrix)	2x2 matrix,quadrant,four quadrants,prioritization,positioning,axes,strategy	중심에서 가로세로 두 축이 뻗어 나가 네 영역이 나타나고 점들이 찍히며 오른쪽 위 영역과 점만 파란색으로 강조된다.
+219	diagram	생각을 정리하는 도표	로직 트리 (Logic tree (issue tree))	logic tree,issue tree,tree diagram,breakdown,mece,problem solving,branches	왼쪽 핵심 질문 상자에서 오른쪽으로 1 → 2 → 4 단계로 꺾은선 가지를 뻗어 펼쳐진다.
+220	diagram	생각을 정리하는 도표	피라미드 차트 (Pyramid diagram)	pyramid,pyramid diagram,hierarchy,layers,levels,triangle,stack	네 개 층으로 나뉜 삼각형이 아래층부터 차례로 내려앉아 쌓이며 맨 위 층만 진한 파란색으로 강조된다.
+221	diagram	생각을 정리하는 도표	마인드맵 (Mind map)	mind map,brainstorm,ideas,radial,branches,central topic,mindmap	가운데 주제에서 좌우로 6개의 곡선 주가지가 뻗어 나가고 그 끝에 잔가지와 키워드 노드가 이어진다.
+222	diagram	생각을 정리하는 도표	플로우차트 (순서도) (Flowchart)	flowchart,flow chart,process,decision,diamond,steps,procedure,yes no	시작·단계·마름모 판단·단계·종료가 한 줄로 나타나고 판단에서 첫 단계로 되돌아가는 화살표를 따라 점이 한 번 순환한 뒤 종료로 이동한다.
+223	diagram	생각을 정리하는 도표	사이클 다이어그램 (Cycle diagram)	cycle,cycle diagram,loop,pdca,circular process,ring,iteration	원형 궤도 위에 1~4번 원이 배치되고 화살표가 차례로 이어져 고리를 닫은 뒤 파란 하이라이트가 한 바퀴 돈다.
+224	diagram	생각을 정리하는 도표	피쉬본 다이어그램 (특성요인도) (Fishbone diagram)	fishbone,fishbone diagram,ishikawa,cause and effect,root cause,causes,quality	오른쪽 결과 상자를 향하는 중심 뼈대 위아래로 사선 뼈가 붙고 각 사선마다 세부 원인을 나타내는 작은 가시가 뻗는다.
+225	diagram	수치를 보여주는 차트	산점도 (Scatter plot)	scatter plot,scatter chart,correlation,dots,trend line,xy chart,data	가로세로 좌표축 위에 파란 점들이 왼쪽에서 오른쪽으로 우상향하며 찍히고 마지막에 점선 추세선이 그어진다.
+226	diagram	수치를 보여주는 차트	버블 차트 (Bubble chart)	bubble chart,bubble,three variables,circle size,portfolio,xy chart,data	좌표축 위에 크기가 서로 다른 반투명 원 5개가 차례로 커지며 나타나고 가장 큰 원만 진한 파란색으로 강조된다.
+227	diagram	수치를 보여주는 차트	히트맵 (Heatmap)	heatmap,heat map,matrix,color scale,table,density,calendar heatmap	12열 5행 표의 칸들이 왼쪽 위에서 오른쪽 아래로 물결치듯 파란색 농도로 채워졌다가 다시 회색으로 돌아간다.
+228	diagram	수치를 보여주는 차트	레이더 차트 (Radar chart)	radar chart,spider chart,web chart,polygon,compare,skills,balance	6축 거미줄 격자 위로 회색 비교 다각형이 먼저 퍼지고, 이어서 파란 다각형이 살짝 튀어 오른 뒤 안착한다.
+229	diagram	수치를 보여주는 차트	게이지 차트 (Gauge chart)	gauge,gauge chart,speedometer,dial,kpi,progress,needle	반원 계기판의 바늘이 목표치를 살짝 넘어 흔들리다 72%에 멈추고, 파란 띠와 숫자도 바늘을 따라 움직인다.
+230	diagram	수치를 보여주는 차트	콤보 차트 (막대+꺾은선) (Combo chart (bar + line))	combo chart,combination chart,bar and line,dual axis,secondary axis,chart,data	왼쪽 축을 따라 6개 막대가 올라온 뒤, 오른쪽 파란 축을 기준으로 꺾은선이 왼쪽에서 오른쪽으로 이어진다.
+231	diagram	수치를 보여주는 차트	픽토그램 차트 (Pictogram chart (icon array))	pictogram,pictograph,icon array,isotype,people icons,percentage,infographic	회색 사람 아이콘 10개가 한 줄로 나타난 뒤 앞의 3개가 차례로 파랗게 물들며 30% 숫자가 올라간다.
+232	diagram	수치를 보여주는 차트	100% 누적 막대 차트 (100% stacked bar chart)	100% stacked bar,stacked bar chart,percentage bar,breakdown,composition,share,proportion	길이 같은 막대 4개가 왼쪽에서 오른쪽으로 채워지고 인접한 막대의 구간 경계가 점선으로 이어지며 첫 구간 비율이 표시된다.
+233	diagram	흐름과 전체를 보여주는 도표	간트 차트 (Gantt chart)	gantt,gantt chart,schedule,project plan,timeline bars,tasks,roadmap	위쪽 날짜 눈금(1~8)과 왼쪽 작업 목록(A~E)에 맞춰 각 작업 막대가 시작 시점부터 오른쪽으로 뻗어 나온다.
+234	diagram	흐름과 전체를 보여주는 도표	타임라인 (Timeline)	timeline,history,chronology,milestones,events,roadmap,time line	가로선 하나가 왼쪽에서 오른쪽으로 그려지며 지점을 지날 때마다 점과 월 라벨이 위아래로 번갈아 나타나고 마지막 지점이 파랗게 강조된다.
+235	diagram	흐름과 전체를 보여주는 도표	퍼널 차트 (Funnel chart)	funnel,funnel chart,conversion,sales funnel,drop-off,stages,marketing	가운데 정렬된 막대 4개가 위에서부터 차례로 짧아지며 펼쳐지고 막대 사이가 연한 회색 사다리꼴로 이어진다.
+236	diagram	흐름과 전체를 보여주는 도표	고객 여정 지도 (Customer journey map)	customer journey map,journey map,user journey,customer experience,touchpoints,emotions,ux	5개 단계 헤더와 행동 카드가 나란히 놓이고, 그 아래로 감정 곡선이 오르내리며 각 지점에 웃는 표정이나 찡그린 표정이 표시된다.
+237	diagram	흐름과 전체를 보여주는 도표	트리맵 (Treemap)	treemap,tree map,part to whole,breakdown,rectangles,hierarchy,share	점선 외곽 틀 안으로 크기가 다른 사각형 7개가 큰 순서대로 채워져 전체 비중을 보여 준다.
+238	diagram	흐름과 전체를 보여주는 도표	스윔레인 다이어그램 (Swimlane diagram)	swimlane,swimlane diagram,cross-functional flowchart,lanes,process,responsibilities,workflow	왼쪽에 고객·영업·제작 3개 레인이 구분되고 각 담당 레인에 단계 박스가 차례로 나타나며 레인을 넘나드는 꺾은선 화살표로 이어진다.
+239	diagram	흐름과 전체를 보여주는 도표	쉐브론 프로세스 (Chevron process)	chevron,chevron process,process arrows,steps,phases,smartart,roadmap	화살표 모양의 1~5단계 블록이 왼쪽에서 차례로 미끄러져 들어오며 오른쪽으로 갈수록 파란색이 짙어지고 아래에 요약 설명이 붙는다.
+240	diagram	흐름과 전체를 보여주는 도표	동심원 다이어그램 (Concentric circle diagram)	concentric circles,tam sam som,market size,nested circles,onion diagram,target market,layers	같은 중심에서 바깥원, 중간원, 안쪽원이 차례로 커지며 포개지고 각 층에 TAM, SAM, SOM 라벨이 나타난다.
+241	lp3	스크롤·드래그 효과	스크롤리텔링 (Scrollytelling)	scrollytelling,scroll,sticky,storytelling,scroll-driven,pinned-graphic	왼쪽 텍스트 열을 스크롤하면 오른쪽에 고정된 하늘 그림이 읽는 단계에 맞춰 아침, 낮, 밤으로 자연스럽게 바뀐다.
+242	lp3	스크롤·드래그 효과	스크롤 이미지 시퀀스 (Image sequence on scroll)	image-sequence,scroll,frames,product,360,scrub,canvas	스크롤을 내리면 레몬 소다 캔이 돌고 반대로 올리면 거꾸로 돈다. 36개 프레임을 스크롤에 맞춰 전환하며 현재 프레임 번호와 진행 막대가 표시된다.
+243	lp3	스크롤·드래그 효과	벨로시티 스큐 (Velocity skew)	velocity,skew,scroll,gallery,gsap,speed	3열 이미지 그리드가 위로 스크롤될수록 속도에 비례해 이미지가 기울어지고, 멈추면 원래대로 수직을 되찾는다.
+244	lp3	스크롤·드래그 효과	멀티 스크롤 (분할 역방향 스크롤) (Multi-scroll (split scrolling))	multiscroll,split-scrolling,opposite,columns,scroll,fullpage	화면을 좌우로 나누어 스크롤할 때 왼쪽 제목 열은 위로, 오른쪽 이미지 열은 아래로 이동하며 세 쌍의 조합을 차례로 맞춘다.
+245	lp3	스크롤·드래그 효과	축소형 헤더 (Shrinking header)	header,shrink,navbar,scroll,sticky,pill,floating-nav	아래로 스크롤하면 전체 너비의 흰색 헤더가 상단에 떠 있는 둥근 검은색 슬림 바로 줄어들고 장바구니 버튼은 아이콘만 남긴다. 다시 위로 올리면 복원된다.
+246	lp3	스크롤·드래그 효과	리빌 푸터 (Reveal footer)	footer,reveal,sticky-footer,curtain,scroll,parallax	페이지 끝에서 흰색 본문이 그림자를 드리우며 위로 올라가고, 그 아래 고정돼 있던 파란 푸터가 드러나며 내부 콘텐츠도 살짝 위로 올라온다.
+247	lp3	스크롤·드래그 효과	커버 플로우 (Cover Flow)	cover-flow,carousel,3d,gallery,album,reflection,coverflow	정사각 커버 중 중앙 한 장만 정면을 향하고 양옆은 비스듬히 겹쳐 있다. 단계를 넘길 때마다 다음 커버가 정면으로 회전하며 제목이 바뀌고 바닥에 반사가 비친다.
+248	lp3	스크롤·드래그 효과	무한 캔버스 (Infinite canvas)	infinite-canvas,drag,pan,grid,portfolio,explore	프로젝트 카드들이 격자 벽처럼 놓여 있고 드래그하면 전체가 상하좌우로 이동한다. 아무리 끌어도 끝이 없이 같은 배치가 자연스럽게 순환한다.
+249	lp3	포인터 인터랙션	독 확대 효과 (Dock magnification)	dock,magnification,macos,hover,menu,icons	커서가 하단 7개 아이콘 위를 지나가면 가까운 아이콘일수록 크게 솟아오르고 받침대도 함께 넓어지며 가장 큰 아이콘 위에 이름이 뜬다.
+250	lp3	포인터 인터랙션	홀로그램 카드 (Holographic card)	holographic,holo,foil,card,tilt,rainbow,hover	커서가 맴도는 방향에 맞춰 카드가 기울어지고 표면의 호일 광택, 사선 무늬, 흰색 반사광이 각도에 따라 흐르며 색감을 바꾼다.
+251	lp3	포인터 인터랙션	이미지 트레일 (Image trail)	image-trail,cursor,mouse-trail,portfolio,hover,gallery	큰 제목 위로 커서를 움직이면 지나간 경로를 따라 작업 사진들이 연달아 나타나고 오래된 사진부터 작아지며 사라진다.
+252	lp3	포인터 인터랙션	유체 시뮬레이션 (Fluid simulation)	fluid,simulation,webgl,cursor,smoke,ink,interactive-background	연한 배경 위에서 커서를 움직이면 궤적을 따라 여러 톤의 푸른 연기가 피어올라 소용돌이치며 퍼진 뒤 서서히 사라진다.
+253	lp3	포인터 인터랙션	스크래치 카드 (Scratch to reveal)	scratch-card,reveal,coupon,canvas,drag,gamification	동전이 카드 코팅 위를 지그재그로 문지르면 긁힌 자국 사이로 당첨 문구가 드러나고, 다 긁히면 남은 코팅이 사라지며 문구가 가볍게 튀어 오른다.
+254	lp3	포인터 인터랙션	스와이프 카드 (Swipe cards)	swipe,cards,tinder,drag,stack,mobile,gesture	쌓인 레시피 카드 중 맨 위 카드를 오른쪽으로 끌면 LIKE 도장과 함께 기울어 날아가고 아래 카드가 앞으로 올라오며, 다음 카드는 왼쪽으로 넘겨 NOPE가 표시된다.
+255	lp3	포인터 인터랙션	스플릿 플랩 디스플레이 (Split-flap display)	split-flap,solari,flip,departure-board,text,retro	검은 보드 위 11개 글자 타일이 위아래로 접히며 중간 글자들을 거쳐 TOKYO 09:30 → PARIS 11:05 → SEOUL 13:40으로 차례로 바뀐다.
+256	lp3	포인터 인터랙션	FLIP 애니메이션 (FLIP animation)	flip,layout-animation,filter,shuffle,grid,transition	필터를 누르면 제외된 카드가 축소되어 사라지고, 남은 사진 카드들이 기존 자리에서 새 위치로 부드럽게 미끄러져 빈칸을 채운다.
+257	lp3	배경·질감	리퀴드 글래스 (Liquid glass)	liquid-glass,glass,refraction,lens,navbar,apple	둥근 유리 바가 컬러풀한 제목 위를 좌우로 미끄러지며, 바 안쪽의 색과 글자가 가장자리일수록 크게 휘어지고 상단 테두리에 흰 광택이 맺힌다.
+258	lp3	배경·질감	플루티드 글래스 (Fluted glass)	fluted-glass,reeded-glass,ribbed,glass,distortion,background	세로 홈이 줄지은 유리 패널 너머로 움직이는 색 원과 제목이 홈마다 좁게 압축되어 비치며 패널이 좌우로 천천히 흔들린다.
+259	lp3	배경·질감	리퀴드 메탈 (Liquid metal)	liquid-metal,chrome,metallic,shader,reflection,typography	커다란 FLOW 글자와 구체 내부에 검은색·파란색·흰색 금속 반사 패턴이 물결치듯 끊임없이 흐른다.
+260	lp3	배경·질감	커스틱스 (물결 빛무늬) (Caustics)	caustics,water,shader,webgl,pool,light,background	파란 그라데이션 물 바닥 위에 물결로 모인 흰색 빛 그물이 반짝이며 일렁이고 그 위로 튜브와 그림자가 살랑거린다.
+261	lp3	배경·질감	나뭇잎 그림자 빛 (Dappled light)	dappled-light,leaf-shadow,komorebi,sunlight,shadow-overlay,background	연한 벽면 위로 비스듬한 창빛이 드리워지고 흐릿한 나뭇잎 그림자가 천천히 흔들리며 앞쪽 제목과 화병은 고요히 머문다.
+262	lp3	배경·질감	등고선 패턴 (Topographic contour lines)	topographic,contour-lines,terrain,pattern,background,map	밝은 화면을 채운 여러 겹의 파란 등고선이 지형 언덕의 느린 이동에 맞춰 계속 형태를 바꾸고 그 위에 제목 카드가 고정된다.
+263	lp3	배경·질감	하프톤 (Halftone)	halftone,dots,print,screen,retro,pop-art	연파란 바탕 위에 파란 점으로 만든 태양과 중간 파랑 점으로 만든 파도가 놓이고, 도형이 움직일 때마다 각 점의 크기가 커지고 작아지며 움직임을 만든다.
+264	lp3	배경·질감	CRT 효과 (CRT effect)	crt,scanlines,retro,vhs,arcade,chromatic-aberration	모서리가 둥근 어두운 화면에 빛나는 PLAY 글자가 색수차와 함께 번지고, 가로 주사선과 미세 세로줄 위로 밝은 띠가 내려오며 네 귀퉁이가 어둡다.

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #196，为我的项目制作「浮世绘木版画」（Ukiyo-e woodblock print）。
+效果：轮廓线加平涂色块的木版画
+参考示例的实现步骤：
+- 将房屋和树改为瓦房与松树
+- 太阳画成红色圆盘
+- 从画面上方晕开靛蓝色天空
+适用场景：江户风日式版画。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#196
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/196.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

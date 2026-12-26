@@ -1,0 +1,12 @@
+Motion Prompt #114의 「로우키」(Low-key) 효과를 내 프로젝트에 적용해 주세요.
+효과: 어두운 톤을 중심으로 빛이 닿는 부분만 드러내는 화풍
+구현 단계:
+- 배경과 피사체 대부분의 톤을 깊은 어둠으로 낮춤
+- 측면 빛을 받는 한쪽 윤곽 하이라이트만 선명하게 보존
+- 히스토그램 분포가 어두운 좌측 영역에 집중되도록 구성
+활용 장면: 고급스럽고 긴장감 있으며 미스터리한 분위기를 연출할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#114
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/114.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

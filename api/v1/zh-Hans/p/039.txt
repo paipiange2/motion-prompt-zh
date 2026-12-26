@@ -1,0 +1,12 @@
+请参考 Motion Prompt #039，为我的项目制作「延时摄影」（Time-lapse）。
+效果：把数小时压缩成几秒
+参考示例的实现步骤：
+- 固定机位拍摄同一场景
+- 把早上 6 点到傍晚 6 点压缩到几秒
+- 日照、行人与阴影一起加速
+适用场景：城市、自然光变化。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#039
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/039.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

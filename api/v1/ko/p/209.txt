@@ -1,0 +1,12 @@
+Motion Prompt #209의 「픽셀 아트」(Pixel art) 효과를 내 프로젝트에 적용해 주세요.
+효과: 네모난 픽셀 격자가 그대로 보이는 레트로 게임풍 그림
+구현 단계:
+- 저해상도 사각 격자 안에 화면 전체를 배치한다
+- 네모난 픽셀 하나하나가 뚜렷하게 보이도록 유지한다
+- 평면 색면과 계단형 윤곽으로 레트로 게임 분위기를 낸다
+활용 장면: 레트로 게임 화면, 아케이드풍 아이콘, 배너.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#209
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/209.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

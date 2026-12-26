@@ -1,0 +1,49 @@
+// Motion Prompt #233 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#233
+//
+// 간트 차트 / Gantt chart
+// 팩: diagram (프레젠테이션 도표와 차트) · element 17 · 카테고리: 흐름과 전체를 보여주는 도표
+// 효과: 날짜 눈금 위에 가로 막대로 작업 기간을 배치한 일정 차트
+// 효과 단계:
+//   - 상단에 날짜 눈금을, 좌측에 작업 항목 A~E를 배치한다
+//   - 각 작업 막대가 지정된 시작 시점 열에서 출발하도록 정렬한다
+//   - 작업 기간만큼 왼쪽에서 오른쪽으로 막대를 순차 확장한다
+// 원본 기술 파라미터 (영어):
+//   - Scale: dates 1–8 across the top (52 px columns) with light vertical lines; they stay for the whole cycle
+//   - Tasks: five rows A–E on the left, 27 px apart; bars are 20 px tall with 6 px corners, running A 0–2, B 1.5–3.5, C 3–4.5, D 3.5–6.5 and E 6–8 (in columns)
+//   - Motion: from 0.4 s, 0.3 s apart, each bar grows from its left end to the right over 0.5 s (ease-out)
+//   - Color: D is dark blue, the others mid blue
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: 프로젝트 일정, 작업 기간, 병렬 진행과 선후 관계를 보여 줄 때.
+// 태그: gantt, gantt chart, schedule, project plan, timeline bars, tasks, roadmap
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#233
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 17
+// 17 ガントチャート: date scale on top, bars start at staggered columns and grow to the right
+function gantt(k, w, h, u) {
+  bg(k, w, h);
+  const x0 = 84, cols = 8, cw = 52, yAxis = 44, f = fade(u);
+  // skeleton: date scale + grid (always visible)
+  for (let i = 0; i < cols; i++) txt(k, String(i + 1), x0 + cw * i + cw / 2, 34, `500 18px ${FONT}`, C.sub, 'center');
+  k.strokeStyle = C.g2; k.lineWidth = 2;
+  for (let i = 0; i <= cols; i++) { k.beginPath(); k.moveTo(x0 + cw * i, yAxis); k.lineTo(x0 + cw * i, 194); k.stroke(); }
+  k.strokeStyle = C.g4; k.lineWidth = 2.5; k.lineCap = 'round';
+  k.beginPath(); k.moveTo(x0, yAxis); k.lineTo(x0 + cw * cols, yAxis); k.stroke();
+  for (let i = 0; i <= cols; i++) { k.beginPath(); k.moveTo(x0 + cw * i, yAxis - 6); k.lineTo(x0 + cw * i, yAxis); k.stroke(); }
+  const T = [[0, 2], [1.5, 2], [3, 1.5], [3.5, 3], [6, 2]];
+  T.forEach(([s, len], i) => {
+    const y = 62 + i * 27;
+    txt(k, 'ABCDE'[i], 54, y + 1, `600 18px ${FONT}`, C.g4, 'center', 'middle');
+    const p = appear(u, 0.4 + i * 0.3, 0.5) * f;
+    if (p <= 0.001) return;
+    k.globalAlpha = Math.min(1, p * 3) * f;
+    k.fillStyle = i === 3 ? C.blue : C.blueM;
+    rr(k, x0 + cw * s + 3, y - 10, Math.max(6, (cw * len - 6) * appear(u, 0.4 + i * 0.3, 0.5)), 20, 6); k.fill();
+    k.globalAlpha = 1;
+  });
+}
+CELLS[16] = gantt;

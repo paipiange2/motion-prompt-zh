@@ -1,0 +1,12 @@
+Motion Prompt #104의 「블루아워」(Blue hour) 효과를 내 프로젝트에 적용해 주세요.
+효과: 해 진 직후나 해 뜨기 전 하늘이 짙은 파란색으로 물드는 시간대
+구현 단계:
+- 일몰 후 하늘과 배경을 깊은 푸른색 톤으로 전환
+- 건물 창문과 가로등에 따뜻한 호박색 불빛 점등
+- 전경 인물은 어두운 남색 톤 실루엣으로 대비 강조
+활용 장면: 완전히 어두워지기 전 푸른 하늘과 도시 불빛의 차가움·따뜻함 대비를 담을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#104
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/104.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

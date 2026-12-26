@@ -1,0 +1,12 @@
+Motion Prompt #199의 「리노컷 판화」(Linocut print) 효과를 내 프로젝트에 적용해 주세요.
+효과: 판을 파내 찍어 낸 굵고 강렬한 흑백 선의 판화
+구현 단계:
+- 굵은 선과 큼직한 흑백 면으로 형태를 단순화한다
+- 조각칼로 파낸 듯한 거칠고 날카로운 가장자리를 살린다
+- 회색 중간톤, 블러, 그라데이션을 배제한다
+활용 장면: 강한 흑백 대비가 돋보이는 포스터, 티셔츠 그래픽, 로고.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#199
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/199.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

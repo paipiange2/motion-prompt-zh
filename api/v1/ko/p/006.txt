@@ -1,0 +1,12 @@
+Motion Prompt #006의 「타이프라이터」(Typewriter) 효과를 내 프로젝트에 적용해 주세요.
+효과: 타자기로 치듯 글자가 한 글자씩 차례로 나타나는 효과
+구현 단계:
+- 입력창 안에 텍스트를 한 글자씩 출력
+- 커서가 마지막 글자 바로 뒤를 따라 이동
+- 입력 완료 후 전송 버튼을 점등하고 클릭
+활용 장면: 프롬프트, 검색어, 채팅 메시지처럼 누군가 입력하는 모습을 연출할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#006
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/006.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

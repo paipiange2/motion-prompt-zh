@@ -1,0 +1,12 @@
+请参考 Motion Prompt #139，为我的项目制作「立方体转场」（Cube transition）。
+效果：像立方体旋转一样切换画面
+参考示例的实现步骤：
+- 把两幅画面贴在相邻立方体面上
+- 让正面绕轴转走
+- 侧面转到正前方
+适用场景：空间式翻屏。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#139
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/139.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

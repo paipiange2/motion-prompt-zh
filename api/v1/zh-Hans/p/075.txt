@@ -1,0 +1,12 @@
+请参考 Motion Prompt #075，为我的项目制作「吸顶页头」（Sticky header）。
+效果：滚动时页头停留在屏幕顶部
+参考示例的实现步骤：
+- 让公告条随页面滚出
+- 导航栏到顶时固定
+- 正文从导航栏下方滚过
+适用场景：长页面常驻导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#075
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/075.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

@@ -1,0 +1,12 @@
+Motion Prompt #105의 「보케」(Bokeh) 효과를 내 프로젝트에 적용해 주세요.
+효과: 초점이 맞지 않은 점광원이 둥글고 부드러운 빛망울로 흐려지는 효과
+구현 단계:
+- 조리개를 개방해 전경 인물에 초점 고정
+- 배경 건물과 거리에 강한 아웃포커싱 적용
+- 배경의 점광원을 크고 부드러운 원형 빛망울로 확산
+활용 장면: 인물이나 제품을 배경에서 돋보이게 하고 야경의 몽환적인 분위기를 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#105
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/105.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

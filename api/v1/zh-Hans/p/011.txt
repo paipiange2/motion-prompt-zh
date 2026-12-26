@@ -1,0 +1,12 @@
+请参考 Motion Prompt #011，为我的项目制作「挤压与拉伸」（Squash & stretch）。
+效果：通过压扁和拉长表现弹性
+参考示例的实现步骤：
+- 起跳时纵向拉长
+- 落地时压扁并向两侧撑开
+- 恢复原形再弹起
+适用场景：卡通角色、弹跳物体。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#011
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/011.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

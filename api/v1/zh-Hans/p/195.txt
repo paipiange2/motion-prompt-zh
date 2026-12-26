@@ -1,0 +1,12 @@
+请参考 Motion Prompt #195，为我的项目制作「水墨画」（Ink wash painting (sumi-e)）。
+效果：只用墨色浓淡与晕染来画
+参考示例的实现步骤：
+- 只用黑墨表现深浅
+- 在纸面形成浓淡晕染
+- 保留大片留白
+适用场景：东方山水、意境插画。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#195
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/195.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

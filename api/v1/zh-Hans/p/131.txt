@@ -1,0 +1,12 @@
+请参考 Motion Prompt #131，为我的项目制作「路径文字」（Text on a path）。
+效果：文字沿线条或曲线流动
+参考示例的实现步骤：
+- 沿波浪线排列文字
+- 让字符沿路径向前流动
+- 随路径弯曲调整倾角
+适用场景：曲线装饰文字。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#131
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/131.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

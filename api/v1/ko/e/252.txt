@@ -1,0 +1,60 @@
+// Motion Prompt #252 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#252
+//
+// 유체 시뮬레이션 / Fluid simulation
+// 팩: lp3 (랜딩 페이지 & 웹 효과 3탄) · element 12 · 카테고리: 포인터 인터랙션
+// 효과: 커서가 지나가면 소용돌이치는 컬러 연기가 피어오르는 효과
+// 효과 단계:
+//   - 포인터 이동 경로를 따라 일정 간격으로 컬러 연기 입자를 방출한다
+//   - 연기가 나선형으로 소용돌이치며 바깥과 위쪽으로 퍼지게 계산한다
+//   - 시간 경과에 따라 농도를 낮춰 배경색으로 부드럽게 녹아들게 한다
+// 원본 기술 파라미터 (영어):
+//   - A 511 × 170 viewport on a pale blue ground (#F1F5FF). One pass takes 4.7 s (twice per 9.4 s pack cycle). The picture is computed on a 128 × 43 grid and stretched smoothly.
+//   - The cursor moves in a figure eight: x = 255 + 170·sin(2πt/4.7), y = 86 + 48·sin(4πt/4.7). Every 0.1175 s a smoke puff is released there, cycling through blue, mid blue, blue, light blue and mid blue.
+//   - Puffs live 1.4 s: radius 12 + 30 × age, strength exp(−2.1 × age) (0 → 1 over the first 0.1 s). Their centers drift outward in a spiral at 26 px/s and rise at 10 px/s.
+//   - Each cell sums the weights e = strength × exp(−distance² / radius²) and moves from the ground color toward the weighted average color of the puffs by min(1, Σe × 1.6). Cell coordinates are warped with sin and cos (7 px and 6 px) to make it flow.
+//   - A real fluid simulation solves a velocity field every frame; this sample replaces it with a function of time. #013 Liquid motion is a shape moving softly; here colored smoke mixes.
+// 활용 장면: 음악, 아트, 테크 랜딩 페이지에서 배경을 직접 만지는 인터랙션을 강조할 때.
+// 태그: fluid, simulation, webgl, cursor, smoke, ink, interactive-background
+// 크기: 539x208 px · 루프 길이: 9.4 s
+// 필요 키트: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#252
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 12
+// 12 流体シミュレーション（カーソルの通った所から色の煙が湧き、渦を巻いて広がりながら薄れていく）
+CELLS[11] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 1);
+  const pos = t => [255 + 170 * Math.sin(W1 * t), 86 + 48 * Math.sin(2 * W1 * t)];   // カーソル（8の字）
+  const DT = CYC / 40, LIFE = 1.4;
+  const COL = [C.blue, C.blueM, C.blue, C.blueL, C.blueM].map(hex);
+  // 生きている煙の粒（0.1175秒ごとに1つ、1.4秒で消える）
+  const B = [];
+  for (let n = Math.floor(u / DT) - Math.ceil(LIFE / DT); n <= Math.floor(u / DT); n++) {
+    const t0 = n * DT, age = u - t0; if (age < 0 || age > LIFE) continue;
+    const m = mod(n, 40), [x, y] = pos(t0), a = m * 0.9 + age * 2.4;
+    const r = 12 + 30 * age, wgt = Math.exp(-age * 2.1) * clamp(age / 0.1);
+    B.push([x + Math.cos(a) * 26 * age, y + Math.sin(a) * 26 * age - 10 * age, r, wgt, COL[mod(m, 5)]]);
+  }
+  view(k, () => {
+    const NX = 128, NY = 43, sx = VW / NX, sy = VH / NY, ph = W1 * u;
+    const bg = hex(C.blueBg);
+    field(k, 'fluid', 0, 0, VW, VH, NX, NY, (i, j) => {
+      let px = (i + 0.5) * sx, py = (j + 0.5) * sy;
+      // うずの歪み（流れて見えるように座標をずらす）
+      px += 7 * Math.sin(py * 0.07 + ph * 2); py += 6 * Math.cos(px * 0.05 - ph);
+      let r = 0, g = 0, b = 0, sw = 0;
+      for (const [bx, by, br, bw, c] of B) {
+        const dx = px - bx, dy = py - by, e = bw * Math.exp(-(dx * dx + dy * dy) / (br * br));
+        if (e < 0.003) continue; r += c[0] * e; g += c[1] * e; b += c[2] * e; sw += e;
+      }
+      if (sw <= 0) return `rgb(${bg[0]},${bg[1]},${bg[2]})`;
+      const q = Math.min(1, sw * 1.6);                                  // 煙の濃さ。煙の色は重なった粒の色の平均
+      return `rgb(${lerp(bg[0], r / sw, q) | 0},${lerp(bg[1], g / sw, q) | 0},${lerp(bg[2], b / sw, q) | 0})`;
+    });
+    txt(k, 'Touch the color.', 30, 150, `800 15px ${EN}`, C.ink);
+    const [cx, cy] = pos(u); cursor(k, cx, cy, 0, C.ink);
+  });
+};

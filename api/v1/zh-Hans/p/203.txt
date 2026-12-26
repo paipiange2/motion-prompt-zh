@@ -1,0 +1,12 @@
+请参考 Motion Prompt #203，为我的项目制作「装饰艺术（Art Deco）」（Art Deco）。
+效果：金与黑、放射直线与左右对称
+参考示例的实现步骤：
+- 黑色背景配金色线条
+- 从太阳向外放射直线
+- 用近似对称的几何纹样装饰
+适用场景：复古奢华包装。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#203
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/203.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

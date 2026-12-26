@@ -1,0 +1,12 @@
+请参考 Motion Prompt #161，为我的项目制作「视图过渡」（View transition (shared element)）。
+效果：列表中的照片直接展开为详情页
+参考示例的实现步骤：
+- 点击列表照片
+- 同一张图放大并移至详情页顶部
+- 返回时缩回列表原位
+适用场景：共享元素过渡。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#161
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/161.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

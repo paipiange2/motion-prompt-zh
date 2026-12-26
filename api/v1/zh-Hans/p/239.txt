@@ -1,0 +1,12 @@
+请参考 Motion Prompt #239，为我的项目制作「V 形流程图」（Chevron process）。
+效果：横向排列箭头形状的步骤
+参考示例的实现步骤：
+- 五个箭头形步骤依次滑入
+- 向右逐步加深蓝色
+- 每一步下方补充短说明
+适用场景：按顺序展示操作阶段。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#239
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/239.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

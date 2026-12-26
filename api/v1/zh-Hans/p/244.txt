@@ -1,0 +1,12 @@
+请参考 Motion Prompt #244，为我的项目制作「分屏反向滚动」（Multi-scroll (split scrolling)）。
+效果：左右两栏朝相反方向滚动
+参考示例的实现步骤：
+- 页面左右分栏
+- 左边标题上移，右边图片下移
+- 依次对齐三组标题与配图
+适用场景：分屏作品集。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#244
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/244.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

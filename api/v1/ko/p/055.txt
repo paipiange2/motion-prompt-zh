@@ -1,0 +1,12 @@
+Motion Prompt #055의 「팝오버」(Popover) 효과를 내 프로젝트에 적용해 주세요.
+효과: 버튼을 클릭하면 그 버튼을 가리키는 작은 패널이 열리는 컴포넌트
+구현 단계:
+- 상세 버튼을 클릭
+- 버튼 오른쪽에 꼬리가 달린 흰색 팝오버 카드를 전개
+- 카드 내부의 확인 버튼을 클릭해 닫음
+활용 장면: 클릭한 버튼 바로 옆에서 간단한 설정이나 확인 작업을 처리할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#055
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/055.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

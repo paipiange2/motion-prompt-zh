@@ -1,0 +1,12 @@
+请参考 Motion Prompt #050，为我的项目制作「抽屉面板」（Drawer (Off-canvas)）。
+效果：从屏幕侧边滑出的面板
+参考示例的实现步骤：
+- 点击菜单按钮
+- 侧栏从左边滑入
+- 点击面板外侧收回
+适用场景：移动端导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#050
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/050.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

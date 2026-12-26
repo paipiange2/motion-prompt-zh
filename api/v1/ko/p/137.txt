@@ -1,0 +1,12 @@
+Motion Prompt #137의 「푸시 전환」(Push transition) 효과를 내 프로젝트에 적용해 주세요.
+효과: 다음 화면이 들어오며 이전 화면을 옆으로 밀어내는 전환
+구현 단계:
+- 새 장면을 기존 장면 옆쪽에 경계를 맞대어 배치
+- 두 장면을 한 덩어리처럼 같은 속도로 수평 이동
+- 이전 장면이 완전히 밀려 나가고 새 장면이 화면을 채움
+활용 장면: 슬라이드, 사진, 단계별 안내를 흐름이 끊기지 않게 순서대로 넘길 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#137
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/137.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

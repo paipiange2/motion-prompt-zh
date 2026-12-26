@@ -1,0 +1,12 @@
+Motion Prompt #136의 「라인 보일」(Line boil) 효과를 내 프로젝트에 적용해 주세요.
+효과: 손그림 선이 몇 프레임마다 미세하게 떨리며 살아 움직이는 효과
+구현 단계:
+- 일러스트의 전체 위치와 구도는 그대로 고정
+- 일정 프레임 간격마다 선의 정점 좌표를 미세하게 재샘플링
+- 그림 전체가 이동하지 않고 선의 윤곽만 손그림처럼 떨리게 유지
+활용 장면: 손그림 일러스트나 아이콘, 정지된 텍스트에 아날로그 생동감을 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#136
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/136.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

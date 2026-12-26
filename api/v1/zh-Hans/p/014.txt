@@ -1,0 +1,12 @@
+请参考 Motion Prompt #014，为我的项目制作「运动拖尾」（Motion trail）。
+效果：运动物体身后留下逐渐淡去的轨迹
+参考示例的实现步骤：
+- 小球沿 8 字轨迹运动
+- 在之前的位置保留残影
+- 越靠后的残影越淡
+适用场景：速度感、运动轨迹。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#014
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/014.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+Motion Prompt #084의 「마그네틱 버튼」(Magnetic button) 효과를 내 프로젝트에 적용해 주세요.
+효과: 커서가 가까이 가면 버튼이 자석처럼 포인터 쪽으로 끌려오는 효과
+구현 단계:
+- 커서가 버튼 주변 감지 영역에 진입
+- 버튼이 포인터 방향으로 비례 이동하며 추종
+- 감지 영역을 벗어나면 스프링 탄성으로 원위치 복귀
+활용 장면: 회원가입이나 문의하기처럼 페이지에서 가장 클릭을 유도하고 싶은 핵심 CTA 버튼에
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#084
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/084.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

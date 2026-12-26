@@ -1,0 +1,12 @@
+请参考 Motion Prompt #059，为我的项目制作「开关」（Toggle switch）。
+效果：切换设置的开启与关闭状态
+参考示例的实现步骤：
+- 依次打开前两个开关
+- 滑块换边并改变底色
+- 再次点击恢复关闭
+适用场景：独立的二选一设置。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#059
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/059.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

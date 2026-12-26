@@ -1,0 +1,32 @@
+// Motion Prompt #114 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#114
+//
+// 로우키 / Low-key
+// 팩: photo (사진 표현 · 빛과 스타일) · element 18 · 카테고리: 톤과 후보정 스타일
+// 효과: 어두운 톤을 중심으로 빛이 닿는 부분만 드러내는 화풍
+// 효과 단계:
+//   - 배경과 피사체 대부분의 톤을 깊은 어둠으로 낮춤
+//   - 측면 빛을 받는 한쪽 윤곽 하이라이트만 선명하게 보존
+//   - 히스토그램 분포가 어두운 좌측 영역에 집중되도록 구성
+// 원본 기술 파라미터 (영어):
+//   - Scene 3: a bust on the left (head centre x 140, y 82, radius 28 px) and hills, a house, trees and the sun (x 432, y 54, radius 15 px) on the right. 
+//   - Colour: sky #FAF9F7 → #2B2D33, hills → #313339 and #36383E, ground → #24252A, figure → #25272E; the sun and its rings take the sky colour and disappear
+//   - The lit right edge of the bust stays, #FFC75A → #FFB547
+//   - Histogram: peak centre 0.56 → 0.14, width 0.2 → 0.08
+//   - Timing: the effect comes in from 0.4 s to 1.4 s, holds until 4.0 s and is gone again by 4.8 s (one pass = 5 s, cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)))
+// 활용 장면: 고급스럽고 긴장감 있으며 미스터리한 분위기를 연출할 때.
+// 태그: low-key, low key, dark, black background, moody, dramatic, chiaroscuro
+// 크기: 539x208 px · 루프 길이: 5 s
+// 필요 키트: kit photo -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#114
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 18
+// ローキー: 画面の大半が暗く沈み、横からの光が当たる縁だけが浮かぶ
+CELLS[17] = cell((k, u) => {
+  const a = env(u);
+  const LOW = Object.assign({}, DARK, { sun: DARK.sky, glow: DARK.sky, person: '#25272E', lit: '#FFB547' });
+  stageLand(k, pal(BASE, LOW, a));
+  histo(k, lerp(0.56, 0.14, a), lerp(0.2, 0.08, a));
+});

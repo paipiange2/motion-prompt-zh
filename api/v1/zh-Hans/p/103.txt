@@ -1,0 +1,12 @@
+请参考 Motion Prompt #103，为我的项目制作「黄金时刻」（Golden hour）。
+效果：日出后或日落前的低角度暖光
+参考示例的实现步骤：
+- 让太阳接近地平线
+- 天空和地面染上暖橙色
+- 树木和路灯投下长影
+适用场景：日落旅行摄影。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#103
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/103.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #184，为我的项目制作「大特写」（Extreme close-up）。
+效果：只放大眼睛或指尖等局部
+参考示例的实现步骤：
+- 从脸部近景起步
+- 逐渐缩小取景范围
+- 最后只让双眼占满画面
+适用场景：突出细微表情。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#184
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/184.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

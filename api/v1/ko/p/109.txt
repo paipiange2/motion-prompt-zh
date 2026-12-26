@@ -1,0 +1,12 @@
+Motion Prompt #109의 「렌즈 플레어」(Lens flare) 효과를 내 프로젝트에 적용해 주세요.
+효과: 강한 빛이 렌즈에 들어와 빛의 고리와 육각형 광반을 만드는 현상
+구현 단계:
+- 건물 뒤에서 강한 태양 광원이 드러나도록 배치
+- 광원과 화면 중심을 잇는 대각선 축을 따라 광반 정렬
+- 방사형 빛살, 육각형 플레어, 반투명 고리 레이어 중첩
+활용 장면: 강렬한 햇살의 눈부심이나 여름 분위기, 영화 같은 빛 연출을 더할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#109
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/109.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

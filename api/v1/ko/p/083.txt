@@ -1,0 +1,12 @@
+Motion Prompt #083의 「커서 팔로워」(Cursor follower) 효과를 내 프로젝트에 적용해 주세요.
+효과: 도형이 약간의 지연감을 두고 마우스 포인터를 따라다니는 효과
+구현 단계:
+- 마우스 포인터의 실시간 좌표를 추적
+- 주황색 원이 보간 지연을 두고 부드럽게 추종
+- 포인터가 멈추면 원이 위치에 도달해 정지
+활용 장면: 브랜드 사이트나 인터랙티브 포트폴리오에 위트 있고 감각적인 촉각 피드백을 더할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#083
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/083.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

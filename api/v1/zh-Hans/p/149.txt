@@ -1,0 +1,12 @@
+请参考 Motion Prompt #149，为我的项目制作「滚动隐藏页头」（Hide-on-scroll header）。
+效果：向下滚动时隐藏，向上滚动时出现
+参考示例的实现步骤：
+- 向下滚动时页头向上滑出
+- 腾出页面阅读空间
+- 稍向上滚动即恢复页头
+适用场景：小屏阅读导航。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#149
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/149.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

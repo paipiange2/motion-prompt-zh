@@ -1,0 +1,12 @@
+Motion Prompt #223의 「사이클 다이어그램」(Cycle diagram) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화살표가 고리처럼 이어져 반복되는 순환 도표
+구현 단계:
+- 4개의 단계 노드를 타원형 고리 위에 균등 배치한다
+- 각 단계를 잇는 곡선 화살표를 순서대로 그려 폐곡선을 완성한다
+- 1번부터 4번까지 파란 하이라이트가 순환하며 강조되도록 연출한다
+활용 장면: PDCA처럼 처음으로 돌아가 계속 반복되는 순환 프로세스를 설명할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#223
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/223.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

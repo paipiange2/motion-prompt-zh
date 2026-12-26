@@ -1,0 +1,12 @@
+请参考 Motion Prompt #085，为我的项目制作「涟漪效果」（Ripple effect）。
+效果：从点击位置扩散的圆形波纹
+参考示例的实现步骤：
+- 以实际点击位置为圆心
+- 白色圆波扩散至铺满按钮
+- 限制在按钮内并逐渐消失
+适用场景：触摸、点击反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#085
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/085.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

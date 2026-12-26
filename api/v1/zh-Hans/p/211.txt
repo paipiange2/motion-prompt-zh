@@ -1,0 +1,12 @@
+请参考 Motion Prompt #211，为我的项目制作「低多边形（Low poly）」（Low poly）。
+效果：用三角面拼成的3D
+参考示例的实现步骤：
+- 将曲面简化成三角面
+- 每个面单独着色
+- 用明暗差形成清晰折面
+适用场景：几何化三维场景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#211
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/211.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

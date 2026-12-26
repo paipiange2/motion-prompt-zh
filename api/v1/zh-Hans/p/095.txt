@@ -1,0 +1,12 @@
+请参考 Motion Prompt #095，为我的项目制作「动态渐变」（Animated gradient）。
+效果：背景颜色持续移动和交融
+参考示例的实现步骤：
+- 将蓝橙色块置于标题后方
+- 柔化边缘并沿圆形轨迹漂移
+- 不同颜色不断混合
+适用场景：柔和的首屏背景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#095
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/095.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

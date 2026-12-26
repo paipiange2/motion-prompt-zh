@@ -1,0 +1,12 @@
+请参考 Motion Prompt #078，为我的项目制作「滚动吸附」（Scroll snap）。
+效果：滚动结束时自动对齐区块
+参考示例的实现步骤：
+- 用户轻轻滚动
+- 页面自动补足剩余距离
+- 下一节顶部与视口对齐
+适用场景：全屏章节浏览。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#078
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/078.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp.js

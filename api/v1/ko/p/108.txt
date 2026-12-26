@@ -1,0 +1,12 @@
+Motion Prompt #108의 「패닝 샷」(Panning shot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 움직이는 피사체를 따라가며 찍어 배경만 가로로 흐르게 하는 기법
+구현 단계:
+- 달리는 차량 속도에 맞춰 카메라를 수평으로 추적
+- 화면 중앙의 차체는 선명하게 고정
+- 배경 건물과 가로수에 강한 가로 방향 모션 블러 적용
+활용 장면: 자동차, 자전거, 러너 등의 속도감을 정지 사진 한 장으로 전달할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#108
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/108.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

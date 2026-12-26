@@ -1,0 +1,12 @@
+请参考 Motion Prompt #028，为我的项目制作「变焦推近」（Zoom in）。
+效果：相机不动，通过镜头变焦放大
+参考示例的实现步骤：
+- 锁定机位
+- 逐渐增大镜头焦距
+- 画面各部分等比例放大
+适用场景：突出远处细节。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#028
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/028.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

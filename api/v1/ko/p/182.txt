@@ -1,0 +1,12 @@
+Motion Prompt #182의 「딥 포커스」(Deep focus) 효과를 내 프로젝트에 적용해 주세요.
+효과: 가까운 전경부터 먼 배경까지 전부 선명하게 초점을 맞추는 기법
+구현 단계:
+- 조리개를 조여 피사계 심도를 깊게 설정
+- 전경의 꽃과 중경의 인물에 동시에 선명한 초점 유지
+- 원경 건물과 산까지 흐림 없이 모두 또렷하게 표현
+활용 장면: 화면 구석구석 여러 깊이에서 동시에 벌어지는 사건을 한 프레임에 담을 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#182
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/182.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

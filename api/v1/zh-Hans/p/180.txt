@@ -1,0 +1,12 @@
+请参考 Motion Prompt #180，为我的项目制作「过肩镜头」（Over-the-shoulder）。
+效果：越过一人的肩膀拍另一人
+参考示例的实现步骤：
+- 前景留出头部和肩膀
+- 越过肩膀看向对话对象
+- 虚化前景并对焦对方
+适用场景：双人对话。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#180
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/180.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #099，为我的项目制作「剪影」（Silhouette）。
+效果：主体成为明亮背景前的深色轮廓
+参考示例的实现步骤：
+- 以明亮晚霞为曝光基准
+- 前景人物和建筑压成黑色
+- 只保留清晰外轮廓
+适用场景：突出人物姿态和天际线。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#099
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/099.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/photo.js

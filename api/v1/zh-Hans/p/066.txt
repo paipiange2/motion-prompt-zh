@@ -1,0 +1,12 @@
+请参考 Motion Prompt #066，为我的项目制作「面包屑导航」（Breadcrumbs）。
+效果：显示页面层级位置的链接路径
+参考示例的实现步骤：
+- 点击路径中的课程
+- 返回上一级课程列表
+- 点击卡片再次进入详情
+适用场景：多层级页面定位。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#066
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/066.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

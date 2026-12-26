@@ -1,0 +1,12 @@
+请参考 Motion Prompt #192，为我的项目制作「蒙太奇」（Montage）。
+效果：用一连串短镜头压缩时间
+参考示例的实现步骤：
+- 用七个短镜头概括三十天训练
+- 直接硬切衔接
+- 右上角日期随镜头跳进
+适用场景：浓缩成长过程。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#192
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/192.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

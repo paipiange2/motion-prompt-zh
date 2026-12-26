@@ -1,0 +1,12 @@
+请参考 Motion Prompt #233，为我的项目制作「甘特图」（Gantt chart）。
+效果：在日期刻度上用横条排出工作期间
+参考示例的实现步骤：
+- 横轴标日期，纵轴列任务
+- 各任务条从对应日期开始
+- 向右延伸表示工期
+适用场景：项目排期、并行任务。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#233
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/233.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

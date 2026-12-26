@@ -1,0 +1,12 @@
+Motion Prompt #024의 「임팩트 셰이크」(Impact shake) 효과를 내 프로젝트에 적용해 주세요.
+효과: 무거운 요소가 떨어지는 충격으로 화면 전체가 흔들리는 효과
+구현 단계:
+- 타이틀 블록이 위에서 가속하며 낙하
+- 충돌 순간 화면 전체에 강한 진동을 적용
+- 진폭을 점차 감쇠시켜 정지 상태로 복귀
+활용 장면: 핵심 헤드라인이나 프로모션 숫자에 묵직한 타격감과 무게를 실을 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#024
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/024.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

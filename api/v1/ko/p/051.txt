@@ -1,0 +1,12 @@
+Motion Prompt #051의 「바텀 시트」(Bottom sheet) 효과를 내 프로젝트에 적용해 주세요.
+효과: 화면 아래쪽에서 위로 미끄러져 올라오는 패널
+구현 단계:
+- 자세히 보기 버튼을 탭
+- 패널이 화면 하단에서 위로 슬라이드업
+- 상단 드래그 핸들을 아래로 끌어내려 닫음
+활용 장면: 모바일에서 현재 화면 맥락을 유지한 채 상세 정보나 작업 메뉴를 보여 줄 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#051
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/051.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

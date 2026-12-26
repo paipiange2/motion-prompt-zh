@@ -1,0 +1,12 @@
+请参考 Motion Prompt #231，为我的项目制作「象形图（图标阵列）」（Pictogram chart (icon array)）。
+效果：用人或物的图标数量表示比例
+参考示例的实现步骤：
+- 横排十个人形图标
+- 前三个依次变蓝
+- 数字同步增长至 30%
+适用场景：直观表示人群占比。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#231
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/231.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

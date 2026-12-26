@@ -1,0 +1,12 @@
+请参考 Motion Prompt #221，为我的项目制作「思维导图」（Mind map）。
+效果：从中心向四周发散联想
+参考示例的实现步骤：
+- 从中心主题向两侧展开
+- 绘制六条弧形主干
+- 细分支连接关键词节点
+适用场景：发散思考、整理知识。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#221
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/221.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #124，为我的项目制作「随机抖动」（Wiggle）。
+效果：小幅、随机地持续晃动
+参考示例的实现步骤：
+- 以铃铛中心为基准
+- 连续叠加小幅不规则偏移
+- 避免变成等间隔单次震动
+适用场景：提醒、持续振动。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#124
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/124.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

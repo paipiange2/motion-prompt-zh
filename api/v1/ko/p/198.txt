@@ -1,0 +1,12 @@
+Motion Prompt #198의 「색연필화」(Colored pencil drawing) 효과를 내 프로젝트에 적용해 주세요.
+효과: 종이 결 위로 가는 필선을 겹쳐 쌓은 화풍
+구현 단계:
+- 가는 색연필 선을 촘촘하게 긋는다
+- 여러 색을 겹쳐 칠해 부드러운 명암을 만든다
+- 칠 사이로 흰 종이의 오돌토돌한 결이 드러나게 남긴다
+활용 장면: 어린이 그림책이나 친근한 손그림 기록 일러스트.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#198
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/198.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

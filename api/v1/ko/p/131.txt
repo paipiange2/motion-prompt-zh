@@ -1,0 +1,12 @@
+Motion Prompt #131의 「패스 텍스트」(Text on a path) 효과를 내 프로젝트에 적용해 주세요.
+효과: 글자가 선이나 곡선을 따라 흐르는 효과
+구현 단계:
+- 물결 모양 곡선 경로 위에 글자들을 간격에 맞춰 배치
+- 경로의 길이를 따라 문자열을 연속적으로 이동
+- 곡선의 기울기에 맞춰 각 글자의 회전 각도 자동 조정
+활용 장면: 로고 주변이나 길·파도 같은 형태를 따라 흐르는 띠 문구를 만들 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#131
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/131.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

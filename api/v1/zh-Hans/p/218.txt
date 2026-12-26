@@ -1,0 +1,12 @@
+请参考 Motion Prompt #218，为我的项目制作「四象限矩阵（2×2）」（2x2 matrix）。
+效果：用纵横两条轴分成四块
+参考示例的实现步骤：
+- 从中心向外延伸两条轴
+- 展示四个区域并放置数据点
+- 突出右上象限及其数据点
+适用场景：双维度优先级分析。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#218
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/218.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

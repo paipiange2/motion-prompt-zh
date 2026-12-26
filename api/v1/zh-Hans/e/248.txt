@@ -1,0 +1,56 @@
+// Motion Prompt #248 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#248
+//
+// 无限画布 / Infinite canvas
+// 专题: lp3 (网页动效 3) · element 08 · 分类: 滚动与拖拽效果
+// 效果: 向任意方向拖动浏览，没有尽头
+// 效果拆解:
+//   - 项目卡片铺成网格
+//   - 拖动时整面网格同步位移
+//   - 循环衔接边界，保持内容连续
+// 原版技术参数（英文）：
+//   - A 511 × 170 viewport. Tile grid: 96 across, 84 down, every other row shifted by 48 px; tiles come in three sizes (74 × 58, 64 × 52, 70 × 46). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+//   - Two drags: 288 px left and 168 px up over 0.3–1.9 s, then 288 px left over 2.5–4.2 s (bulging 14 px vertically on the way); cubic ease-in-out.
+//   - Tile art and size repeat every 6 × 2 cells. One pass moves exactly a multiple of that (576 × 168), so there is no seam.
+//   - While grabbing, the round handle shows a ring; after letting go it moves back to where the next drag starts. A 24 px grid moves along behind.
+//   - #091 Infinite scroll loads more content downward; an infinite canvas lets you move around a 2D surface in any direction.
+// 适用场景: 自由探索作品墙。
+// 关键词: infinite-canvas, drag, pan, grid, portfolio, explore
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit lp3 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#248
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 08
+// 08 無限キャンバス（上下左右に途切れなく続く作品の壁を、つかんでドラッグして見て回る。端が来ない）
+CELLS[7] = (k, w, h, u) => {
+  u = snapU(u);
+  frame(k, 0);
+  // ドラッグは2回。1回目は左上へ、2回目は左へ。1周で横に6枚・縦に2段ぶん進む（タイルは 6×2 で繰り返すので継ぎ目なし）
+  const TX = 96, TY = 84;
+  const d1 = eIO(P(u, 0.3, 1.9)), d2 = eIO(P(u, 2.5, 4.2));
+  const ox = -(TX * 3) * d1 - (TX * 3) * d2, oy = -(TY * 2) * d1 + 0 * d2 + 14 * Math.sin(Math.PI * d2);
+  view(k, () => {
+    k.fillStyle = C.soft; k.fillRect(0, 0, VW, VH);
+    // うすい方眼
+    k.strokeStyle = rgba(C.blue, 0.08); k.lineWidth = 1;
+    for (let x = mod(ox, 24); x < VW; x += 24) { k.beginPath(); k.moveTo(x, 0); k.lineTo(x, VH); k.stroke(); }
+    for (let y = mod(oy, 24); y < VH; y += 24) { k.beginPath(); k.moveTo(0, y); k.lineTo(VW, y); k.stroke(); }
+    const i0 = Math.floor(-ox / TX) - 1, j0 = Math.floor(-oy / TY) - 1;
+    for (let j = j0; j < j0 + 4; j++) for (let i = i0; i < i0 + 7; i++) {
+      const x = ox + i * TX + (mod(j, 2) ? 48 : 0) + 10, y = oy + j * TY + 12;
+      const v = mod(i * 5 + j * 3, 6), sz = mod(i + j * 3, 3);
+      const tw = [74, 64, 70][sz], th = [58, 52, 46][sz];
+      k.save(); k.shadowColor = 'rgba(30,30,33,.14)'; k.shadowBlur = 8; k.shadowOffsetY = 3; art(k, x, y, tw, th, v, 6); k.restore();
+    }
+    // つかむ印: ドラッグ中は押した輪、間は離して元の位置へ戻る
+    const on = (u > 0.3 && u < 1.9) || (u > 2.5 && u < 4.2);
+    const gx = on ? (u < 2 ? 380 - 120 * d1 : 400 - 150 * d2) : (u >= 1.9 && u < 2.5 ? lerp(260, 400, eIO(P(u, 1.9, 2.5))) : u >= 4.2 ? lerp(250, 380, eIO(P(u, 4.2, 4.7))) : 380);
+    const gy = on ? (u < 2 ? 120 - 60 * d1 : 90 + 14 * Math.sin(Math.PI * d2)) : (u >= 1.9 && u < 2.5 ? lerp(60, 90, eIO(P(u, 1.9, 2.5))) : u >= 4.2 ? lerp(90, 120, eIO(P(u, 4.2, 4.7))) : 120);
+    grabber(k, gx, gy, on);
+    // 右上の札
+    k.fillStyle = 'rgba(30,30,33,.82)'; rr(k, 392, 10, 106, 20, 10); k.fill();
+    txt(k, 'DRAG TO EXPLORE', 445, 20.5, `700 8.5px ${EN}`, '#fff', 'center', 'middle', '1px');
+  });
+};

@@ -1,0 +1,45 @@
+// Motion Prompt #220 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#220
+//
+// 金字塔图 / Pyramid diagram
+// 专题: diagram (图解与图表) · element 04 · 分类: 整理思路的图
+// 效果: 由下往上叠起的层级
+// 效果拆解:
+//   - 自下而上堆叠四层
+//   - 每层向下落到对应位置
+//   - 深蓝色突出顶层
+// 原版技术参数（英文）：
+//   - Shape: a triangle from y = 16 (apex) to y = 192 (base), 336 px wide at the base, cut into four layers with 6 px gaps
+//   - Colors from the bottom: light gray, light blue, mid blue, dark blue
+//   - Motion: from the bottom layer up, 0.32 s apart (0.4, 0.72, 1.04, 1.36 s), each layer drops 34 px into place over 0.4 s while fading in (ease-out)
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 适用场景: 展示层级与核心结论。
+// 关键词: pyramid, pyramid diagram, hierarchy, layers, levels, triangle, stack
+// 尺寸: 539x208 px · 循环时长: 4.7 s
+// 依赖: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#220
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 04
+// 04 ピラミッド図: a triangle in four layers, stacked from the bottom up; the top layer is blue
+function pyramid(k, w, h, u) {
+  bg(k, w, h);
+  k.globalAlpha = fade(u);
+  const top = 16, base = 192, hwB = 168, n = 4, gp = 6, cx = w / 2;
+  const th = (base - top - gp * (n - 1)) / n, half = y => hwB * (y - top) / (base - top);
+  const cols = [C.g3, C.blueL, C.blueM, C.blue];
+  for (let i = 0; i < n; i++) {                       // i = 0 bottom
+    const p = easeOut(P(u, 0.4 + i * 0.32, 0.8 + i * 0.32));
+    if (p <= 0) continue;
+    const yb = base - i * (th + gp), yt = yb - th, dy = (1 - p) * -34;
+    k.save(); k.globalAlpha *= clamp(p * 1.6); k.translate(0, dy);
+    k.fillStyle = cols[i]; k.beginPath();
+    if (i === n - 1) { k.moveTo(cx, top); }
+    else { k.moveTo(cx - half(yt), yt); k.lineTo(cx + half(yt), yt); }
+    k.lineTo(cx + half(yb), yb); k.lineTo(cx - half(yb), yb); k.closePath(); k.fill();
+    k.restore();
+  }
+  k.globalAlpha = 1;
+}
+CELLS[3] = pyramid;

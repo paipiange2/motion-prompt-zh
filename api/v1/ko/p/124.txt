@@ -1,0 +1,12 @@
+Motion Prompt #124의 「위글」(Wiggle) 효과를 내 프로젝트에 적용해 주세요.
+효과: 작고 불규칙하게 계속 떨리는 움직임
+구현 단계:
+- 종 상단을 축으로 회전 중심 고정
+- 여러 주기의 미세한 불규칙 흔들림을 연속 합성
+- 단순 반복처럼 보이지 않게 위치와 각도에 작은 흔들림 유지
+활용 장면: 알림, 전화 착신, 시선을 끌어야 하는 요소나 핸드헬드 느낌을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#124
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/124.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

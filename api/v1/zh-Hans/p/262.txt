@@ -1,0 +1,12 @@
+请参考 Motion Prompt #262，为我的项目制作「等高线纹理」（Topographic contour lines）。
+效果：等高线缓缓变换形状
+参考示例的实现步骤：
+- 用多圈蓝色曲线描绘地形
+- 让山丘位置缓慢漂移
+- 等高线随之变形，标题固定
+适用场景：地图、户外主题背景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#262
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/262.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

@@ -1,0 +1,12 @@
+Motion Prompt #225의 「산점도」(Scatter plot) 효과를 내 프로젝트에 적용해 주세요.
+효과: 점의 분포로 두 수치의 상관관계를 보는 차트
+구현 단계:
+- L자형 가로세로 좌표축과 연한 가로 격자선을 배치한다
+- 왼쪽에서 오른쪽 순서로 파란 데이터 점들을 우상향 분포로 찍는다
+- 분포의 흐름을 요약하는 점선 추세선을 대각선으로 그린다
+활용 장면: 두 변수 사이의 상관관계나 이상치를 한눈에 파악할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#225
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/225.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

@@ -1,0 +1,12 @@
+Motion Prompt #233의 「간트 차트」(Gantt chart) 효과를 내 프로젝트에 적용해 주세요.
+효과: 날짜 눈금 위에 가로 막대로 작업 기간을 배치한 일정 차트
+구현 단계:
+- 상단에 날짜 눈금을, 좌측에 작업 항목 A~E를 배치한다
+- 각 작업 막대가 지정된 시작 시점 열에서 출발하도록 정렬한다
+- 작업 기간만큼 왼쪽에서 오른쪽으로 막대를 순차 확장한다
+활용 장면: 프로젝트 일정, 작업 기간, 병렬 진행과 선후 관계를 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#233
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/233.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

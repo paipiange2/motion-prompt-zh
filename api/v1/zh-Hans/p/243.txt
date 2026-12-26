@@ -1,0 +1,12 @@
+请参考 Motion Prompt #243，为我的项目制作「滚动速度倾斜」（Velocity skew）。
+效果：快速滚动时图片倾斜着流过
+参考示例的实现步骤：
+- 三列图片随页面上移
+- 滚动越快，倾斜角越大
+- 停止滚动时恢复竖直
+适用场景：强化滚动速度感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#243
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/243.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

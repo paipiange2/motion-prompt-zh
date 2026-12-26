@@ -1,0 +1,12 @@
+请参考 Motion Prompt #045，为我的项目制作「划像转场」（Wipe）。
+效果：移动的边界逐步替换画面
+参考示例的实现步骤：
+- 从左侧引入一条垂直边界
+- 让边界向右移动
+- 边界后方替换为下一镜
+适用场景：前后对比、分段叙事。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#045
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/045.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

@@ -1,0 +1,12 @@
+Motion Prompt #263의 「하프톤」(Halftone) 효과를 내 프로젝트에 적용해 주세요.
+효과: 일정한 격자 위 점의 크기로 명암과 그림을 표현하는 인쇄 효과
+구현 단계:
+- 태양과 파도의 밝기 분포를 시간에 따라 움직이게 계산한다
+- 8px 규칙 격자에서 각 지점의 밝기에 비례해 점 반지름을 결정한다
+- 서로 다른 각도의 파란색·중간 파란색 망점을 곱하기(multiply)로 겹친다
+활용 장면: 팝, 레트로, 매거진풍 디자인에서 인쇄물 같은 그래픽 질감을 낼 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#263
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/263.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

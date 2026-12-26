@@ -1,0 +1,38 @@
+// Motion Prompt #043 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#043
+//
+// 甩镜头转场 / Whip pan
+// 专题: camera (运镜与转场) · element 19 · 分类: 转场
+// 效果: 快速横摇形成模糊并切入下一镜头
+// 效果拆解:
+//   - 快速横向甩动镜头
+//   - 在运动模糊最强处换景
+//   - 顺着原方向减速停稳
+// 原版技术参数（英文）：
+//   - Join: 0.8 s, from 1.7 s to 2.5 s; in the first 0.4 s the outgoing shot swings away, in the last 0.4 s the incoming shot swings in and settles
+//   - First half: outgoing yaw 0 → +0.45 rad (about 26°), quadratic ease-in-out; second half: incoming yaw -0.45 rad → 0, same easing
+//   - Swap: a straight replacement at the 50% point, hidden because the blur is at its strongest
+//   - Blur: 9 renders spread over ±1.6 frames (at 30 fps) are averaged
+//   - Camera: height 1.4 m, fixed except during the swing; the subjects (a person in A, a car and city in B) do not move
+//   - Alternates A→B and B→A every 4.7 s (9.4 s for the round trip); top-right readout shows "A → B" / "B → A"
+// 适用场景: 快速衔接两段动作。
+// 关键词: whip pan, swish pan, motion blur, fast pan, transition, energy
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#043
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 19
+// 19 ホイップパン（ブレで次の場面へ）
+CELLS[18] = shot(abCell((k, w, h, u, A, B) => {
+  const t0 = 1.7, t1 = 2.5;
+  const at = (kk, s) => {   // s: 0..1 の進み。前半 A を右へ振り、後半 B が左から止まる
+    if (s < .5) world(kk, w, h, cam({ y: 1.4, yaw: eIOs(s * 2) * 0.45 }), A === sceneA ? { person: { x: -0.6, z: 7 } } : SB);
+    else world(kk, w, h, cam({ y: 1.4, yaw: -(1 - eIOs((s - .5) * 2)) * 0.45 }), B === sceneA ? { person: { x: -0.6, z: 7 } } : SB);
+  };
+  if (u < t0) return A(k, w, h);
+  if (u > t1) return B(k, w, h);
+  const s = P(u, t0, t1), ds = 1 / FPS / (t1 - t0);
+  mblur(k, at, clamp(s - ds * 1.6), clamp(s + ds * 1.6), 9);
+}));

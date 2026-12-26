@@ -1,0 +1,48 @@
+// Motion Prompt #240 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#240
+//
+// 동심원 다이어그램 / Concentric circle diagram
+// 팩: diagram (프레젠테이션 도표와 차트) · element 24 · 카테고리: 흐름과 전체를 보여주는 도표
+// 효과: 같은 중심에 겹쳐진 원으로 시장 범위를 좁혀 가는 도표
+// 효과 단계:
+//   - 같은 중심점에서 바깥원부터 안쪽원 순으로 3개 원을 확장한다
+//   - 안쪽 원이 바깥 원 안에 완전히 포함되는 중첩 구조를 만든다
+//   - 바깥에서 안쪽으로 TAM, SAM, SOM 라벨과 진해지는 색을 적용한다
+// 원본 기술 파라미터 (영어):
+//   - Circles: filled circles of radius 91, 61 and 31 px on one center (light blue, mid blue, dark blue from the outside), with a faint gray guide ring for the outer circle that stays
+//   - Motion: from the outer circle in, 0.45 s apart (0.4, 0.85, 1.3 s), each grows from the center over 0.5 s, a 60:40 blend of ease-out and ease-out-back for a slight overshoot
+//   - Labels: TAM and SAM in the bands between the circles, SOM in the inner circle (18 px), fading in over 0.3 s from 0.55 s after each circle starts
+//   - Unlike #217 Venn diagram: the circles are nested, not set side by side
+//   - End: the whole figure fades out from 4.1 s to 4.5 s and the card stays empty until the 4.7 s loop
+// 활용 장면: TAM·SAM·SOM처럼 전체 시장에서 목표 영역으로 범위를 좁혀 설명할 때.
+// 태그: concentric circles, tam sam som, market size, nested circles, onion diagram, target market, layers
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit diagram -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#240
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 24
+// 24 同心円図: circles appear one inside another around the same center (TAM > SAM > SOM)
+function concentric(k, w, h, u) {
+  bg(k, w, h);
+  const f = fade(u), cx0 = w / 2, cy0 = h / 2 + 2;
+  const RR = [91, 61, 31], COL = [C.blueL, C.blueM, C.blue], LB = ['TAM', 'SAM', 'SOM'];
+  // skeleton: faint outer ring guide
+  k.strokeStyle = C.g2; k.lineWidth = 2; k.beginPath(); k.arc(cx0, cy0, RR[0], 0, 7); k.stroke();
+  k.globalAlpha = f;
+  RR.forEach((r, i) => {
+    const t0 = 0.4 + i * 0.45, p = P(u, t0, t0 + 0.5);
+    if (p <= 0) return;
+    k.fillStyle = COL[i]; k.beginPath(); k.arc(cx0, cy0, r * lerp(easeOut(p), easeOutBack(p), 0.4), 0, 7); k.fill();
+  });
+  RR.forEach((r, i) => {
+    const t0 = 0.4 + i * 0.45, pt = P(u, t0 + 0.55, t0 + 0.85);
+    if (pt <= 0) return;
+    k.globalAlpha = f * pt;
+    const ly = i < 2 ? cy0 - (r + RR[i + 1]) / 2 : cy0;
+    txt(k, LB[i], cx0, ly + 1, `700 18px ${FONT}`, i === 2 ? '#FFFFFF' : C.mark, 'center', 'middle');
+  });
+  k.globalAlpha = 1;
+}
+CELLS[23] = concentric;

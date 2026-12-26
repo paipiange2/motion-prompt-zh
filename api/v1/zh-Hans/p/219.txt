@@ -1,0 +1,12 @@
+请参考 Motion Prompt #219，为我的项目制作「逻辑树」（Logic tree (issue tree)）。
+效果：把一个问题按分支拆解
+参考示例的实现步骤：
+- 从左侧核心问题开始
+- 向右按 1、2、4 逐层展开
+- 用折线连接父子节点
+适用场景：分解问题、梳理原因。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#219
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/219.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

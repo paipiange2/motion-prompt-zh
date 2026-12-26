@@ -1,0 +1,12 @@
+Motion Prompt #063의 「스테퍼 (+/−)」(Stepper (+/−)) 효과를 내 프로젝트에 적용해 주세요.
+효과: 플러스와 마이너스 버튼으로 숫자를 1씩 조절하는 컴포넌트
+구현 단계:
+- 플러스(+) 버튼을 세 번 연속 클릭
+- 숫자가 1에서 4로 올라가며 매 클릭마다 가볍게 반동
+- 마이너스(−) 버튼을 연속 클릭해 다시 1로 복귀
+활용 장면: 상품 수량이나 인원수처럼 작은 정수를 한 단계씩 조정할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#063
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/063.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

@@ -1,0 +1,31 @@
+// Motion Prompt #031 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#031
+//
+// 升镜头 / Crane up
+// 专题: camera (运镜与转场) · element 07 · 分类: 镜头运动
+// 效果: 相机整体向上升起
+// 效果拆解:
+//   - 相机向上升起
+//   - 同时向下调整俯仰角
+//   - 由平视过渡到俯视
+// 原版技术参数（英文）：
+//   - Camera: rises from 1.4 m to 9 m while moving forward 0 m → 1.5 m
+//   - Direction: tilts down to keep the person (8 m ahead) in frame; pitch = -0.86 × atan2(height - 1.0, 8 - forward), about -2.5° → -44°
+//   - Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: the person does not move; they get smaller as the camera rises, the ground grid fills the frame and the horizon leaves at the top
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - Top-right readout shows the height (↑ 1.4m → ↑ 9.0m)
+// 适用场景: 揭示人物周围的空间。
+// 关键词: crane, crane up, jib, boom up, rise, high angle, camera move
+// 尺寸: 539x208 px · 循环时长: 9.4 s
+// 依赖: kit camera -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js
+// 动态示例: https://paipiange2.github.io/motion-prompt-zh/#031
+//
+// cells[i](k, w, h, u)：k 为 CanvasRenderingContext2D，调用方负责清空画布和 save/restore。w、h 为宽高，u 为当前循环内的秒数。
+// 下方为示例代码。请先引入共用函数文件，其中定义了 CELLS、常量和辅助函数。
+
+// @element 07
+// 07 クレーンアップ: カメラが上昇し、見下ろしになる
+CELLS[6] = shot(camCell((k, w, h, p) => {
+  const y = lerp(1.4, 9, p), z = lerp(0, 1.5, p);
+  world(k, w, h, cam({ y, z, pitch: -0.86 * Math.atan2(y - 1.0, 8 - z) }), { person: { z: 8 } });
+}, p => `↑ ${lerp(1.4, 9, p).toFixed(1)}m`));

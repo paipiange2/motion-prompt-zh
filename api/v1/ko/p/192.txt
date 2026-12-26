@@ -1,0 +1,12 @@
+Motion Prompt #192의 「몽타주」(Montage) 효과를 내 프로젝트에 적용해 주세요.
+효과: 짧은 컷들을 연달아 붙여 긴 시간을 압축해 보여 주는 편집
+구현 단계:
+- 서로 다른 장소와 구도의 짧은 훈련 컷 7개를 하드 컷으로 연속 배치
+- 컷마다 카메라 위치와 초점거리를 달리해 역동적인 리듬 형성
+- 우측 상단 날짜 표기를 건너뛰며 한 달간의 시간 경과를 압축 전달
+활용 장면: 긴 기간의 성장, 훈련, 변화 과정을 짧고 리듬감 있게 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#192
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/192.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

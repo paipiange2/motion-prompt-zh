@@ -1,0 +1,12 @@
+请参考 Motion Prompt #033，为我的项目制作「焦点转移」（Rack focus）。
+效果：在近处与远处之间切换对焦
+参考示例的实现步骤：
+- 固定相机
+- 从近处花朵转焦到远处人物
+- 前景逐渐模糊，人物变清晰
+适用场景：引导注意力、揭示人物。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#033
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/033.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

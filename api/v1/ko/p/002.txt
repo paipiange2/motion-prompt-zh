@@ -1,0 +1,12 @@
+Motion Prompt #002의 「스태거」(Stagger) 효과를 내 프로젝트에 적용해 주세요.
+효과: 여러 요소가 미세한 시차를 두고 차례대로 나타나는 효과
+구현 단계:
+- 막대 7개를 하단 기준으로 정렬
+- 왼쪽에서 오른쪽으로 0.12초씩 시차를 두고 상승
+- 상단 흰색 점은 0.34초 늦게 순차 등장
+활용 장면: 리스트, 차트 막대, 카드 등 여러 요소를 순서대로 보여 주며 시선을 유도할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#002
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/002.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

@@ -1,0 +1,12 @@
+Motion Prompt #152의 「스크롤 확대」(Zoom on scroll) 효과를 내 프로젝트에 적용해 주세요.
+효과: 스크롤에 맞춰 이미지가 화면 가득 커지는 연출
+구현 단계:
+- 스크롤 진행도에 비례해 중앙의 작은 이미지 프레임을 전체 화면으로 확대
+- 확대 초반 구간에서 주변의 텍스트와 요소를 자연스럽게 페이드아웃
+- 이미지가 화면을 채우는 후반부에 중앙 헤드라인을 위로 페이드인
+활용 장면: 여행, 부동산, 브랜드 사이트에서 사진 속 세계로 몰입하는 히어로 연출에.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#152
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/152.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

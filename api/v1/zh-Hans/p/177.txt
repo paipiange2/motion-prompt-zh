@@ -1,0 +1,12 @@
+请参考 Motion Prompt #177，为我的项目制作「低角度镜头」（Low angle）。
+效果：从低处向上拍
+参考示例的实现步骤：
+- 把相机降到近地位置
+- 镜头朝上仰拍
+- 突出人物和建筑的高度
+适用场景：表现气势与压迫感。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#177
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/177.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera2.js

@@ -1,0 +1,12 @@
+Motion Prompt #041의 「점프 컷」(Jump cut) 효과를 내 프로젝트에 적용해 주세요.
+효과: 같은 구도를 유지한 채 중간 시간을 과감히 잘라 건너뛰는 편집
+구현 단계:
+- 카메라 위치와 프레이밍을 동일하게 유지
+- 중간 구간을 잘라내 시간을 건너뜀
+- 인물 위치와 시계 시간이 순간적으로 점프하며 변화
+활용 장면: 말 사이의 공백이나 반복 작업을 덜어 템포를 높이거나 시간 경과를 경쾌하게 표현할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#041
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/041.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/camera.js

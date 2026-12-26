@@ -1,0 +1,12 @@
+Motion Prompt #220의 「피라미드 차트」(Pyramid diagram) 효과를 내 프로젝트에 적용해 주세요.
+효과: 아래에서 위로 계층을 쌓아 올리는 도표
+구현 단계:
+- 삼각형을 4개 계층으로 나누어 아래층부터 순차적으로 쌓는다
+- 각 층이 위에서 아래로 살짝 내려앉으며 제자리에 안착하게 한다
+- 가장 위의 핵심 계층을 진한 파란색으로 강조한다
+활용 장면: 단계적으로 쌓이는 구조나 위로 갈수록 핵심이 좁혀지는 계층을 보여 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#220
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/220.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

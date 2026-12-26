@@ -1,0 +1,12 @@
+Motion Prompt #260의 「커스틱스 (물결 빛무늬)」(Caustics) 효과를 내 프로젝트에 적용해 주세요.
+효과: 물결에 모인 빛이 수면 아래 바닥에서 그물처럼 일렁이는 효과
+구현 단계:
+- 파란색에서 연파란색으로 이어지는 물 바닥 그라데이션을 깐다
+- 방향이 다른 여러 물결 파동을 합성해 밝은 그물 모양 빛무늬가 일렁이게 한다
+- 전경 튜브와 바닥 그림자가 물결에 맞춰 가볍게 흔들리게 연출한다
+활용 장면: 수영장, 리조트, 해변, 음료 사이트에서 시원한 물속 청량감을 줄 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#260
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/260.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

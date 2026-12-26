@@ -1,0 +1,12 @@
+请参考 Motion Prompt #152，为我的项目制作「滚动放大」（Zoom on scroll）。
+效果：图片随滚动放大至铺满屏幕
+参考示例的实现步骤：
+- 让中央小图随滚动放大
+- 周围文字逐渐淡出
+- 图片铺满视口后叠加标题
+适用场景：首屏视觉揭示。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#152
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/152.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

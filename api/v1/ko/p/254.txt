@@ -1,0 +1,12 @@
+Motion Prompt #254의 「스와이프 카드」(Swipe cards) 효과를 내 프로젝트에 적용해 주세요.
+효과: 카드를 좌우로 밀어 넘겨 선택하거나 건너뛰는 인터랙션
+구현 단계:
+- 맨 위 카드를 좌우로 드래그하면 이동량에 비례해 회전시킨다
+- 이동 방향에 따라 LIKE 또는 NOPE 스탬프의 투명도를 높인다
+- 임계치를 넘겨 날아가면 아래 대기 카드를 앞으로 끌어올리고 새 카드를 보충한다
+활용 장면: 추천 콘텐츠, 취향 설정, 퀴즈처럼 카드를 한 장씩 빠르게 고르게 할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#254
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/254.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp3.js

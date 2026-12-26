@@ -1,0 +1,12 @@
+请参考 Motion Prompt #010，为我的项目制作「过冲回弹」（Overshoot）。
+效果：越过目标后回到目标位置并停稳
+参考示例的实现步骤：
+- 指针快速摆向目标
+- 越过目标刻度再折返
+- 逐渐减小摆幅并停稳
+适用场景：仪表、弹性反馈。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#010
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/010.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

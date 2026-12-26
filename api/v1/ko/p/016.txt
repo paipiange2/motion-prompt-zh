@@ -1,0 +1,12 @@
+Motion Prompt #016의 「패럴랙스」(Parallax) 효과를 내 프로젝트에 적용해 주세요.
+효과: 가까운 레이어와 먼 레이어의 이동 속도를 달리해 입체감을 주는 효과
+구현 단계:
+- 풍경을 원경, 중경, 근경 레이어로 분리
+- 모든 레이어를 같은 방향으로 수평 이동
+- 근경은 빠르게, 원경은 느리게 속도 차를 적용
+활용 장면: 평면 일러스트나 사진 배경, 가로 스크롤 장면에 공간감을 더할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#016
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/016.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

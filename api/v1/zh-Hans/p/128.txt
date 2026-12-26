@@ -1,0 +1,12 @@
+请参考 Motion Prompt #128，为我的项目制作「定格动画风格」（Stop-motion style）。
+效果：抽帧后动作一顿一顿
+参考示例的实现步骤：
+- 把星星跳跃分成离散姿势
+- 按每秒约 8 帧更新
+- 每帧保留轻微偏差
+适用场景：手作感逐帧动画。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#128
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/128.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js

@@ -1,0 +1,12 @@
+请参考 Motion Prompt #194，为我的项目制作「厚涂油画」（Impasto oil painting）。
+效果：颜料堆厚，笔触清晰可见
+参考示例的实现步骤：
+- 使用饱满浓重的颜色
+- 堆叠厚实颜料
+- 突出笔触和刮刀留下的凸起
+适用场景：质感强烈的艺术风景。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#194
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/194.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/artstyle.js

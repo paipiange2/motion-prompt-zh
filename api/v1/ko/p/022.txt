@@ -1,0 +1,12 @@
+Motion Prompt #022의 「라이트 스윕」(Light sweep) 효과를 내 프로젝트에 적용해 주세요.
+효과: 빛의 띠가 물체 표면을 비스듬히 스쳐 지나가는 효과
+구현 단계:
+- 사선 빛 띠를 배지 영역 내부로만 마스킹
+- 빛 띠를 한쪽 끝에서 반대쪽 끝으로 이동
+- 빛이 빠져나갈 때 모서리에 별빛 반짝임을 점등
+활용 장면: 로고, 멤버십 배지, 버튼에 고급스러운 광택과 완성도를 더할 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#022
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/022.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion.js

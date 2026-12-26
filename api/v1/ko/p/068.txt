@@ -1,0 +1,12 @@
+Motion Prompt #068의 「스텝 인디케이터」(Step indicator) 효과를 내 프로젝트에 적용해 주세요.
+효과: 여러 단계로 이루어진 절차에서 현재 진행 위치를 보여 주는 표시기
+구현 단계:
+- 다음 버튼을 클릭해 단계 진행
+- 완료된 단계 원을 체크 아이콘으로 변경
+- 파란 연결선을 다음 단계까지 연장
+활용 장면: 회원가입이나 결제 같은 다단계 절차에서 현재 진행 상황과 남은 단계를 알릴 때
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#068
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/068.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js

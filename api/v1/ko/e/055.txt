@@ -1,0 +1,43 @@
+// Motion Prompt #055 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#055
+//
+// 팝오버 / Popover
+// 팩: ui (UI 컴포넌트 이름) · element 07 · 카테고리: 열기 및 오버레이
+// 효과: 버튼을 클릭하면 그 버튼을 가리키는 작은 패널이 열리는 컴포넌트
+// 효과 단계:
+//   - 상세 버튼을 클릭
+//   - 버튼 오른쪽에 꼬리가 달린 흰색 팝오버 카드를 전개
+//   - 카드 내부의 확인 버튼을 클릭해 닫음
+// 원본 기술 파라미터 (영어):
+//   - 4.5 s cycle on a 542×191 card. An outlined blue "Details" button (108×36) at (24, 112); the cursor clicks it at 1.0 s.
+//   - Show amount a: 0→1 over 1.0–1.28 s with easeOutCubic; opacity a, sliding 6 px in from the right.
+//   - Panel: white 300×120, radius 10, at (156, 62), 1 px border, shadow blur 22, offset y 6. A 10-wide triangle on its left edge (y 122–138) points at the button.
+//   - Inside: a bold title bar, two text lines, an outlined 70×26 button and a blue 72×26 OK button.
+//   - Close: the cursor moves to OK (402, 157) by 3.0 s and clicks at 3.3 s; a is multiplied by (1 − easeInOutCubic over 3.3–3.5 s).
+// 활용 장면: 클릭한 버튼 바로 옆에서 간단한 설정이나 확인 작업을 처리할 때
+// 태그: popover, popup, callout, bubble, flyout, overlay
+// 크기: 542x191 px · 루프 길이: 4.5 s
+// 필요 키트: kit ui -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/ui.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#055
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 07
+// 07 ポップオーバー（Popover）
+CELLS[6] = ui((w, h, t) => {
+  pageLines(24, 16, 494);
+  strokeRR(24, 112, 108, 36, 8, C.blue, 2); text('详情', 78, 130, 15, C.blue, 600, 'center');
+  fillRR(24, 160, 494, 22, 6, C.block);
+  const a = eo(seg(t, 1.0, 1.28)) * (1 - eio(seg(t, 3.3, 3.5)));
+  if (a > 0) {
+    X.save(); X.globalAlpha = a; X.translate(6 * (1 - a), 0);
+    const px = 156, py = 62, pw = 300, ph = 120;
+    shadowed(() => { fillRR(px, py, pw, ph, 10, '#fff'); }, 22, 6, .2); strokeRR(px, py, pw, ph, 10, C.border, 1);
+    X.beginPath(); X.moveTo(px + 1, 122); X.lineTo(px - 10, 130); X.lineTo(px + 1, 138); X.fillStyle = '#fff'; X.fill();
+    X.beginPath(); X.moveTo(px, 122); X.lineTo(px - 10, 130); X.lineTo(px, 138); X.strokeStyle = C.border; X.lineWidth = 1; X.stroke();
+    bar(px + 18, py + 18, 130, C.ink, 11); bar(px + 18, py + 42, 250); bar(px + 18, py + 60, 200);
+    strokeRR(px + 130, py + 82, 70, 26, 6, C.line2, 1.5); fillRR(px + 210, py + 82, 72, 26, 6, C.blue); text('OK', px + 246, py + 95, 14, '#fff', 700, 'center', NUMF);
+    X.restore();
+  }
+  pointer([[.3, w + 30, h + 30], [.95, 84, 134], [1.6, 84, 134], [3.0, 402, 157], [3.5, 402, 157], [4.2, w + 30, h + 30]], [1.0, 3.3], t);
+});

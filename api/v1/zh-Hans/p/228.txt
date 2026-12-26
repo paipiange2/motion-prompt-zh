@@ -1,0 +1,12 @@
+请参考 Motion Prompt #228，为我的项目制作「雷达图」（Radar chart）。
+效果：用蛛网的形状比较多个项目
+参考示例的实现步骤：
+- 建立六轴网格
+- 灰色多边形从中心展开
+- 蓝色多边形略微过冲后停稳
+适用场景：能力画像、多指标比较。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#228
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/228.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

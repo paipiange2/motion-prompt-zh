@@ -1,0 +1,12 @@
+Motion Prompt #236의 「고객 여정 지도」(Customer journey map) 효과를 내 프로젝트에 적용해 주세요.
+효과: 단계별 고객 행동과 감정 기복을 나란히 정리한 도표
+구현 단계:
+- 5개 단계 헤더와 각 단계의 행동 카드를 가로로 나열한다
+- 기준선을 중심으로 오르내리는 부드러운 감정 곡선을 좌에서 우로 그린다
+- 곡선의 각 지점에 긍정·부정 표정 아이콘을 표시한다
+활용 장면: 단계별 고객 경험과 불편 지점(페인 포인트)을 파악할 때.
+
+참고 구현의 형태, 타이밍, 이징 값은 그대로 유지하고 텍스트, 색상, 에셋만 내 프로젝트에 맞게 바꿔 주세요.
+라이브 데모: https://paipiange2.github.io/motion-prompt-zh/?lang=ko#236
+참고 코드: https://paipiange2.github.io/motion-prompt-zh/api/v1/ko/e/236.txt
+공용 헬퍼: https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/diagram.js

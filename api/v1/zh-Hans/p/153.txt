@@ -1,0 +1,12 @@
+请参考 Motion Prompt #153，为我的项目制作「3D 倾斜」（3D tilt on hover）。
+效果：卡片随光标方向立体倾斜
+参考示例的实现步骤：
+- 根据指针位置改变卡片倾角
+- 表面高光跟随移动
+- 移出后回到平面
+适用场景：立体商品卡片。
+
+保留参考实现中的形态、节奏和缓动参数，文字、配色和素材按我的项目调整。
+动态示例：https://paipiange2.github.io/motion-prompt-zh/#153
+参考代码：https://paipiange2.github.io/motion-prompt-zh/api/v1/zh-Hans/e/153.txt
+共用函数：https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/lp2.js

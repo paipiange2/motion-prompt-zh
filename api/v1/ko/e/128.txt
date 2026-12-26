@@ -1,0 +1,47 @@
+// Motion Prompt #128 · MIT License (c) 2026 Shohei Ohtaki · https://paipiange2.github.io/motion-prompt-zh/#128
+//
+// 스톱모션 스타일 / Stop-motion style
+// 팩: motion2 (모션 그래픽 연출 2) · element 08 · 카테고리: 모션 테크닉
+// 효과: 프레임을 줄여 뚝뚝 끊기듯 움직이게 하는 연출
+// 효과 단계:
+//   - 별의 점프 움직임을 이산적인 포즈로 분할
+//   - 보간 없이 초당 약 8프레임 간격으로 화면 갱신
+//   - 프레임마다 미세한 위치·각도 흔들림과 잔상 추가
+// 원본 기술 파라미터 (영어):
+//   - 38 frames per 4.7 s (about 8 per second, each held for about 0.124 s). Only those frames are drawn; nothing is drawn in between.
+//   - A yellow star (radius 38) hops from x = −44 to 583 along three arches of height 54·|sin(3πt)|, turning twice.
+//   - Each frame gets a fixed random jitter: position ±5 px across and ±4.5 px up and down, rotation ±0.15 rad, size ±5%.
+//   - The previous two frames stay faintly visible (opacity 0.28 and 0.12), like onion skin.
+//   - Black film-strip bands top and bottom (26 px each, with sprocket holes) and a frames-per-second label.
+// 활용 장면: 수공예 느낌이나 클레이 애니메이션·콜라주 스타일의 투박한 감성을 낼 때.
+// 태그: stop-motion, choppy, frame-rate, on-twos, jitter, handmade, claymation
+// 크기: 539x208 px · 루프 길이: 4.7 s
+// 필요 키트: kit motion2 -> https://paipiange2.github.io/motion-prompt-zh/api/v1/kit/motion2.js
+// 라이브 데모: https://paipiange2.github.io/motion-prompt-zh/#128
+//
+// cells[i](k, w, h, u): k는 호출 측에서 초기화 및 save/restore한 CanvasRenderingContext2D, w·h는 크기, u는 루프 내 초([0, cycle))입니다. 화면은 u만으로 결정됩니다.
+// 아래부터 요소 코드입니다. CELLS, 상수, 헬퍼 함수는 해당 팩의 kit 파일에 있습니다.
+
+// @element 08
+// 08 ストップモーション風（1秒8コマのカクカクした動き。コマごとに位置が少しずつぶれる）
+CELLS[7] = (k, w, h, u) => {
+  u = snapU(u);
+  stage(k);
+  k.fillStyle = '#0A1230'; k.fillRect(0, 0, w, 26); k.fillRect(0, h - 26, w, 26);
+  k.fillStyle = C.navy3; for (let x = 12; x < w; x += 34) { rr(k, x, 8, 18, 11, 3); k.fill(); rr(k, x, h - 19, 18, 11, 3); k.fill(); }
+  const NS = 38, st = CYC / NS, fi = Math.floor(u / st), floor = h - 44;
+  const pose = f => { const t = f / NS, j = i => H01(f * 7919 + i * 131 + 77) - 0.5; return { x: lerp(-44, w + 44, t) + j(1) * 10, y: floor - 36 - 54 * Math.abs(Math.sin(t * Math.PI * 3)) + j(2) * 9, r: t * Math.PI * 4 + j(3) * 0.3, s: 1 + j(4) * 0.1 }; };
+  const draw = (p, a) => {
+    k.globalAlpha = a;
+    k.save(); k.translate(p.x + 5, p.y + 6); k.rotate(p.r); k.scale(p.s, p.s); k.fillStyle = 'rgba(0,0,0,.35)'; star(k, 0, 0, 38, 0, 0.5); k.fill(); k.restore();
+    k.save(); k.translate(p.x, p.y); k.rotate(p.r); k.scale(p.s, p.s); k.fillStyle = C.yel; star(k, 0, 0, 38, 0, 0.5); k.fill();
+    k.fillStyle = C.coral; k.beginPath(); k.arc(0, 2, 9, 0, 7); k.fill(); k.restore();
+    k.globalAlpha = 1;
+  };
+  draw(pose(mod(fi - 2, NS)), 0.12); draw(pose(mod(fi - 1, NS)), 0.28);
+  const p = pose(fi);
+  k.fillStyle = 'rgba(0,0,0,.3)'; k.beginPath(); k.ellipse(p.x, floor + 6, 30, 5, 0, 0, 7); k.fill();
+  draw(p, 1);
+  // 1秒あたりのコマ数
+  txt(k, '8 帧/秒', w - 16, 50, `800 24px ${JP}`, C.dim, 'right', 'middle');
+};
